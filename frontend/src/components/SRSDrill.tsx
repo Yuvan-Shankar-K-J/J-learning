@@ -2,13 +2,21 @@
 
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { useAppStore } from '@/shared/lib/store';
-import { FlashcardItem, FlashcardTopic, FlashcardDirection } from '@/types';
+import { FlashcardItem, FlashcardTopic, FlashcardDirection, CurriculumCategory } from '@/types';
 import { playJapaneseAudio } from '@/shared/lib/sound';
-import { 
-  Sparkles, 
-  RotateCw, 
-  Clock, 
-  Volume2, 
+import { useEscapeKey } from '@/shared/hooks/useEscapeKey';
+import AppSelect from '@/shared/components/AppSelect';
+import LearningImage from '@/shared/components/LearningImage';
+import VOCAB_CATEGORIES from '@/lib/data/vocab-categories.json';
+import VERB_CATEGORIES from '@/lib/data/verb-categories.json';
+import KANJI_CATEGORIES from '@/lib/data/kanji-categories.json';
+import PARTICLE_CATEGORIES from '@/lib/data/particle-categories.json';
+import CONJUGATION_CATEGORIES from '@/lib/data/conjugation-categories.json';
+import {
+  Sparkles,
+  RotateCw,
+  Clock,
+  Volume2,
   ArrowRight,
   ArrowLeft,
   ChevronLeft,
@@ -19,255 +27,87 @@ import {
   BookOpenCheck,
   Compass,
   Shuffle,
-  MessageSquare,
-  FileText,
   Eye,
   EyeOff,
   RefreshCw,
   Trophy,
   Check,
-  Palette
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 
 interface TopicOption {
   id: FlashcardTopic;
   title: string;
-  japanese: string;
   description: string;
-  count: string;
-  icon: any;
-  accentColor: string;
+  icon: React.ElementType;
 }
 
 const TOPIC_OPTIONS: TopicOption[] = [
-  {
-    id: 'vocab',
-    title: 'Words',
-    japanese: '語彙ハブ・22,443語',
-    description: 'Practice useful Japanese words',
-    count: '22,443 Words',
-    icon: BookA,
-    accentColor: 'from-[#f7f4f7] dark:from-white/5 to-[#f4f1f6] dark:to-white/5 border-black/10 text-[#3d3a44] dark:text-slate-200'
-  },
-  {
-    id: 'verbs',
-    title: 'Action words',
-    japanese: '動詞・活用',
-    description: 'Practice words like eat, go, and play',
-    count: '1,705 Verbs',
-    icon: Zap,
-    accentColor: 'from-[#f7f4f7] dark:from-white/5 to-[#f4f1f6] dark:to-white/5 border-black/10 text-[#3d3a44] dark:text-slate-200'
-  },
-  {
-    id: 'kanji',
-    title: 'Kanji',
-    japanese: '漢字・部首',
-    description: 'Practice Japanese picture-words',
-    count: '5,000+ Kanji',
-    icon: Languages,
-    accentColor: 'from-[#f7f4f7] dark:from-white/5 to-[#f4f1f6] dark:to-white/5 border-[#E8633A]/30 text-[#111111] dark:text-white'
-  },
-  {
-    id: 'grammar',
-    title: 'Grammar Points',
-    japanese: '文法・構文',
-    description: 'Curriculum patterns, sentence structures, nuance rules & examples',
-    count: '434 Points',
-    icon: BookOpenCheck,
-    accentColor: 'from-[#f7f4f7] dark:from-white/5 to-[#f4f1f6] dark:to-white/5 border-black/10 text-[#3d3a44] dark:text-slate-200'
-  },
-  {
-    id: 'particles',
-    title: 'Japanese Particles',
-    japanese: '助詞マスター',
-    description: 'Essential case, topic, binding & final particles (は, が, を, に, で...)',
-    count: '69 Particles',
-    icon: Compass,
-    accentColor: 'from-[#f7f4f7] dark:from-white/5 to-[#f4f1f6] dark:to-white/5 border-black/10 text-[#3d3a44] dark:text-slate-200'
-  },
-  {
-    id: 'conjugations',
-    title: 'Verb Conjugations',
-    japanese: '活用・変化形',
-    description: 'Te-form, Past, Potential, Passive, Causative & Volitional inflections',
-    count: '34 Rules',
-    icon: Shuffle,
-    accentColor: 'from-[#f7f4f7] dark:from-white/5 to-[#f4f1f6] dark:to-white/5 border-black/10 text-[#3d3a44] dark:text-slate-200'
-  },
-  {
-    id: 'conversations',
-    title: 'Conversational Phrases',
-    japanese: '日常会話・対話',
-    description: 'Authentic dialogues, situational expressions, greetings & responses',
-    count: '1,000 Dialogues',
-    icon: MessageSquare,
-    accentColor: 'from-[#f7f4f7] dark:from-white/5 to-[#f4f1f6] dark:to-white/5 border-black/10 text-[#3d3a44] dark:text-slate-200'
-  },
-  {
-    id: 'reading',
-    title: 'Reading Sentences',
-    japanese: '短文読解',
-    description: 'Long-form narrative passages (including 100% kana N5 stories)',
-    count: '2,000 Passages',
-    icon: FileText,
-    accentColor: 'from-[#f7f4f7] dark:from-white/5 to-[#f4f1f6] dark:to-white/5 border-black/10 text-[#3d3a44] dark:text-slate-200'
-  }
+  { id: 'vocab', title: 'Words', description: 'Everyday nouns, adjectives & expressions', icon: BookA },
+  { id: 'verbs', title: 'Action words', description: 'Verbs, forms & transitivity pairs', icon: Zap },
+  { id: 'kanji', title: 'Kanji', description: 'Characters, readings & meanings', icon: Languages },
+  { id: 'grammar', title: 'Grammar Points', description: 'Sentence patterns & structure rules', icon: BookOpenCheck },
+  { id: 'particles', title: 'Japanese Particles', description: 'は, が, を, に, で & nuance', icon: Compass },
+  { id: 'conjugations', title: 'Verb Conjugations', description: 'Te-form, Past, Potential & Passive', icon: Shuffle },
 ];
 
-
-export type FlashcardColorTheme = 'auto' | 'sakura' | 'indigo' | 'matcha' | 'amber' | 'violet' | 'black';
-
-interface ThemeConfig {
-  id: FlashcardColorTheme;
-  name: string;
-  dotColor: string;
-  cardBg: string;
-  cardBorder: string;
-  cardGlow: string;
-  primaryText: string;
-  tagBg: string;
-  tagBorder: string;
-  tagText: string;
-  exampleBox: string;
-  exampleBorder: string;
-}
-
-const THEME_CONFIGS: Record<Exclude<FlashcardColorTheme, 'auto'>, ThemeConfig> = {
-  sakura: {
-    id: 'sakura',
-    name: 'Sakura Crimson',
-    dotColor: 'bg-rose-500',
-    cardBg: 'bg-white dark:bg-[#141416]',
-    cardBorder: 'border-black/10 dark:border-white/15 hover:border-rose-300 dark:hover:border-rose-400/50',
-    cardGlow: 'from-rose-500/5 via-pink-500/5 to-transparent',
-    primaryText: 'text-[#111111] dark:text-white',
-    tagBg: 'bg-rose-50 dark:bg-rose-500/15',
-    tagBorder: 'border-rose-200 dark:border-rose-500/30',
-    tagText: 'text-rose-600 dark:text-rose-300',
-    exampleBox: 'bg-[#f7f4f7] dark:bg-white/5',
-    exampleBorder: 'border-black/10 dark:border-white/15'
-  },
-  indigo: {
-    id: 'indigo',
-    name: 'Royal Indigo',
-    dotColor: 'bg-indigo-500',
-    cardBg: 'bg-white dark:bg-[#141416]',
-    cardBorder: 'border-black/10 dark:border-white/15 hover:border-indigo-300 dark:hover:border-indigo-400/50',
-    cardGlow: 'from-indigo-500/5 via-blue-500/5 to-transparent',
-    primaryText: 'text-[#111111] dark:text-white',
-    tagBg: 'bg-indigo-50 dark:bg-indigo-500/15',
-    tagBorder: 'border-indigo-200 dark:border-black/50/30',
-    tagText: 'text-indigo-600 dark:text-indigo-300',
-    exampleBox: 'bg-[#f7f4f7] dark:bg-white/5',
-    exampleBorder: 'border-black/10 dark:border-white/15'
-  },
-  matcha: {
-    id: 'matcha',
-    name: 'Kyoto Matcha',
-    dotColor: 'bg-emerald-500',
-    cardBg: 'bg-white dark:bg-[#141416]',
-    cardBorder: 'border-black/10 dark:border-white/15 hover:border-emerald-300 dark:hover:border-emerald-400/50',
-    cardGlow: 'from-emerald-500/5 via-teal-500/5 to-transparent',
-    primaryText: 'text-[#111111] dark:text-white',
-    tagBg: 'bg-emerald-50 dark:bg-emerald-500/15',
-    tagBorder: 'border-emerald-200 dark:border-emerald-500/30',
-    tagText: 'text-emerald-600 dark:text-emerald-300',
-    exampleBox: 'bg-[#f7f4f7] dark:bg-white/5',
-    exampleBorder: 'border-black/10 dark:border-white/15'
-  },
-  amber: {
-    id: 'amber',
-    name: 'Tokyo Sunset',
-    dotColor: 'bg-amber-500',
-    cardBg: 'bg-white dark:bg-[#141416]',
-    cardBorder: 'border-black/10 dark:border-white/15 hover:border-amber-300 dark:hover:border-amber-400/50',
-    cardGlow: 'from-amber-500/5 via-orange-500/5 to-transparent',
-    primaryText: 'text-[#111111] dark:text-white',
-    tagBg: 'bg-amber-50 dark:bg-amber-500/15',
-    tagBorder: 'border-amber-200 dark:border-amber-500/30',
-    tagText: 'text-amber-700 dark:text-amber-300',
-    exampleBox: 'bg-[#f7f4f7] dark:bg-white/5',
-    exampleBorder: 'border-black/10 dark:border-white/15'
-  },
-  violet: {
-    id: 'violet',
-    name: 'Cyber Violet',
-    dotColor: 'bg-violet-500',
-    cardBg: 'bg-white dark:bg-[#141416]',
-    cardBorder: 'border-black/10 dark:border-white/15 hover:border-violet-300 dark:hover:border-violet-400/50',
-    cardGlow: 'from-violet-500/5 via-purple-500/5 to-transparent',
-    primaryText: 'text-[#111111] dark:text-white',
-    tagBg: 'bg-violet-50 dark:bg-violet-500/15',
-    tagBorder: 'border-violet-200 dark:border-violet-500/30',
-    tagText: 'text-violet-600 dark:text-violet-300',
-    exampleBox: 'bg-[#f7f4f7] dark:bg-white/5',
-    exampleBorder: 'border-black/10 dark:border-white/15'
-  },
-  black: {
-    id: 'black',
-    name: 'Sumi Ink',
-    dotColor: 'bg-[#E8633A] text-white',
-    cardBg: 'bg-white dark:bg-[#141416]',
-    cardBorder: 'border-black/15 dark:border-white/20 hover:border-[#111111] dark:hover:border-white',
-    cardGlow: 'from-black/5 via-black/5 to-transparent',
-    primaryText: 'text-[#111111] dark:text-white',
-    tagBg: 'bg-[#f7f4f7] dark:bg-white/10',
-    tagBorder: 'border-black/15 dark:border-white/20',
-    tagText: 'text-[#111111] dark:text-white',
-    exampleBox: 'bg-[#f7f4f7] dark:bg-white/5',
-    exampleBorder: 'border-black/10 dark:border-white/15'
-  }
-};
-
-const TOPIC_AUTO_THEME: Record<FlashcardTopic, Exclude<FlashcardColorTheme, 'auto'>> = {
-  vocab: 'indigo',
-  verbs: 'amber',
-  kanji: 'sakura',
-  grammar: 'matcha',
-  particles: 'violet',
-  conjugations: 'indigo',
-  conversations: 'sakura',
-  reading: 'matcha'
+const CHAPTER_MAP: Partial<Record<FlashcardTopic, CurriculumCategory[]>> = {
+  vocab: VOCAB_CATEGORIES as CurriculumCategory[],
+  verbs: VERB_CATEGORIES as CurriculumCategory[],
+  kanji: KANJI_CATEGORIES as CurriculumCategory[],
+  particles: PARTICLE_CATEGORIES as CurriculumCategory[],
+  conjugations: CONJUGATION_CATEGORIES as CurriculumCategory[],
 };
 
 export default function SRSDrill() {
-  const { srsDeck, recordReview, showRomaji, recordActivity, setActiveTab, setSelectedKanjiForModal, selectedLevel } = useAppStore();
+  const {
+    srsDeck,
+    recordReview,
+    showRomaji,
+    recordActivity,
+    setActiveTab,
+    setSelectedKanjiForModal,
+    selectedLevel,
+  } = useAppStore();
 
-  // Mode: 'wizard' (Deck Builder) | 'study' (Active Flashcards) | 'summary' (Results)
   const [viewState, setViewState] = useState<'wizard' | 'study' | 'summary'>('wizard');
-
-  // Step 1: Topic selection
   const [selectedTopic, setSelectedTopic] = useState<FlashcardTopic>('vocab');
+  const [selectedChapter, setSelectedChapter] = useState<string>('ALL');
   const [vocabSubType, setVocabSubType] = useState<'all' | 'nouns' | 'verbs' | 'adjectives' | 'expressions'>('all');
-
-  // Step 3: Normal filters & study options
   const [cardCount, setCardCount] = useState<number>(20);
   const [direction, setDirection] = useState<FlashcardDirection>('recognition');
   const [isShuffle, setIsShuffle] = useState<boolean>(true);
-  const [autoPlayAudio, setAutoPlayAudio] = useState<boolean>(true);
+  const [autoPlayAudio, setAutoPlayAudio] = useState<boolean>(false);
   const [localShowRomaji, setLocalShowRomaji] = useState<boolean>(showRomaji);
-  const [colorTheme, setColorTheme] = useState<FlashcardColorTheme>('auto');
 
-  // Active Session State
   const [cards, setCards] = useState<FlashcardItem[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [ratings, setRatings] = useState<Record<string, 1 | 2 | 3 | 4>>({});
 
-  // Personal SRS Due Queue
+  useEffect(() => {
+    setSelectedChapter('ALL');
+  }, [selectedTopic]);
+
+  const chapterOptions = useMemo(() => {
+    const list = CHAPTER_MAP[selectedTopic];
+    if (!list || list.length === 0) return null;
+    return [
+      { value: 'ALL', label: `All ${list.length} Topics` },
+      ...list.map((c) => ({
+        value: c.id,
+        label: `${String(c.number || '').padStart(2, '0')}. ${c.title}`,
+      })),
+    ];
+  }, [selectedTopic]);
+
   const dueItems = useMemo(() => {
     const cutoff = Date.now() + 60000;
-    return Object.values(srsDeck || {}).filter(item => item && item.nextReviewDate <= cutoff);
+    return Object.values(srsDeck || {}).filter((item) => item && item.nextReviewDate <= cutoff);
   }, [srsDeck]);
 
   const activeCard: FlashcardItem | undefined = cards[currentIndex];
-
-  const activeThemeKey: Exclude<FlashcardColorTheme, 'auto'> = colorTheme === 'auto' 
-    ? (activeCard ? TOPIC_AUTO_THEME[activeCard.topic] || 'sakura' : 'sakura') 
-    : colorTheme;
-  const activeTheme = THEME_CONFIGS[activeThemeKey];
 
   useEffect(() => {
     recordActivity({
@@ -276,7 +116,6 @@ export default function SRSDrill() {
     });
   }, [recordActivity]);
 
-  // Generate Deck Handler
   const handleGenerateDeck = async () => {
     setIsLoading(true);
     try {
@@ -284,6 +123,9 @@ export default function SRSDrill() {
       params.set('topic', selectedTopic);
       if (selectedTopic === 'vocab' && vocabSubType !== 'all') {
         params.set('subType', vocabSubType);
+      }
+      if (selectedChapter !== 'ALL') {
+        params.set('chapter', selectedChapter);
       }
       params.set('level', selectedLevel);
       params.set('limit', String(cardCount));
@@ -312,7 +154,6 @@ export default function SRSDrill() {
     }
   };
 
-  // Launch Personal SRS Due Queue as Flashcards
   const handleLaunchPersonalSRS = () => {
     if (dueItems.length === 0) return;
     const srsAsFlashcards: FlashcardItem[] = dueItems.map((item, idx) => ({
@@ -323,16 +164,16 @@ export default function SRSDrill() {
         primary: item.target,
         reading: item.romaji,
         romaji: item.romaji,
-        subtext: `SRS Due Item • ${item.type.toUpperCase()}`,
-        audioText: item.target
+        subtext: `SRS Due • ${item.type.toUpperCase()}`,
+        audioText: item.target,
       },
       back: {
         primaryMeaning: item.meaning,
         reading: item.target,
         romaji: item.romaji,
         partOfSpeech: item.type,
-        notes: `Current interval: ${item.interval} days • Repetition: ${item.repetition}`
-      }
+        notes: `Interval: ${item.interval}d • Repetitions: ${item.repetition}`,
+      },
     }));
 
     setCards(srsAsFlashcards);
@@ -345,54 +186,49 @@ export default function SRSDrill() {
     }
   };
 
-  // Flip Card Handler
   const handleFlip = useCallback(() => {
-    setIsFlipped(prev => {
+    setIsFlipped((prev) => {
       const next = !prev;
-      if (next && activeCard) {
+      if (next && activeCard && autoPlayAudio) {
         const textToSpeak = activeCard.front.audioText || activeCard.back.reading;
-        if (autoPlayAudio && textToSpeak) {
-          playJapaneseAudio(textToSpeak);
-        }
+        if (textToSpeak) playJapaneseAudio(textToSpeak);
       }
       return next;
     });
   }, [activeCard, autoPlayAudio]);
 
-  // Rate Card Handler (SM-2 SRS Rating)
-  const handleRate = useCallback((grade: 1 | 2 | 3 | 4) => {
-    if (!activeCard) return;
+  const finishSession = useCallback(() => {
+    setViewState('summary');
+    confetti({ particleCount: 100, spread: 75, origin: { y: 0.6 } });
+  }, []);
 
-    // Record review in store for streak and SRS progress
-    recordReview(
-      activeCard.id,
-      'vocab',
-      activeCard.front.primary,
-      activeCard.back.primaryMeaning,
-      activeCard.back.romaji,
-      grade
-    );
+  const handleRate = useCallback(
+    (grade: 1 | 2 | 3 | 4) => {
+      if (!activeCard) return;
+      recordReview(
+        activeCard.id,
+        'vocab',
+        activeCard.front.primary,
+        activeCard.back.primaryMeaning,
+        activeCard.back.romaji,
+        grade,
+      );
+      setRatings((prev) => ({ ...prev, [activeCard.id]: grade }));
+      setIsFlipped(false);
 
-    setRatings(prev => ({ ...prev, [activeCard.id]: grade }));
-    setIsFlipped(false);
-
-    if (currentIndex + 1 < cards.length) {
-      const nextIdx = currentIndex + 1;
-      setCurrentIndex(nextIdx);
-      if (autoPlayAudio && cards[nextIdx]?.front?.audioText && direction !== 'recall') {
-        setTimeout(() => playJapaneseAudio(cards[nextIdx].front.audioText!), 250);
+      if (currentIndex + 1 < cards.length) {
+        const nextIdx = currentIndex + 1;
+        setCurrentIndex(nextIdx);
+        if (autoPlayAudio && cards[nextIdx]?.front?.audioText && direction !== 'recall') {
+          setTimeout(() => playJapaneseAudio(cards[nextIdx].front.audioText!), 250);
+        }
+      } else {
+        finishSession();
       }
-    } else {
-      setViewState('summary');
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 }
-      });
-    }
-  }, [activeCard, cards, currentIndex, direction, autoPlayAudio, recordReview]);
+    },
+    [activeCard, cards, currentIndex, direction, autoPlayAudio, recordReview, finishSession],
+  );
 
-  // Navigate to Previous Card
   const handlePrevCard = useCallback(() => {
     if (currentIndex > 0) {
       const prevIdx = currentIndex - 1;
@@ -404,7 +240,6 @@ export default function SRSDrill() {
     }
   }, [currentIndex, cards, autoPlayAudio, direction]);
 
-  // Navigate to Next Card
   const handleNextCard = useCallback(() => {
     if (currentIndex + 1 < cards.length) {
       const nextIdx = currentIndex + 1;
@@ -414,22 +249,15 @@ export default function SRSDrill() {
         setTimeout(() => playJapaneseAudio(cards[nextIdx].front.audioText!), 250);
       }
     } else {
-      setViewState('summary');
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 }
-      });
+      finishSession();
     }
-  }, [currentIndex, cards, autoPlayAudio, direction]);
+  }, [currentIndex, cards, autoPlayAudio, direction, finishSession]);
 
-  // Keyboard Shortcuts (Space to flip, 1-4 to rate, Left/Right arrows to change cards, R to replay audio, Esc to exit)
+  useEscapeKey(() => setViewState('wizard'), viewState === 'study');
+
   useEffect(() => {
-    if (viewState !== 'study') return;
-
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
-
+      if (viewState !== 'study') return;
       if (e.code === 'Space' || e.key === 'Enter') {
         e.preventDefault();
         handleFlip();
@@ -439,12 +267,8 @@ export default function SRSDrill() {
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
         handleNextCard();
-      } else if (e.key === 'Escape') {
-        setViewState('wizard');
       } else if (e.key === 'r' || e.key === 'R') {
-        if (activeCard?.front?.audioText) {
-          playJapaneseAudio(activeCard.front.audioText);
-        }
+        if (activeCard?.front?.audioText) playJapaneseAudio(activeCard.front.audioText);
       } else if (isFlipped) {
         if (e.key === '1') handleRate(1);
         else if (e.key === '2') handleRate(2);
@@ -452,15 +276,11 @@ export default function SRSDrill() {
         else if (e.key === '4') handleRate(4);
       }
     };
-
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [viewState, isFlipped, handleFlip, handleRate, handlePrevCard, handleNextCard, activeCard]);
+  }, [viewState, isFlipped, activeCard, handleFlip, handleRate, handlePrevCard, handleNextCard]);
 
-  // Missed cards in session
-  const missedCards = useMemo(() => {
-    return cards.filter(c => ratings[c.id] === 1 || ratings[c.id] === 2);
-  }, [cards, ratings]);
+  const missedCards = useMemo(() => cards.filter((c) => ratings[c.id] === 1 || ratings[c.id] === 2), [cards, ratings]);
 
   const handleDrillMissedOnly = () => {
     if (missedCards.length === 0) return;
@@ -478,49 +298,43 @@ export default function SRSDrill() {
     setViewState('study');
   };
 
-  return (
-    <div className="space-y-6 max-w-4xl mx-auto">
+  const selectedTopicObj = TOPIC_OPTIONS.find((t) => t.id === selectedTopic);
 
-      {/* ========================================================================= */}
-      {/* SCENARIO 1: DECK CREATOR & FILTER WIZARD                                  */}
-      {/* ========================================================================= */}
+  return (
+    <div className="space-y-6 pb-16">
       {viewState === 'wizard' && (
-        <div className="space-y-5 animate-in fade-in duration-300">
-          {/* Clean Header Card */}
-          <div className="rounded-[26px] bg-white dark:bg-[#141416] p-6 shadow-xs border border-black/5 dark:border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <div className="space-y-1.5">
-              <div className="flex items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#f7f4f7] dark:bg-white/10 px-3 py-1 text-[11px] font-bold text-[#55505c] dark:text-slate-300 border border-black/5 dark:border-white/10">
-                  <Sparkles className="h-3 w-3 text-[#111111] dark:text-white" />
-                  <span>Practice Cards</span>
-                </span>
-                <span className="rounded-full bg-[#e3e0fc]/70 dark:bg-white/10 px-2.5 py-1 text-[11px] font-bold text-[#111111] dark:text-white">
-                  JLPT {selectedLevel === 'ALL' ? 'All Levels' : selectedLevel}
-                </span>
+        <div className="space-y-5">
+          {/* Header & Due Queue */}
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-[28px] bg-white dark:bg-[#1E1E20] border border-stone-200/80 dark:border-white/10 p-5 sm:p-6 shadow-xs">
+            <div className="space-y-1">
+              <div className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[#E8633A]">
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>Flashcard Review Studio</span>
               </div>
-              <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#111111] dark:text-white">
+              <h1 className="text-xl sm:text-2xl font-extrabold text-[#181814] dark:text-white tracking-tight">
                 Pick what you want to practice
               </h1>
-              <p className="text-xs sm:text-sm text-[#6a6670] dark:text-slate-300">
-                Choose a topic and start a focused flashcard session.
+              <p className="text-xs text-stone-500 dark:text-stone-400">
+                Choose a module and specific topic to generate a focused review deck.
               </p>
             </div>
 
             {dueItems.length > 0 && (
               <button
+                type="button"
                 onClick={handleLaunchPersonalSRS}
-                className="group flex items-center justify-between gap-4 rounded-2xl bg-[#efeafd] lg:bg-[#fce1ea] dark:bg-white/10 px-5 py-3.5 text-left border border-[#6d5dfc]/25 lg:border-black/5 dark:border-white/15 hover:opacity-95 transition-opacity shrink-0"
+                className="group flex items-center justify-between gap-4 rounded-2xl bg-[#FBF7F2] dark:bg-white/5 px-5 py-3.5 text-left border border-[#E8633A]/30 hover:border-[#E8633A] transition cursor-pointer shrink-0"
               >
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-wider text-[#55505c] dark:text-slate-300 flex items-center gap-1">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-[#E8633A] flex items-center gap-1">
                     <Clock className="h-3 w-3" />
                     Due Today
                   </p>
-                  <p className="text-base font-black text-[#111111] dark:text-white">
+                  <p className="text-base font-black text-[#181814] dark:text-white">
                     {dueItems.length} Cards Ready
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-1 rounded-full bg-[#E8633A] text-white px-3.5 py-1.5 text-xs font-bold">
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#E8633A] text-white px-4 py-1.5 text-xs font-bold">
                   Review
                   <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 transition-transform" />
                 </span>
@@ -528,51 +342,65 @@ export default function SRSDrill() {
             )}
           </div>
 
-          {/* STEP 1: TOPIC */}
-          <div className="rounded-[26px] border border-black/5 dark:border-white/10 bg-white dark:bg-[#141416] p-5 sm:p-6 shadow-xs space-y-4">
-            <div className="flex items-center justify-between">
+          {/* Step 1: Module & Specific Topic */}
+          <div className="rounded-[28px] border border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] p-5 sm:p-6 shadow-xs space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#E8633A] text-white dark:bg-white dark:text-[#111111] text-xs font-black">
+                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#E8633A] text-white text-xs font-black">
                   1
                 </span>
-                <h2 className="text-sm font-bold text-[#111111] dark:text-white">
-                  Choose a Topic
-                </h2>
+                <h2 className="text-sm font-bold text-[#181814] dark:text-white">Choose Module &amp; Topic</h2>
               </div>
-              <span className="rounded-full bg-[#f7f4f7] dark:bg-white/10 px-3 py-1 text-xs font-bold text-[#111111] dark:text-white">
-                {TOPIC_OPTIONS.find(t => t.id === selectedTopic)?.title}
-              </span>
+
+              {chapterOptions && (
+                <div className="flex items-center gap-2">
+                  <span className="text-[11px] font-bold text-stone-500 dark:text-stone-400">Topic:</span>
+                  <AppSelect
+                    value={selectedChapter}
+                    onChange={setSelectedChapter}
+                    options={chapterOptions}
+                    ariaLabel="Select topic"
+                    size="sm"
+                    className="min-w-[190px]"
+                  />
+                </div>
+              )}
             </div>
 
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+            <div className="grid grid-cols-2 lg:grid-cols-3 gap-3">
               {TOPIC_OPTIONS.map((t) => {
                 const IconComponent = t.icon;
                 const isSelected = selectedTopic === t.id;
                 return (
                   <button
                     key={t.id}
+                    type="button"
                     onClick={() => setSelectedTopic(t.id)}
-                    className={`rounded-2xl border p-4 text-left transition-all flex flex-col justify-between gap-3 cursor-pointer ${
+                    className={`rounded-2xl border p-4 text-left transition-all flex flex-col justify-between gap-2.5 cursor-pointer ${
                       isSelected
-                        ? 'border-[#6d5dfc] bg-[#efeafd] lg:border-[#111111] lg:bg-[#fce1ea]/55 dark:border-white dark:bg-white/10 shadow-xs'
-                        : 'border-black/5 dark:border-white/10 bg-[#faf8fa] dark:bg-[#1a1a1d] hover:border-black/20 dark:hover:border-white/30'
+                        ? 'border-[#E8633A] bg-[#FBF7F2] dark:bg-[#E8633A]/10 shadow-xs'
+                        : 'border-stone-200/80 dark:border-white/10 bg-[#F5F5F6]/70 dark:bg-white/5 hover:border-[#E8633A]/40'
                     }`}
                   >
                     <div className="flex items-center justify-between">
-                      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-white dark:bg-[#141416] text-[#111111] dark:text-white border border-black/5 dark:border-white/10">
+                      <div
+                        className={`flex h-9 w-9 items-center justify-center rounded-xl border ${
+                          isSelected
+                            ? 'bg-[#E8633A] text-white border-[#E8633A]'
+                            : 'bg-white dark:bg-[#262629] text-[#181814] dark:text-white border-stone-200/80 dark:border-white/10'
+                        }`}
+                      >
                         <IconComponent className="h-4 w-4" />
                       </div>
                       {isSelected && (
-                        <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#E8633A] text-white dark:bg-white dark:text-[#111111]">
+                        <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#E8633A] text-white">
                           <Check className="h-3 w-3 stroke-[3]" />
                         </span>
                       )}
                     </div>
                     <div>
-                      <h3 className="text-sm font-bold text-[#111111] dark:text-white">
-                        {t.title}
-                      </h3>
-                      <p className="text-[11px] text-[#6a6670] dark:text-slate-400 line-clamp-1 mt-0.5">
+                      <h3 className="text-sm font-bold text-[#181814] dark:text-white">{t.title}</h3>
+                      <p className="text-[11px] text-stone-500 dark:text-stone-400 line-clamp-1 mt-0.5">
                         {t.description}
                       </p>
                     </div>
@@ -582,8 +410,8 @@ export default function SRSDrill() {
             </div>
 
             {selectedTopic === 'vocab' && (
-              <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-black/5 dark:border-white/10">
-                <div className="flex flex-nowrap overflow-x-auto scrollbar-none lg:flex-wrap items-center gap-1.5 w-full lg:w-auto pb-0.5 lg:pb-0">
+              <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-stone-200/70 dark:border-white/10">
+                <div className="flex flex-nowrap overflow-x-auto scrollbar-none lg:flex-wrap items-center gap-1.5">
                   {[
                     { id: 'all', label: 'All Words' },
                     { id: 'nouns', label: 'Nouns' },
@@ -593,11 +421,12 @@ export default function SRSDrill() {
                   ].map((st) => (
                     <button
                       key={st.id}
+                      type="button"
                       onClick={() => setVocabSubType(st.id as any)}
-                      className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-all cursor-pointer ${
+                      className={`rounded-full px-3.5 py-1.5 text-xs font-bold whitespace-nowrap transition cursor-pointer ${
                         vocabSubType === st.id
-                          ? 'bg-[#E8633A] text-white dark:bg-white dark:text-[#111111]'
-                          : 'bg-[#f7f4f7] dark:bg-white/10 text-[#6a6670] dark:text-slate-300 hover:text-[#111111] dark:hover:text-white'
+                          ? 'bg-[#E8633A] text-white'
+                          : 'bg-[#F5F5F6] dark:bg-white/10 text-stone-600 dark:text-stone-300 hover:text-[#181814] dark:hover:text-white'
                       }`}
                     >
                       {st.label}
@@ -605,8 +434,9 @@ export default function SRSDrill() {
                   ))}
                 </div>
                 <button
+                  type="button"
                   onClick={() => setActiveTab('vocab')}
-                  className="inline-flex items-center gap-1 text-xs font-bold text-[#6a6670] hover:text-[#111111] dark:hover:text-white cursor-pointer"
+                  className="inline-flex items-center gap-1 text-xs font-bold text-[#E8633A] hover:underline cursor-pointer"
                 >
                   <span>Browse all words</span>
                   <ChevronRight className="h-3.5 w-3.5" />
@@ -615,32 +445,30 @@ export default function SRSDrill() {
             )}
           </div>
 
-          {/* STEP 2: STUDY OPTIONS */}
-          <div className="rounded-[26px] border border-black/5 dark:border-white/10 bg-white dark:bg-[#141416] p-5 sm:p-6 shadow-xs space-y-5">
+          {/* Step 2: Study Options & Start */}
+          <div className="rounded-[28px] border border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] p-5 sm:p-6 shadow-xs space-y-4">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#E8633A] text-white dark:bg-white dark:text-[#111111] text-xs font-black">
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#E8633A] text-white text-xs font-black">
                 2
               </span>
-              <h2 className="text-sm font-bold text-[#111111] dark:text-white">
-                Study Options
-              </h2>
+              <h2 className="text-sm font-bold text-[#181814] dark:text-white">Session Options</h2>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {/* Card Count */}
               <div className="space-y-1.5">
-                <label className="text-[11px] font-bold uppercase tracking-wider text-[#6a6670] dark:text-slate-400">
+                <label className="text-[11px] font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">
                   Deck Size
                 </label>
-                <div className="grid grid-cols-4 gap-1.5 rounded-2xl bg-[#f7f4f7] dark:bg-white/5 p-1 border border-black/5 dark:border-white/10">
+                <div className="grid grid-cols-4 gap-1.5 rounded-2xl bg-[#F5F5F6] dark:bg-white/5 p-1 border border-stone-200/70 dark:border-white/10">
                   {[10, 20, 30, 50].map((count) => (
                     <button
                       key={count}
+                      type="button"
                       onClick={() => setCardCount(count)}
-                      className={`py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                      className={`py-2 rounded-xl text-xs font-bold transition cursor-pointer ${
                         cardCount === count
-                          ? 'bg-[#E8633A] text-white dark:bg-white dark:text-[#111111] shadow-xs'
-                          : 'text-[#6a6670] dark:text-slate-300 hover:text-[#111111] dark:hover:text-white'
+                          ? 'bg-[#E8633A] text-white shadow-xs'
+                          : 'text-stone-600 dark:text-stone-300 hover:text-[#181814] dark:hover:text-white'
                       }`}
                     >
                       {count}
@@ -649,12 +477,11 @@ export default function SRSDrill() {
                 </div>
               </div>
 
-              {/* Prompt Mode */}
               <div className="space-y-1.5">
-                <label className="text-[11px] font-bold uppercase tracking-wider text-[#6a6670] dark:text-slate-400">
+                <label className="text-[11px] font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">
                   Prompt Mode
                 </label>
-                <div className="grid grid-cols-3 gap-1.5 rounded-2xl bg-[#f7f4f7] dark:bg-white/5 p-1 border border-black/5 dark:border-white/10">
+                <div className="grid grid-cols-3 gap-1.5 rounded-2xl bg-[#F5F5F6] dark:bg-white/5 p-1 border border-stone-200/70 dark:border-white/10">
                   {[
                     { id: 'recognition', label: '日 → Eng' },
                     { id: 'recall', label: 'Eng → 日' },
@@ -662,11 +489,12 @@ export default function SRSDrill() {
                   ].map((mode) => (
                     <button
                       key={mode.id}
+                      type="button"
                       onClick={() => setDirection(mode.id as FlashcardDirection)}
-                      className={`py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                      className={`py-2 rounded-xl text-xs font-bold transition cursor-pointer ${
                         direction === mode.id
-                          ? 'bg-[#E8633A] text-white dark:bg-white dark:text-[#111111] shadow-xs'
-                          : 'text-[#6a6670] dark:text-slate-300 hover:text-[#111111] dark:hover:text-white'
+                          ? 'bg-[#E8633A] text-white shadow-xs'
+                          : 'text-stone-600 dark:text-stone-300 hover:text-[#181814] dark:hover:text-white'
                       }`}
                     >
                       {mode.label}
@@ -675,93 +503,59 @@ export default function SRSDrill() {
                 </div>
               </div>
 
-              {/* Shuffle Toggle */}
-              <div className="flex items-center justify-between rounded-2xl border border-black/5 dark:border-white/10 bg-[#faf8fa] dark:bg-[#1a1a1d] px-4 py-3">
-                <span className="text-xs font-bold text-[#111111] dark:text-white">
-                  Shuffle cards
-                </span>
-                <button
-                  onClick={() => setIsShuffle(!isShuffle)}
-                  className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors ${
-                    isShuffle ? 'bg-[#E8633A] text-white' : 'bg-slate-300 dark:bg-slate-700'
+              <button
+                type="button"
+                onClick={() => setIsShuffle(!isShuffle)}
+                className="flex items-center justify-between rounded-2xl border border-stone-200/80 dark:border-white/10 bg-[#FBF7F2] lg:bg-[#F5F5F6] dark:bg-white/5 px-4 py-3 cursor-pointer"
+              >
+                <span className="text-xs font-bold text-[#181814] dark:text-white">Shuffle cards</span>
+                <span
+                  className={`relative inline-flex h-6 w-11 shrink-0 rounded-full p-0.5 transition-colors ${
+                    isShuffle ? 'bg-[#E8633A]' : 'bg-stone-300 dark:bg-stone-700'
                   }`}
                 >
                   <span
-                    className={`pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white dark:bg-[#141416] shadow-xs transition ${
+                    className={`inline-block h-5 w-5 rounded-full bg-white shadow-xs transition-transform ${
                       isShuffle ? 'translate-x-5' : 'translate-x-0'
                     }`}
                   />
-                </button>
-              </div>
-
-              {/* Audio Auto-Play Toggle */}
-              <div className="flex items-center justify-between rounded-2xl border border-black/5 dark:border-white/10 bg-[#faf8fa] dark:bg-[#1a1a1d] px-4 py-3">
-                <span className="text-xs font-bold text-[#111111] dark:text-white">
-                  Auto-play audio
                 </span>
-                <button
-                  onClick={() => setAutoPlayAudio(!autoPlayAudio)}
-                  className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors ${
-                    autoPlayAudio ? 'bg-[#E8633A] text-white' : 'bg-slate-300 dark:bg-slate-700'
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setAutoPlayAudio(!autoPlayAudio)}
+                className="flex items-center justify-between rounded-2xl border border-stone-200/80 dark:border-white/10 bg-[#FBF7F2] lg:bg-[#F5F5F6] dark:bg-white/5 px-4 py-3 cursor-pointer"
+              >
+                <span className="text-xs font-bold text-[#181814] dark:text-white">Auto-play audio</span>
+                <span
+                  className={`relative inline-flex h-6 w-11 shrink-0 rounded-full p-0.5 transition-colors ${
+                    autoPlayAudio ? 'bg-[#E8633A]' : 'bg-stone-300 dark:bg-stone-700'
                   }`}
                 >
                   <span
-                    className={`pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white dark:bg-[#141416] shadow-xs transition ${
+                    className={`inline-block h-5 w-5 rounded-full bg-white shadow-xs transition-transform ${
                       autoPlayAudio ? 'translate-x-5' : 'translate-x-0'
                     }`}
                   />
-                </button>
-              </div>
+                </span>
+              </button>
             </div>
 
-            {/* Card Accent Color */}
-            <div className="space-y-2 pt-2 border-t border-black/5 dark:border-white/10">
-              <label className="text-[11px] font-bold uppercase tracking-wider text-[#6a6670] dark:text-slate-400 flex items-center gap-1.5">
-                <Palette className="h-3.5 w-3.5" />
-                <span>Card Accent Color</span>
-              </label>
-              <div className="flex flex-nowrap overflow-x-auto scrollbar-none lg:flex-wrap gap-2 pb-0.5 lg:pb-0">
-                <button
-                  onClick={() => setColorTheme('auto')}
-                  className={`rounded-full px-3.5 py-1.5 text-xs font-bold border transition-all cursor-pointer ${
-                    colorTheme === 'auto'
-                      ? 'border-[#E8633A] bg-[#E8633A] text-white dark:bg-white dark:text-[#111111]'
-                      : 'border-black/10 dark:border-white/15 bg-white dark:bg-[#1a1a1d] text-[#6a6670] dark:text-slate-300 hover:text-[#111111]'
-                  }`}
-                >
-                  Auto
-                </button>
-                {(['sakura', 'indigo', 'matcha', 'amber', 'violet', 'black'] as const).map((tk) => {
-                  const cfg = THEME_CONFIGS[tk];
-                  const isSelected = colorTheme === tk;
-                  return (
-                    <button
-                      key={tk}
-                      onClick={() => setColorTheme(tk)}
-                      className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-bold border transition-all cursor-pointer ${
-                        isSelected
-                          ? 'border-[#E8633A] bg-[#f7f4f7] dark:bg-white/15 text-[#111111] dark:text-white ring-1 ring-[#111111]/20 dark:ring-white/30'
-                          : 'border-black/10 dark:border-white/15 bg-white dark:bg-[#1a1a1d] text-[#6a6670] dark:text-slate-300 hover:text-[#111111]'
-                      }`}
-                    >
-                      <span className={`h-3 w-3 rounded-full ${cfg.dotColor}`} />
-                      <span>{cfg.name.split(' ')[0]}</span>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            {/* Launch Bar */}
-            <div className="pt-4 border-t border-black/5 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <p className="text-xs text-[#6a6670] dark:text-slate-300">
-                <strong className="text-[#111111] dark:text-white">{TOPIC_OPTIONS.find(t => t.id === selectedTopic)?.title}</strong> · {selectedLevel} · {cardCount} Cards
+            <div className="pt-4 border-t border-stone-200/70 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <p className="text-xs text-stone-500 dark:text-stone-400">
+                <strong className="text-[#181814] dark:text-white">{selectedTopicObj?.title}</strong>
+                {selectedChapter !== 'ALL' && chapterOptions
+                  ? ` · ${chapterOptions.find((o) => o.value === selectedChapter)?.label}`
+                  : ''}{' '}
+                · {selectedLevel} · {cardCount} Cards
               </p>
 
               <button
+                type="button"
                 onClick={handleGenerateDeck}
                 disabled={isLoading}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-[#E8633A] text-white text-xs font-bold shadow-sm hover:opacity-90 transition-opacity disabled:opacity-50 cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-bold shadow-xs transition disabled:opacity-50 cursor-pointer"
               >
                 {isLoading ? (
                   <>
@@ -780,97 +574,57 @@ export default function SRSDrill() {
         </div>
       )}
 
-      {/* ========================================================================= */}
-      {/* SCENARIO 2: ACTIVE FLASHCARD STUDY SESSION                                */}
-      {/* ========================================================================= */}
       {viewState === 'study' && activeCard && (
-        <div className="space-y-6 animate-in zoom-in-95 duration-200">
-          
-          {/* Top Session Control Bar */}
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-2xl border border-black/5 dark:border-white/10 bg-white dark:bg-[#141416] p-4 shadow-xs transition-colors">
-            
-            <div className="flex items-center space-x-3">
-              <button
-                onClick={() => setViewState('wizard')}
-                className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl border border-black/5 dark:border-white/15 bg-[#f7f4f7] dark:bg-white/10 text-xs font-bold text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-white/10 transition-colors cursor-pointer"
-                title="Change Topic or Filters"
-              >
-                <ArrowLeft className="h-3.5 w-3.5" />
-                <span>Change Deck</span>
-              </button>
+        <div className="space-y-5">
+          {/* Top Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] px-4 py-3 shadow-xs">
+            <button
+              type="button"
+              onClick={() => setViewState('wizard')}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#F5F5F6] dark:bg-white/10 text-xs font-bold text-[#181814] dark:text-white hover:bg-stone-200/70 dark:hover:bg-white/15 transition cursor-pointer"
+            >
+              <ArrowLeft className="h-3.5 w-3.5" />
+              <span>Setup</span>
+            </button>
 
-              <div className="flex items-center space-x-2">
-                <span className="rounded-lg bg-[#E8633A] text-white dark:bg-white dark:text-[#111111] font-black text-xs px-2.5 py-1">
-                  {activeCard.level}
-                </span>
-                <span className="text-xs font-bold text-[#111111] dark:text-slate-200 uppercase tracking-wider">
-                  {TOPIC_OPTIONS.find(t => t.id === activeCard.topic)?.title || activeCard.topic}
-                </span>
-              </div>
-            </div>
-
-            {/* Quick Visibility & Audio Toggles */}
-            <div className="flex items-center space-x-2 justify-end">
+            <div className="flex items-center gap-2">
               <button
+                type="button"
                 onClick={() => setLocalShowRomaji(!localShowRomaji)}
-                className={`px-2.5 py-1.5 rounded-lg border text-xs font-bold transition-colors flex items-center space-x-1 ${
-                  localShowRomaji 
-                    ? 'border-black/10 bg-[#f7f4f7] dark:bg-white/10 text-[#3d3a44] dark:text-slate-200' 
-                    : 'border-black/5 dark:border-white/15 bg-white dark:bg-[#222226] text-slate-500'
-                }`}
-                title="Toggle Romaji Visibility"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-stone-200/80 dark:border-white/10 bg-[#FBF7F2] dark:bg-white/5 text-xs font-bold text-[#181814] dark:text-white cursor-pointer"
               >
-                {localShowRomaji ? <Eye className="h-3.5 w-3.5" /> : <EyeOff className="h-3.5 w-3.5" />}
-                <span className="hidden sm:inline">Romaji</span>
+                {localShowRomaji ? <Eye className="h-3.5 w-3.5 text-[#E8633A]" /> : <EyeOff className="h-3.5 w-3.5 text-stone-400" />}
+                <span>Romaji</span>
               </button>
-
-              {/* Theme Color Palette Selector */}
-              <div className="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-xl border border-black/5 dark:border-white/10 bg-white/90 dark:bg-[#141416] backdrop-blur-sm" title="Choose Card Color Palette">
-                <Palette className="h-3.5 w-3.5 text-slate-400 mr-0.5" />
-                {(['sakura', 'indigo', 'matcha', 'amber', 'violet'] as const).map((themeKey) => {
-                  const cfg = THEME_CONFIGS[themeKey];
-                  const isCurrent = activeThemeKey === themeKey;
-                  return (
-                    <button
-                      key={themeKey}
-                      onClick={() => setColorTheme(themeKey)}
-                      className={`h-3.5 w-3.5 rounded-full ${cfg.dotColor} transition-all cursor-pointer ${
-                        isCurrent ? 'ring-2 ring-offset-1 ring-slate-800 dark:ring-white scale-125' : 'opacity-60 hover:opacity-100 hover:scale-110'
-                      }`}
-                      title={cfg.name}
-                    />
-                  );
-                })}
-              </div>
 
               {activeCard.front.audioText && (
                 <button
+                  type="button"
                   onClick={() => playJapaneseAudio(activeCard.front.audioText!)}
-                  className="px-2.5 py-1.5 rounded-lg border border-black/5 dark:border-white/15 bg-white dark:bg-[#222226] text-[#111111] dark:text-slate-200 text-xs font-bold hover:bg-[#f7f4f7] hover:text-[#111111] transition-colors flex items-center space-x-1"
-                  title="Replay Audio (Press R)"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#E8633A]/10 text-[#E8633A] text-xs font-bold hover:bg-[#E8633A] hover:text-white transition cursor-pointer"
+                  title="Replay Audio (R)"
                 >
-                  <Volume2 className="h-3.5 w-3.5 text-[#111111] dark:text-white" />
-                  <span className="hidden sm:inline">Audio [R]</span>
+                  <Volume2 className="h-3.5 w-3.5" />
+                  <span className="hidden sm:inline">Audio</span>
                 </button>
               )}
 
-              {/* Card Counter & Prev/Next Quick Navigation */}
-              <div className="flex items-center space-x-1 pl-2 border-l border-black/5 dark:border-white/10">
+              <div className="flex items-center gap-1 pl-2 border-l border-stone-200/70 dark:border-white/10">
                 <button
+                  type="button"
                   onClick={handlePrevCard}
                   disabled={currentIndex === 0}
-                  className="p-1.5 rounded-lg border border-black/5 dark:border-white/15 bg-[#f7f4f7] dark:bg-white/10 text-[#111111] dark:text-slate-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-white/10 transition-colors cursor-pointer"
-                  title="Previous Card (Left Arrow ←)"
+                  className="p-1.5 rounded-lg bg-[#F5F5F6] dark:bg-white/10 text-[#181814] dark:text-white disabled:opacity-30 cursor-pointer"
                 >
                   <ChevronLeft className="h-4 w-4" />
                 </button>
-                <span className="text-xs font-extrabold text-[#111111] dark:text-slate-200 px-1.5 min-w-[54px] text-center">
+                <span className="text-xs font-extrabold text-[#181814] dark:text-white min-w-[48px] text-center">
                   {currentIndex + 1} / {cards.length}
                 </span>
                 <button
+                  type="button"
                   onClick={handleNextCard}
-                  className="p-1.5 rounded-lg border border-black/5 dark:border-white/15 bg-[#f7f4f7] dark:bg-white/10 text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-white/10 transition-colors cursor-pointer"
-                  title={currentIndex === cards.length - 1 ? 'Finish Session' : 'Next Card (Right Arrow →)'}
+                  className="p-1.5 rounded-lg bg-[#F5F5F6] dark:bg-white/10 text-[#181814] dark:text-white cursor-pointer"
                 >
                   <ChevronRight className="h-4 w-4" />
                 </button>
@@ -879,275 +633,259 @@ export default function SRSDrill() {
           </div>
 
           {/* Progress Bar */}
-          <div className="w-full bg-[#f7f4f7] dark:bg-white/10 h-2 rounded-full overflow-hidden">
-            <div 
-              className="bg-[#E8633A] text-white h-full transition-all duration-300 ease-out"
+          <div className="w-full bg-stone-200/70 dark:bg-white/10 h-2 rounded-full overflow-hidden">
+            <div
+              className="bg-[#E8633A] h-full transition-all duration-300"
               style={{ width: `${((currentIndex + 1) / cards.length) * 100}%` }}
             />
           </div>
 
-          {/* Card Container with Flanking Desktop Prev/Next Buttons */}
-          <div className="relative flex items-center gap-2 sm:gap-4">
+          {/* Flashcard */}
+          <div className="flex items-center gap-3">
             <button
+              type="button"
               onClick={handlePrevCard}
               disabled={currentIndex === 0}
-              className="hidden md:flex h-12 w-12 rounded-2xl border border-black/5 dark:border-white/10 bg-white/90 dark:bg-[#141416] items-center justify-center text-[#111111] dark:text-slate-200 shadow-sm hover:scale-105 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-white/10 disabled:opacity-20 disabled:hover:scale-100 disabled:cursor-not-allowed transition-all shrink-0 cursor-pointer"
-              title="Previous Card (←)"
+              className="hidden md:flex h-11 w-11 rounded-2xl border border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] items-center justify-center text-[#181814] dark:text-white disabled:opacity-25 cursor-pointer shrink-0"
             >
-              <ChevronLeft className="h-6 w-6" />
+              <ChevronLeft className="h-5 w-5" />
             </button>
 
-            {/* 3D Interactive Flashcard with Dynamic Ambient Glow */}
-            <div className="flex-1 relative group">
-              {/* Outer Ambient Glow */}
-              <div className={`absolute -inset-1 rounded-[32px] bg-gradient-to-r ${activeTheme.cardGlow} blur-xl opacity-60 group-hover:opacity-100 transition duration-500`} />
-
-              <div 
-                onClick={handleFlip}
-                className={`relative cursor-pointer min-h-[400px] rounded-3xl border ${activeTheme.cardBorder} ${activeTheme.cardBg} p-8 sm:p-10 flex flex-col items-center justify-center text-center shadow-xl dark:shadow-2xl transition-all duration-300 hover:scale-[1.008] select-none backdrop-blur-md`}
-              >
-                {/* Top Tag Badges */}
-                <div className="absolute top-5 left-6 flex items-center space-x-2">
-                  <span className={`text-[10px] font-black uppercase tracking-wider rounded-lg px-2.5 py-1 border ${activeTheme.tagBg} ${activeTheme.tagBorder} ${activeTheme.tagText}`}>
-                    {activeCard.front.subtext || activeCard.topic}
-                  </span>
-                </div>
-
-                <span className="absolute top-5 right-6 text-xs text-[#6a6670] dark:text-slate-300 flex items-center space-x-1 transition-colors">
-                  <RotateCw className="h-3.5 w-3.5" />
-                  <span>{!isFlipped ? 'Click to reveal meaning' : 'Click to flip back'}</span>
+            <div
+              onClick={handleFlip}
+              className="flex-1 relative cursor-pointer min-h-[380px] rounded-[28px] border border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] p-6 sm:p-10 flex flex-col items-center justify-center text-center shadow-sm hover:border-[#E8633A]/50 transition select-none"
+            >
+              <div className="w-full flex items-center justify-between mb-6">
+                <span className="text-[11px] font-bold uppercase tracking-wider rounded-full px-3 py-1 bg-[#E8633A]/10 text-[#E8633A]">
+                  {activeCard.front.subtext || activeCard.topic}
                 </span>
-
-                {/* FRONT FACE (When not flipped) */}
-                {!isFlipped ? (
-                  <div className="space-y-4 my-auto w-full animate-in fade-in duration-200">
-                    <div 
-                      translate="no" 
-                      className={`notranslate font-jp font-black ${activeTheme.primaryText} tracking-wider px-4 transition-transform group-hover:scale-105 ${
-                        activeCard.front.primary.length > 25 
-                          ? 'text-xl sm:text-2xl leading-relaxed text-left' 
-                          : activeCard.front.primary.length > 10
-                            ? 'text-3xl sm:text-4xl'
-                            : 'text-5xl sm:text-7xl'
-                      }`}
-                    >
-                      {activeCard.front.primary}
-                    </div>
-
-                {/* Sub-prompt / Reading (if recognition mode) */}
-                {activeCard.front.reading && activeCard.front.reading !== activeCard.front.primary && (
-                  <p className="text-sm font-bold text-[#111111] dark:text-slate-200">
-                    {activeCard.front.reading}
-                  </p>
-                )}
-
-                {localShowRomaji && activeCard.front.romaji && (
-                  <p className={`text-xs font-mono font-bold ${activeTheme.tagText}`}>
-                    /{activeCard.front.romaji}/
-                  </p>
-                )}
-
-                <p className="text-xs text-[#111111] dark:text-slate-200 pt-4">
-                  Tap card or press <kbd className="rounded bg-[#f7f4f7] dark:bg-white/10 px-2 py-0.5 text-[10px] font-mono font-bold text-[#111111] dark:text-slate-200 border border-black/5 dark:border-white/15">Space</kbd> to reveal meaning &amp; answer
-                </p>
+                <span className="text-xs text-stone-400 flex items-center gap-1">
+                  <RotateCw className="h-3.5 w-3.5" />
+                  <span>{!isFlipped ? 'Tap to reveal' : 'Tap to flip'}</span>
+                </span>
               </div>
-            ) : (
-              /* BACK FACE (When flipped) */
-              <div className="space-y-5 my-auto w-full animate-in zoom-in-95 duration-200 text-left sm:text-center max-w-2xl">
-                
-                {/* Primary Meaning */}
-                <div className="space-y-1">
-                  <span className={`text-[10px] font-black uppercase tracking-wider block ${activeTheme.tagText}`}>
-                    Meaning
-                  </span>
-                  <div className="text-2xl sm:text-3xl font-black text-[#111111] dark:text-white leading-tight">
-                    {activeCard.back.primaryMeaning}
+
+              {!isFlipped ? (
+                <div className="space-y-4 my-auto w-full">
+                  <div
+                    translate="no"
+                    className={`notranslate font-jp font-black text-[#181814] dark:text-white tracking-wide ${
+                      activeCard.front.primary.length > 25
+                        ? 'text-xl sm:text-2xl leading-relaxed'
+                        : activeCard.front.primary.length > 10
+                        ? 'text-3xl sm:text-4xl'
+                        : 'text-5xl sm:text-7xl'
+                    }`}
+                  >
+                    {activeCard.front.primary}
                   </div>
-                  {activeCard.back.secondaryMeanings && activeCard.back.secondaryMeanings.length > 0 && (
-                    <p className={`text-xs font-semibold ${activeTheme.tagText}`}>
-                      Also: {activeCard.back.secondaryMeanings.join(', ')}
+
+                  {activeCard.front.reading && activeCard.front.reading !== activeCard.front.primary && (
+                    <p className="text-sm font-bold text-stone-500 dark:text-stone-300">
+                      {activeCard.front.reading}
                     </p>
                   )}
-                </div>
 
-                {/* Reading & Romaji */}
-                <div className="flex flex-wrap items-center justify-center gap-2 pt-2 border-t border-slate-200/80 dark:border-white/10">
-                  <span translate="no" className="notranslate font-jp text-lg font-bold text-[#111111] dark:text-slate-200">
-                    {activeCard.back.reading}
-                  </span>
-                  {localShowRomaji && activeCard.back.romaji && (
-                    <span className={`text-xs font-mono font-bold ${activeTheme.tagText}`}>
-                      /{activeCard.back.romaji}/
-                    </span>
+                  {localShowRomaji && activeCard.front.romaji && (
+                    <p className="text-xs font-mono font-semibold text-[#E8633A]">
+                      /{activeCard.front.romaji}/
+                    </p>
                   )}
-                  {activeCard.back.partOfSpeech && (
-                    <span className="text-[11px] rounded-md bg-[#f7f4f7] dark:bg-white/10 px-2 py-0.5 text-[#111111] dark:text-slate-200 font-semibold">
-                      {activeCard.back.partOfSpeech}
-                    </span>
-                  )}
-                </div>
 
-                {/* Example Sentence (if available) */}
-                {activeCard.back.exampleJapanese && (
-                  <div className={`p-4 rounded-2xl ${activeTheme.exampleBox} border ${activeTheme.exampleBorder} space-y-1.5 text-left shadow-xs backdrop-blur-sm`}>
-                    <div className="flex items-center justify-between">
-                      <span className="text-[10px] font-black uppercase text-slate-500 tracking-wider">
-                        Contextual Example
+                  <p className="text-xs text-stone-400 pt-4">
+                    Press <kbd className="rounded bg-[#F5F5F6] dark:bg-white/10 px-2 py-0.5 text-[10px] font-mono font-bold text-[#181814] dark:text-white">Space</kbd> to flip
+                  </p>
+                </div>
+              ) : (
+                <div className="space-y-5 my-auto w-full max-w-2xl text-center">
+                  <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
+                    <div className="space-y-1.5 flex-1">
+                      <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#E8633A] block">
+                        Meaning
                       </span>
-                      <button
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          playJapaneseAudio(activeCard.back.exampleJapanese!);
-                        }}
-                        className="text-xs text-[#111111] dark:text-white hover:text-[#111111] flex items-center space-x-1"
-                      >
-                        <Volume2 className="h-3 w-3" />
-                        <span>Play</span>
-                      </button>
+                      <div className="text-2xl sm:text-3xl font-black text-[#181814] dark:text-white leading-tight">
+                        {activeCard.back.primaryMeaning}
+                      </div>
+                      {activeCard.back.secondaryMeanings && activeCard.back.secondaryMeanings.length > 0 && (
+                        <p className="text-xs font-semibold text-stone-500 dark:text-stone-400">
+                          Also: {activeCard.back.secondaryMeanings.join(', ')}
+                        </p>
+                      )}
                     </div>
-                    <p translate="no" className="notranslate font-jp text-sm font-bold text-[#111111] dark:text-white">
-                      {activeCard.back.exampleJapanese}
-                    </p>
-                    {localShowRomaji && activeCard.back.exampleRomaji && (
-                      <p className="text-xs text-[#3d3a44] dark:text-slate-200 font-mono">
-                        {activeCard.back.exampleRomaji}
-                      </p>
-                    )}
-                    {activeCard.back.exampleEnglish && (
-                      <p className="text-xs text-[#111111] dark:text-slate-200 font-medium">
-                        {activeCard.back.exampleEnglish}
-                      </p>
+
+                    {activeCard.back.imageUrl && (
+                      <LearningImage
+                        src={activeCard.back.imageUrl}
+                        alt={activeCard.back.primaryMeaning}
+                        className="w-20 h-20 sm:w-24 sm:h-24"
+                      />
                     )}
                   </div>
-                )}
 
-                {/* Extra Notes / Nuance */}
-                {activeCard.back.notes && (
-                  <p className="text-xs text-[#111111] dark:text-slate-200 italic">
-                    💡 {typeof activeCard.back.notes === 'string' 
-                          ? activeCard.back.notes 
-                          : ((activeCard.back.notes as any)?.visualMnemonic || (activeCard.back.notes as any)?.originStory || '')}
-                  </p>
-                )}
+                  <div className="flex flex-wrap items-center justify-center gap-2 pt-3 border-t border-stone-200/70 dark:border-white/10">
+                    <span translate="no" className="notranslate font-jp text-lg font-bold text-[#181814] dark:text-white">
+                      {activeCard.back.reading}
+                    </span>
+                    {localShowRomaji && activeCard.back.romaji && (
+                      <span className="text-xs font-mono font-bold text-[#E8633A]">
+                        /{activeCard.back.romaji}/
+                      </span>
+                    )}
+                    {activeCard.back.partOfSpeech && (
+                      <span className="text-[11px] rounded-full bg-[#F5F5F6] dark:bg-white/10 px-2.5 py-0.5 text-stone-600 dark:text-stone-300 font-semibold">
+                        {activeCard.back.partOfSpeech}
+                      </span>
+                    )}
+                  </div>
 
-                {/* Quick Kanji Details Button if Kanji is present */}
-                {(() => {
-                  const kanjiMatch = (activeCard.front.primary + ' ' + (activeCard.front.audioText || '')).match(/[\u4e00-\u9faf]/);
-                  const targetKanji = kanjiMatch ? kanjiMatch[0] : null;
-                  if (!targetKanji) return null;
-                  return (
-                    <div className="pt-2 flex justify-center">
-                      <button
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setSelectedKanjiForModal(targetKanji);
-                        }}
-                        className="px-3.5 py-2 rounded-xl border border-black/15 dark:border-white/20 bg-[#f7f4f7] dark:bg-white/10 text-[#111111] dark:text-white text-xs font-bold hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-rose-900/40 transition-colors flex items-center space-x-1.5 shadow-2xs cursor-pointer"
-                        title={`View ${targetKanji} puzzle breakdown and origin story`}
-                      >
-                        <Sparkles className="w-3.5 h-3.5 text-[#111111] dark:text-white" />
-                        <span>View Kanji Story &amp; Puzzle ({targetKanji})</span>
-                      </button>
+                  {activeCard.back.exampleJapanese && (
+                    <div className="p-4 rounded-2xl bg-[#FBF7F2] dark:bg-white/5 border border-stone-200/70 dark:border-white/10 space-y-1 text-left">
+                      <div className="flex items-center justify-between">
+                        <span className="text-[10px] font-extrabold uppercase text-stone-400 tracking-wider">
+                          Example
+                        </span>
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            playJapaneseAudio(activeCard.back.exampleJapanese!);
+                          }}
+                          className="text-xs font-bold text-[#E8633A] flex items-center gap-1 cursor-pointer"
+                        >
+                          <Volume2 className="h-3 w-3" />
+                          <span>Play</span>
+                        </button>
+                      </div>
+                      <p translate="no" className="notranslate font-jp text-sm font-bold text-[#181814] dark:text-white">
+                        {activeCard.back.exampleJapanese}
+                      </p>
+                      {localShowRomaji && activeCard.back.exampleRomaji && (
+                        <p className="text-xs text-stone-500 font-mono">{activeCard.back.exampleRomaji}</p>
+                      )}
+                      {activeCard.back.exampleEnglish && (
+                        <p className="text-xs text-stone-700 dark:text-stone-300 font-medium">
+                          {activeCard.back.exampleEnglish}
+                        </p>
+                      )}
                     </div>
-                  );
-                })()}
+                  )}
 
-              </div>
-            )}
-            </div>
+                  {(() => {
+                    const kanjiMatch = (activeCard.front.primary + ' ' + (activeCard.front.audioText || '')).match(/[\u4e00-\u9faf]/);
+                    const targetKanji = kanjiMatch ? kanjiMatch[0] : null;
+                    if (!targetKanji) return null;
+                    return (
+                      <div className="flex justify-center">
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setSelectedKanjiForModal(targetKanji);
+                          }}
+                          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#F5F5F6] dark:bg-white/10 text-[#181814] dark:text-white text-xs font-bold hover:bg-[#E8633A]/10 hover:text-[#E8633A] transition cursor-pointer"
+                        >
+                          <Sparkles className="w-3.5 h-3.5 text-[#E8633A]" />
+                          <span>Inspect Kanji ({targetKanji})</span>
+                        </button>
+                      </div>
+                    );
+                  })()}
+                </div>
+              )}
             </div>
 
             <button
+              type="button"
               onClick={handleNextCard}
-              className="hidden md:flex h-12 w-12 rounded-2xl border border-black/5 dark:border-white/10 bg-white/90 dark:bg-[#141416] items-center justify-center text-[#111111] dark:text-slate-200 shadow-sm hover:scale-105 hover:bg-[#efeaf0] dark:hover:bg-white/10 transition-all shrink-0 cursor-pointer"
-              title={currentIndex === cards.length - 1 ? 'Finish Session' : 'Next Card (→)'}
+              className="hidden md:flex h-11 w-11 rounded-2xl border border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] items-center justify-center text-[#181814] dark:text-white cursor-pointer shrink-0"
             >
-              <ChevronRight className="h-6 w-6" />
+              <ChevronRight className="h-5 w-5" />
             </button>
           </div>
 
+          {/* Rating Controls */}
+          {isFlipped && (
+            <div className="grid grid-cols-4 gap-2.5 max-w-xl mx-auto">
+              {[
+                { grade: 1 as const, label: 'Again', sub: '1', cls: 'border-red-200 bg-red-50 text-red-700 hover:bg-red-100 dark:bg-red-500/10 dark:text-red-300 dark:border-red-500/30' },
+                { grade: 2 as const, label: 'Hard', sub: '2', cls: 'border-amber-200 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:bg-amber-500/10 dark:text-amber-300 dark:border-amber-500/30' },
+                { grade: 3 as const, label: 'Good', sub: '3', cls: 'border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-500/10 dark:text-emerald-300 dark:border-emerald-500/30' },
+                { grade: 4 as const, label: 'Easy', sub: '4', cls: 'border-[#E8633A]/30 bg-[#E8633A] text-white hover:bg-[#D5552E]' },
+              ].map((btn) => (
+                <button
+                  key={btn.grade}
+                  type="button"
+                  onClick={() => handleRate(btn.grade)}
+                  className={`rounded-2xl border py-3 px-2 text-center transition cursor-pointer ${btn.cls}`}
+                >
+                  <span className="block text-xs font-extrabold">{btn.label}</span>
+                  <span className="block text-[10px] opacity-75 font-mono">[{btn.sub}]</span>
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       )}
 
-      {/* ========================================================================= */}
-      {/* SCENARIO 3: SESSION COMPLETED & REVIEW SUMMARY                            */}
-      {/* ========================================================================= */}
       {viewState === 'summary' && (
-        <div className="rounded-3xl border border-black/5 dark:border-white/10 bg-white dark:bg-[#141416] p-8 sm:p-12 space-y-8 text-center shadow-md animate-in zoom-in-95 duration-200">
-          
-          <div className="inline-flex p-4 rounded-full bg-[#f7f4f7] dark:bg-white/10 border border-black/10 dark:border-white/15 text-[#3d3a44] dark:text-slate-200 shadow-sm">
-            <Trophy className="h-12 w-12" />
+        <div className="rounded-[28px] border border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] p-8 sm:p-12 space-y-6 text-center shadow-xs">
+          <div className="inline-flex p-4 rounded-full bg-[#E8633A]/10 text-[#E8633A]">
+            <Trophy className="h-10 w-10" />
           </div>
 
-          <div className="space-y-2">
-            <h2 className="text-3xl font-black text-[#111111] dark:text-white">
-                  You finished your cards!
+          <div className="space-y-1.5">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#181814] dark:text-white">
+              Session Complete!
             </h2>
-            <p className="text-xs sm:text-sm text-[#111111] dark:text-slate-200 max-w-md mx-auto">
-              You reviewed <strong className="text-[#111111] dark:text-white">{cards.length} cards</strong> in <strong className="text-[#111111] dark:text-white">{TOPIC_OPTIONS.find(t => t.id === selectedTopic)?.title}</strong> ({selectedLevel}).
+            <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400">
+              Reviewed <strong className="text-[#181814] dark:text-white">{cards.length} cards</strong> in{' '}
+              <strong className="text-[#181814] dark:text-white">{selectedTopicObj?.title}</strong> ({selectedLevel}).
             </p>
           </div>
 
-          {/* Score & Breakdown Cards */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-lg mx-auto">
-            <div className="p-3.5 rounded-2xl bg-[#f7f4f7] dark:bg-white/10 border border-black/10 dark:border-white/15">
-              <span className="text-[10px] font-bold text-[#3d3a44] dark:text-slate-200 block uppercase">Easy</span>
-              <span className="text-xl font-black text-[#111111] dark:text-white">
-                {Object.values(ratings).filter(r => r === 4).length}
-              </span>
-            </div>
-
-            <div className="p-3.5 rounded-2xl bg-[#f7f4f7] dark:bg-white/10 border border-black/10 dark:border-white/15">
-              <span className="text-[10px] font-bold text-[#3d3a44] dark:text-slate-200 block uppercase">Good</span>
-              <span className="text-xl font-black text-[#111111] dark:text-white">
-                {Object.values(ratings).filter(r => r === 3).length}
-              </span>
-            </div>
-
-            <div className="p-3.5 rounded-2xl bg-[#f7f4f7] dark:bg-white/10 border border-black/10 dark:border-white/15">
-              <span className="text-[10px] font-bold text-[#3d3a44] dark:text-slate-200 block uppercase">Hard</span>
-              <span className="text-xl font-black text-[#111111] dark:text-white">
-                {Object.values(ratings).filter(r => r === 2).length}
-              </span>
-            </div>
-
-            <div className="p-3.5 rounded-2xl bg-[#f7f4f7]/50 dark:bg-white/10 border border-black/10 dark:border-white/15">
-              <span className="text-[10px] font-bold text-[#111111] dark:text-white block uppercase">Again</span>
-              <span className="text-xl font-black text-[#111111] dark:text-white">
-                {Object.values(ratings).filter(r => r === 1).length}
-              </span>
-            </div>
+            {[
+              { label: 'Easy', grade: 4 },
+              { label: 'Good', grade: 3 },
+              { label: 'Hard', grade: 2 },
+              { label: 'Again', grade: 1 },
+            ].map((s) => (
+              <div key={s.label} className="p-3.5 rounded-2xl bg-[#FBF7F2] dark:bg-white/5 border border-stone-200/70 dark:border-white/10">
+                <span className="text-[10px] font-bold text-stone-500 block uppercase">{s.label}</span>
+                <span className="text-xl font-black text-[#181814] dark:text-white">
+                  {Object.values(ratings).filter((r) => r === s.grade).length}
+                </span>
+              </div>
+            ))}
           </div>
 
-          {/* Action Buttons */}
-          <div className="pt-4 border-t border-black/5 dark:border-white/15 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div className="pt-4 border-t border-stone-200/70 dark:border-white/10 flex flex-col sm:flex-row items-center justify-center gap-3">
             {missedCards.length > 0 && (
               <button
+                type="button"
                 onClick={handleDrillMissedOnly}
-                className="w-full sm:w-auto px-6 py-3 rounded-2xl bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-black shadow-md shadow-xs transition-all cursor-pointer"
+                className="w-full sm:w-auto px-6 py-3 rounded-full bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-bold cursor-pointer"
               >
-                Drill Missed Cards ({missedCards.length})
+                Drill Missed ({missedCards.length})
               </button>
             )}
-
             <button
+              type="button"
               onClick={handleRestartSameDeck}
-              className="w-full sm:w-auto px-6 py-3 rounded-2xl border border-black/5 dark:border-white/15 bg-[#f7f4f7] dark:bg-white/10 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-white/10 text-[#111111] dark:text-slate-200 text-xs font-bold transition-all cursor-pointer"
+              className="w-full sm:w-auto px-6 py-3 rounded-full border border-stone-200/80 dark:border-white/10 bg-[#F5F5F6] dark:bg-white/10 text-[#181814] dark:text-white text-xs font-bold cursor-pointer"
             >
-              Restart Same Deck
+              Restart Deck
             </button>
-
             <button
+              type="button"
               onClick={() => setViewState('wizard')}
-              className="w-full sm:w-auto px-6 py-3 rounded-2xl bg-[#E8633A] text-white dark:bg-white dark:text-[#111111] dark:text-slate-900 text-xs font-black hover:bg-slate-800 dark:hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-white/10 transition-all cursor-pointer"
+              className="w-full sm:w-auto px-6 py-3 rounded-full bg-[#181814] dark:bg-white text-white dark:text-[#181814] text-xs font-bold cursor-pointer"
             >
-              Create New Deck (Change Topic &amp; Level)
+              New Topic / Deck
             </button>
           </div>
-
         </div>
       )}
-
     </div>
   );
 }

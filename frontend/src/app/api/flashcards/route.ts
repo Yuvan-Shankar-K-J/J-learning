@@ -189,6 +189,7 @@ export async function GET(request: NextRequest) {
   const isShuffle = searchParams.get('shuffle') !== 'false';
   const direction = (searchParams.get('direction') || 'recognition') as 'recognition' | 'recall' | 'audio';
   const subType = searchParams.get('subType') || 'all';
+  const chapter = searchParams.get('chapter') || 'ALL';
 
   let rawItems: any[] = [];
 
@@ -233,10 +234,10 @@ export async function GET(request: NextRequest) {
       break;
   }
 
-  // Filter by JLPT level
+  // Filter by JLPT level & optional chapter/topic
   let filtered = rawItems;
   if (level !== 'ALL') {
-    filtered = rawItems.filter(item => {
+    filtered = filtered.filter(item => {
       const itemLevel = item.jlpt || item.level;
       if (!itemLevel) return true;
       if (itemLevel === level) return true;
@@ -244,6 +245,9 @@ export async function GET(request: NextRequest) {
       if (level === 'N5' && itemLevel === 'Pre-N5') return true;
       return false;
     });
+  }
+  if (chapter && chapter !== 'ALL') {
+    filtered = filtered.filter(item => (item.categoryId || item.category) === chapter);
   }
 
   const totalAvailable = filtered.length;
@@ -269,6 +273,7 @@ export async function GET(request: NextRequest) {
         const primaryMeaning = (item.meanings && item.meanings[0]) || item.meaning || item.english || 'Vocabulary word';
         const secondary = (item.meanings && item.meanings.slice(1)) || [];
         const ex = item.exampleSentences && item.exampleSentences[0];
+        const safeVocabId = String(cardId).replace(/[^a-zA-Z0-9_-]/g, '_');
 
         return {
           id: cardId,
@@ -291,7 +296,8 @@ export async function GET(request: NextRequest) {
             exampleReading: ex?.furigana,
             exampleRomaji: ex?.romaji,
             exampleEnglish: ex?.english,
-            notes: item.nuanceNotes || (secondary.length > 0 ? `Also: ${secondary.join(', ')}` : undefined)
+            notes: item.nuanceNotes || (secondary.length > 0 ? `Also: ${secondary.join(', ')}` : undefined),
+            imageUrl: `https://svjiebpiboaeacdrzery.supabase.co/storage/v1/object/public/learning-media/vocab/${safeVocabId}.svg`
           }
         };
       }
@@ -336,6 +342,7 @@ export async function GET(request: NextRequest) {
         const kun = (item.readings?.kunyomi || []).map((k: any) => k.kana).slice(0, 3).join('、');
         const meanings = (item.meanings || []).slice(0, 3).join(', ');
         const compound = item.compounds && item.compounds[0];
+        const kHex = literal ? literal.codePointAt(0)?.toString(16).padStart(5, '0') : null;
 
         return {
           id: cardId,
@@ -357,7 +364,8 @@ export async function GET(request: NextRequest) {
             exampleEnglish: compound ? compound.english || compound.meaning : undefined,
             notes: typeof item.etymology === 'string' 
               ? item.etymology 
-              : item.etymology?.visualMnemonic || item.etymology?.originStory || (typeof compound?.kanjiMix === 'string' ? compound.kanjiMix : undefined)
+              : item.etymology?.visualMnemonic || item.etymology?.originStory || (typeof compound?.kanjiMix === 'string' ? compound.kanjiMix : undefined),
+            imageUrl: kHex ? `https://svjiebpiboaeacdrzery.supabase.co/storage/v1/object/public/learning-media/kanji/${kHex}.svg` : null
           }
         };
       }

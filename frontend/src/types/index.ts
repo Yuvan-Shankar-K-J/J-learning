@@ -530,6 +530,7 @@ export interface FlashcardItem {
     exampleRomaji?: string;
     exampleEnglish?: string;
     notes?: string;
+    imageUrl?: string | null;
   };
 }
 
