@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import fs from 'fs';
 import { FlashcardItem, FlashcardTopic, JLPTLevel } from '@/types';
 import { getDatabaseFilePath } from '@/shared/lib/database-path';
+import { tryFetchBackend } from '@/shared/lib/backend-client';
 
 // In-memory caches for snappy sub-millisecond response times
 // Single bounded cache for active flashcards
@@ -191,47 +192,76 @@ export async function GET(request: NextRequest) {
   const subType = searchParams.get('subType') || 'all';
   const chapter = searchParams.get('chapter') || 'ALL';
 
-  let rawItems: any[] = [];
+  const backendRouteMap: Partial<Record<FlashcardTopic, string>> = {
+    vocab: '/api/vocabulary',
+    kanji: '/api/kanji',
+    verbs: '/api/verbs',
+    particles: '/api/particles',
+    conjugations: '/api/conjugations',
+    grammar: '/api/grammar',
+  };
 
-  switch (topic) {
-    case 'vocab': {
-      let vItems = loadVocab(level);
-      if (subType === 'nouns') {
-        vItems = vItems.filter(item => (item.partOfSpeech || '').startsWith('n') && !(item.partOfSpeech || '').startsWith('num'));
-      } else if (subType === 'verbs') {
-        vItems = vItems.filter(item => (item.partOfSpeech || '').startsWith('v'));
-      } else if (subType === 'adjectives') {
-        vItems = vItems.filter(item => (item.partOfSpeech || '').startsWith('adj'));
-      } else if (subType === 'expressions') {
-        vItems = vItems.filter(item => !(item.partOfSpeech || '').startsWith('n') && !(item.partOfSpeech || '').startsWith('v') && !(item.partOfSpeech || '').startsWith('adj'));
-      }
-      rawItems = vItems;
-      break;
+  let rawItems: any[] = [];
+  const backendPath = backendRouteMap[topic];
+  if (backendPath) {
+    const bParams = new URLSearchParams();
+    if (level && level !== 'ALL') bParams.set('level', level);
+    if (chapter && chapter !== 'ALL') {
+      bParams.set(topic === 'vocab' || topic === 'kanji' ? 'chapter' : 'category', chapter);
     }
-    case 'verbs':
-      rawItems = loadVerbs();
-      break;
-    case 'kanji':
-      rawItems = loadKanji(level);
-      break;
-    case 'grammar':
-      rawItems = loadGrammar();
-      break;
-    case 'particles':
-      rawItems = loadParticles();
-      break;
-    case 'conjugations':
-      rawItems = loadConjugations();
-      break;
-    case 'conversations':
-      rawItems = loadConversations();
-      break;
-    case 'reading':
-      rawItems = loadReading(level);
-      break;
-    default:
-      rawItems = loadVocab(level);
-      break;
+    bParams.set('limit', '500');
+    const backendData = await tryFetchBackend<{ items?: any[]; catalog?: any[] }>(
+      backendPath,
+      bParams,
+    );
+    const fetched = backendData?.items || backendData?.catalog;
+    if (Array.isArray(fetched) && fetched.length > 0) {
+      rawItems = fetched;
+    }
+  }
+
+  if (rawItems.length === 0) {
+    switch (topic) {
+      case 'vocab':
+        rawItems = loadVocab(level);
+        break;
+      case 'verbs':
+        rawItems = loadVerbs();
+        break;
+      case 'kanji':
+        rawItems = loadKanji(level);
+        break;
+      case 'grammar':
+        rawItems = loadGrammar();
+        break;
+      case 'particles':
+        rawItems = loadParticles();
+        break;
+      case 'conjugations':
+        rawItems = loadConjugations();
+        break;
+      case 'conversations':
+        rawItems = loadConversations();
+        break;
+      case 'reading':
+        rawItems = loadReading(level);
+        break;
+      default:
+        rawItems = loadVocab(level);
+        break;
+    }
+  }
+
+  if (topic === 'vocab' && subType !== 'all') {
+    if (subType === 'nouns') {
+      rawItems = rawItems.filter(item => (item.partOfSpeech || '').startsWith('n') && !(item.partOfSpeech || '').startsWith('num'));
+    } else if (subType === 'verbs') {
+      rawItems = rawItems.filter(item => (item.partOfSpeech || '').startsWith('v'));
+    } else if (subType === 'adjectives') {
+      rawItems = rawItems.filter(item => (item.partOfSpeech || '').startsWith('adj'));
+    } else if (subType === 'expressions') {
+      rawItems = rawItems.filter(item => !(item.partOfSpeech || '').startsWith('n') && !(item.partOfSpeech || '').startsWith('v') && !(item.partOfSpeech || '').startsWith('adj'));
+    }
   }
 
   // Filter by JLPT level & optional chapter/topic
