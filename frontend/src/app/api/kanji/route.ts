@@ -114,8 +114,15 @@ export async function GET(request: NextRequest) {
     }
   }
 
-  // If specific ID or literal requested, search across levels without loading everything
+  // If specific ID or literal requested, try Supabase backend first
   if (id || literal) {
+    const lookupKey = (literal || id)!;
+    const backendItem = await tryFetchBackend<KanjiEntry>(
+      `/api/kanji/${encodeURIComponent(lookupKey)}`,
+    );
+    if (backendItem && backendItem.id) {
+      return NextResponse.json({ item: backendItem });
+    }
     const allKanji = loadKanjiLevel(level);
     let found = allKanji.find(k => (id && k.id === id) || (literal && k.literal === literal));
     if (!found || !found.etymology) {

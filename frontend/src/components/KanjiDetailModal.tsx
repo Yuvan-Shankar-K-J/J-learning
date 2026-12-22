@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { useEscapeKey } from '@/shared/hooks/useEscapeKey';
+import LearningImage from '@/shared/components/LearningImage';
 
 function createFallbackKanji(literal: string): KanjiEntry {
   return {
@@ -167,6 +168,14 @@ export default function KanjiDetailModal() {
                   <Volume2 className="w-4 h-4" />
                 </button>
               </div>
+
+              {kanji.imageUrl && (
+                <LearningImage
+                  src={kanji.imageUrl}
+                  alt={kanji.meanings?.[0] || kanji.literal}
+                  className="w-16 h-16 sm:w-20 sm:h-20"
+                />
+              )}
 
               {/* Title & Readings */}
               <div className="space-y-2 text-center sm:text-left flex-1">

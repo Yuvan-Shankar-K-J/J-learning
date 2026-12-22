@@ -42,6 +42,7 @@ model Radical {
   mnemonic     String?
   sampleKanji  Json?
   dossier      Json?
+  imageUrl     String?
 
   @@index([strokes])
   @@index([position])
@@ -67,6 +68,7 @@ model Kanji {
   categoryIndex     Int?
   categoryNumberStr String?
   positions         String[] @default([])
+  imageUrl          String?
 
   @@index([jlpt])
   @@index([strokeCount])
@@ -120,6 +122,7 @@ model Vocabulary {
   globalNumberStr   String?
   categoryIndex     Int?
   categoryNumberStr String?
+  imageUrl          String?
 
   @@index([jlpt])
   @@index([word])
@@ -154,6 +157,7 @@ model Grammar {
   nativeMentalModel    String?
   structuralMechanics  String?
   usageWarnings        String?
+  imageUrl             String?
 
   @@index([jlpt])
   @@index([category])
@@ -236,6 +240,7 @@ model Verb {
   categoryJapanese   String?
   globalIndex        Int?
   categoryIndex      Int?
+  imageUrl           String?
 
   @@index([jlpt])
   @@index([group])

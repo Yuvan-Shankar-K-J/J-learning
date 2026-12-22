@@ -77,6 +77,7 @@ export interface KanjiEntry {
   globalNumberStr?: string;
   categoryIndex?: number;
   categoryNumberStr?: string;
+  imageUrl?: string | null;
 }
 
 export interface VocabularyEntry {
@@ -99,6 +100,7 @@ export interface VocabularyEntry {
   globalNumberStr?: string;
   categoryIndex?: number;
   categoryNumberStr?: string;
+  imageUrl?: string | null;
 }
 
 export type KanaCategory = 'gojuon' | 'dakuten' | 'handakuten' | 'yoon' | 'sokuon' | 'chouon' | 'foreign';

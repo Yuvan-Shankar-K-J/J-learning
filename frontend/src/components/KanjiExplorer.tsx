@@ -8,6 +8,7 @@ import { useSwipeGesture } from '@/shared/hooks/useSwipeGesture';
 import { useDebouncedValue } from '@/shared/hooks/useDebouncedValue';
 import { useEscapeKey } from '@/shared/hooks/useEscapeKey';
 import AppSelect from '@/shared/components/AppSelect';
+import LearningImage from '@/shared/components/LearningImage';
 import { getKidFriendlyKanjiPillars } from '@/shared/lib/learning-pillars';
 import KANJI_CATEGORIES_DATA from '@/lib/data/kanji-categories.json';
 import { groupKanjiIntoSubheadings } from '@/lib/kanji-subheadings';
@@ -370,14 +371,23 @@ export default function KanjiExplorer() {
                 </div>
               </div>
 
-              <button
-                type="button"
-                onClick={() => playJapaneseAudio(activeKanji.literal)}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-bold shadow-xs transition cursor-pointer shrink-0"
-              >
-                <Volume2 className="h-4 w-4" />
-                <span>Hear it</span>
-              </button>
+              <div className="flex flex-col items-center md:items-end gap-3 shrink-0">
+                {activeKanji.imageUrl && (
+                  <LearningImage
+                    src={activeKanji.imageUrl}
+                    alt={activeKanji.meanings?.[0] || activeKanji.literal}
+                    className="w-24 h-24 sm:w-28 sm:h-28"
+                  />
+                )}
+                <button
+                  type="button"
+                  onClick={() => playJapaneseAudio(activeKanji.literal)}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-bold shadow-xs transition cursor-pointer shrink-0"
+                >
+                  <Volume2 className="h-4 w-4" />
+                  <span>Hear it</span>
+                </button>
+              </div>
             </div>
 
             {/* 2. Clean Tab Switcher */}

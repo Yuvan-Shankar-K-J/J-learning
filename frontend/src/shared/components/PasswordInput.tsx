@@ -41,7 +41,7 @@ export default function PasswordInput({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        className={`w-full pl-10 pr-10 py-2.5 rounded-2xl border border-stone-200 bg-white text-sm text-[#181814] placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#EA7E56] lg:focus:ring-[#E8633A] transition ${className}`}
+        className={`w-full pl-10 pr-10 py-2.5 rounded-2xl border border-stone-200 bg-white text-sm text-[#181814] placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-[#EA7E56] lg:focus:ring-[#E8633A] transition${className ? ` ${className}` : ''}`}
       />
       <button
         type="button"

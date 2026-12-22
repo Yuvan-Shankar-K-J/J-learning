@@ -65,6 +65,7 @@ export class KanjiService {
           categoryIndex: true,
           categoryNumberStr: true,
           positions: true,
+          imageUrl: true,
         },
         orderBy: [{ globalIndex: 'asc' }, { frequencyRank: 'asc' }],
         skip: offset,

@@ -12,6 +12,7 @@ import { playJapaneseAudio } from '@/shared/lib/sound';
 import { useSwipeGesture } from '@/shared/hooks/useSwipeGesture';
 import { useAppStore } from '@/shared/lib/store';
 import AppSelect from '@/shared/components/AppSelect';
+import LearningImage from '@/shared/components/LearningImage';
 import {
   Sparkles,
   Search,
@@ -1711,6 +1712,11 @@ export default function KanjiChemistryLab({
               </div>
 
               <div className="flex items-center justify-end space-x-2 self-end sm:self-auto shrink-0">
+                <LearningImage
+                  src={`https://svjiebpiboaeacdrzery.supabase.co/storage/v1/object/public/learning-media/radicals/${inspectedDossier.number}.svg`}
+                  alt={inspectedDossier.meaning || inspectedDossier.radical}
+                  className="w-16 h-16 sm:w-20 sm:h-20"
+                />
                 <button
                   onClick={() => playJapaneseAudio(inspectedDossier.radical)}
                   className="p-2 sm:p-3 rounded-xl sm:rounded-2xl bg-[#f7f4f7] dark:bg-white/10 text-[#3d3a44] dark:text-slate-200 hover:bg-[#f4f1f6] dark:hover:bg-white/10 hover:text-[#111111] dark:hover:text-white transition-colors shadow-sm"

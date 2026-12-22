@@ -82,8 +82,14 @@ export async function GET(request: NextRequest) {
   const limit = Math.min(500, Math.max(1, Number(searchParams.get('limit')) || 60));
   const offset = Math.max(0, Number(searchParams.get('offset')) || 0);
 
-  // If specific ID requested, search across levels without loading entire dataset
+  // If specific ID requested, try Supabase backend first
   if (id) {
+    const backendItem = await tryFetchBackend<VocabularyEntry>(
+      `/api/vocabulary/${encodeURIComponent(id)}`,
+    );
+    if (backendItem && backendItem.id) {
+      return NextResponse.json({ item: backendItem });
+    }
     const allVocab = loadVocabLevel(level);
     let found = allVocab.find(v => v.id === id);
     if (!found) {

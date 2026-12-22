@@ -8,6 +8,7 @@ import { useSwipeGesture } from '@/shared/hooks/useSwipeGesture';
 import { useDebouncedValue } from '@/shared/hooks/useDebouncedValue';
 import { useEscapeKey } from '@/shared/hooks/useEscapeKey';
 import AppSelect from '@/shared/components/AppSelect';
+import LearningImage from '@/shared/components/LearningImage';
 import VOCAB_CATEGORIES_DATA from '@/lib/data/vocab-categories.json';
 import { getRealExampleSentences } from '@/shared/lib/sentence-engine';
 import { getKidFriendlyWordPillars } from '@/shared/lib/learning-pillars';
@@ -467,14 +468,23 @@ export default function VocabHub() {
                     )}
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => playJapaneseAudio(activeVocab.word)}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-bold shadow-xs transition cursor-pointer shrink-0 self-start sm:self-center"
-                  >
-                    <Volume2 className="h-4 w-4" />
-                    <span>Pronounce</span>
-                  </button>
+                  <div className="flex flex-col items-start sm:items-end gap-3 shrink-0 self-start sm:self-center">
+                    {activeVocab.imageUrl && (
+                      <LearningImage
+                        src={activeVocab.imageUrl}
+                        alt={activeVocab.meanings?.[0] || activeVocab.word}
+                        className="w-24 h-24 sm:w-28 sm:h-28"
+                      />
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => playJapaneseAudio(activeVocab.word)}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-bold shadow-xs transition cursor-pointer shrink-0"
+                    >
+                      <Volume2 className="h-4 w-4" />
+                      <span>Pronounce</span>
+                    </button>
+                  </div>
                 </div>
 
                 {/* 2. Clean Pill Tabs */}
