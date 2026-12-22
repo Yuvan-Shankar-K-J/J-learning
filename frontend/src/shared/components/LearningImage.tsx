@@ -13,7 +13,7 @@ function toLocalAssetUrl(src?: string | null): string | null {
   const marker = '/learning-media/';
   const idx = src.indexOf(marker);
   if (idx === -1) return src;
-  return `/api/assets/${src.slice(idx + marker.length)}?v=5`;
+  return `/api/assets/${src.slice(idx + marker.length)}?v=6`;
 }
 
 export default function LearningImage({ src, alt, className = '' }: LearningImageProps) {
