@@ -1,0 +1,4589 @@
+[
+  {
+    "id": "c_dictionary",
+    "ruleName": "Dictionary / Plain Present Form (辞書形)",
+    "japaneseName": "辞書形・基本形",
+    "romaji": "Jisho-kei",
+    "category": "foundational",
+    "categoryId": "ccat_01_foundational",
+    "categoryNumber": "01",
+    "categoryTitle": "Foundational Base Forms (基本形・活用)",
+    "globalIndex": 1,
+    "globalNumberStr": "#01",
+    "categoryIndex": 1,
+    "categoryNumberStr": "01.01",
+    "jlpt": "N5",
+    "primaryFunction": "Base Lemma, Present/Future Habit & General Truths",
+    "detailedExplanation": "The dictionary form (辞書形) is the fundamental citation form of verbs found in dictionaries. It always ends in an 'u'-row vowel (う, く, ぐ, す, つ, ぬ, ぶ, む, る). It expresses non-past tense (habitual present actions, future intentions, or universal truths) in casual/plain register. It serves as the grammatical root from which all subordinate clauses (〜前に, 〜ことができる, 〜つもり) are built.",
+    "formationGodan": "Final syllable is in the 'u'-row (買う, 書く, 泳ぐ, 話す, 待つ, 死ぬ, 呼ぶ, 飲む, 取る).",
+    "formationIchidan": "Ends in る preceded by an 'i' or 'e' vowel sound (食べる, 見る, 起きる, 寝る).",
+    "formationIrregular": "する (to do), 来る (くる, to come).",
+    "exceptions": [
+      "ある (existence of inanimate objects - negative is simply ない, not あらない)."
+    ],
+    "nuanceNotes": "Plain present tense denotes either future action ('I will do') or habitual state ('I do regularly'), never ongoing action (which requires 〜ている).",
+    "commonMistakes": [
+      {
+        "incorrect": "今本を読む。（いま本を読んでいると言いたいとき）",
+        "correct": "今本を読んでいる。",
+        "explanation": "For an action happening right now, use the continuous 〜ている form, not the plain dictionary form."
+      },
+      {
+        "incorrect": "明日学校へ行きます前に...",
+        "correct": "明日学校へ行く前に...",
+        "explanation": "Grammatical conjunctions like 〜前に always require the dictionary plain form, never the polite ます form."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "毎日日本語を勉強する。",
+        "furigana": "まいにち にほんご を べんきょう する。",
+        "romaji": "Mainichi nihongo o benkyou suru.",
+        "english": "I study Japanese every day.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Daily Routine"
+      },
+      {
+        "japanese": "週末に友達と映画を見る。",
+        "furigana": "しゅうまつ に ともだち と えいが を みる。",
+        "romaji": "Shuumatsu ni tomodachi to eiga o miru.",
+        "english": "I watch movies with friends on weekends.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Weekend Leisure"
+      },
+      {
+        "japanese": "朝七時に起きる。",
+        "furigana": "あさ しちじ に おきる。",
+        "romaji": "Asa shichiji ni okiru.",
+        "english": "I wake up at seven in the morning.",
+        "baseWord": "起きる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Morning Habit"
+      },
+      {
+        "japanese": "図書館で本を借りる。",
+        "furigana": "としょかん で ほん を かりる。",
+        "romaji": "Toshokan de hon o kariru.",
+        "english": "I borrow books at the library.",
+        "baseWord": "借りる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Academic"
+      },
+      {
+        "japanese": "夜十一時に寝る。",
+        "furigana": "よる じゅういちじ に ねる。",
+        "romaji": "Yoru juuichiji ni neru.",
+        "english": "I go to sleep at 11 PM.",
+        "baseWord": "寝る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Bedtime"
+      },
+      {
+        "japanese": "明日東京へ行く。",
+        "furigana": "あした とうきょう へ いく。",
+        "romaji": "Ashita Toukyou e iku.",
+        "english": "I will go to Tokyo tomorrow.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "Dictionary base lemma (Future)",
+        "contextNote": "Travel Plan"
+      },
+      {
+        "japanese": "先生に質問を聞く。",
+        "furigana": "せんせい に しつもん を きく。",
+        "romaji": "Sensei ni shitsumon o kiku.",
+        "english": "I ask questions to the teacher.",
+        "baseWord": "聞く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "School"
+      },
+      {
+        "japanese": "ノートに漢字を書く。",
+        "furigana": "ノート に かんじ を かく。",
+        "romaji": "Nooto ni kanji o kaku.",
+        "english": "I write kanji in the notebook.",
+        "baseWord": "書く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Study Practice"
+      },
+      {
+        "japanese": "スーパーで新鮮な野菜を買う。",
+        "furigana": "スーパー で しんせん な やさい を かう。",
+        "romaji": "Suupaa de shinsen na yasai o kau.",
+        "english": "I buy fresh vegetables at the supermarket.",
+        "baseWord": "買う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Shopping"
+      },
+      {
+        "japanese": "駅前のカフェで友達を待つ。",
+        "furigana": "えきまえ の カフェ で ともだち を まつ。",
+        "romaji": "Ekimae no kafe de tomodachi o matsu.",
+        "english": "I wait for my friend at the cafe in front of the station.",
+        "baseWord": "待つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Meeting"
+      },
+      {
+        "japanese": "海で気持ちよく泳ぐ。",
+        "furigana": "うみ で きもちよく およぐ。",
+        "romaji": "Umi de kimochiyoku oyogu.",
+        "english": "I swim comfortably in the ocean.",
+        "baseWord": "泳ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Sports"
+      },
+      {
+        "japanese": "友達と日本語で話す。",
+        "furigana": "ともだち と にほんご で はなす。",
+        "romaji": "Tomodachi to nihongo de hanasu.",
+        "english": "I converse in Japanese with friends.",
+        "baseWord": "話す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Communication"
+      },
+      {
+        "japanese": "寝る前に小説を読む。",
+        "furigana": "ねる まえ に しょうせつ を よむ。",
+        "romaji": "Neru mae ni shousetsu o yomu.",
+        "english": "I read a novel before going to bed.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "Dictionary base lemma (Subordinate clause)",
+        "contextNote": "Evening"
+      },
+      {
+        "japanese": "タクシーを呼ぶ。",
+        "furigana": "タクシー を よぶ。",
+        "romaji": "Takushii o yobu.",
+        "english": "I call a taxi.",
+        "baseWord": "呼ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Transit"
+      },
+      {
+        "japanese": "公園で犬と遊ぶ。",
+        "furigana": "こうえん で いぬ と あそぶ。",
+        "romaji": "Kouen de inu to asobu.",
+        "english": "I play with the dog in the park.",
+        "baseWord": "遊ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Recreation"
+      },
+      {
+        "japanese": "公園を走る。",
+        "furigana": "こうえん を はしる。",
+        "romaji": "Kouen o hashiru.",
+        "english": "I jog in the park.",
+        "baseWord": "走る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Exercise"
+      },
+      {
+        "japanese": "六時に家へ帰る。",
+        "furigana": "ろくじ に うち へ かえる。",
+        "romaji": "Rokuji ni uchi e kaeru.",
+        "english": "I return home at six.",
+        "baseWord": "帰る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Commute"
+      },
+      {
+        "japanese": "彼氏の電話番号を知る。",
+        "furigana": "かれし の でんわ ばんごう を しる。",
+        "romaji": "Kareshi no denwa bangou o shiru.",
+        "english": "I find out my boyfriend's phone number.",
+        "baseWord": "知る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "Dictionary base lemma",
+        "contextNote": "Social"
+      },
+      {
+        "japanese": "明日友達がうちへ来る。",
+        "furigana": "あした ともだち が うち へ くる。",
+        "romaji": "Ashita tomodachi ga uchi e kuru.",
+        "english": "A friend will come to my house tomorrow.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "Dictionary base lemma (くる)",
+        "contextNote": "Visiting"
+      },
+      {
+        "japanese": "辞書を使うことができる。",
+        "furigana": "じしょ を つかう こと が できる。",
+        "romaji": "Jisho o tsukau koto ga dekiru.",
+        "english": "I can use a dictionary.",
+        "baseWord": "使う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "Dictionary base lemma before ことができる",
+        "contextNote": "Capability"
+      },
+      {
+        "japanese": "日本へ行くつもりです。",
+        "furigana": "にほん へ いく つもり です。",
+        "romaji": "Nihon e iku tsumori desu.",
+        "english": "I intend to travel to Japan.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "Dictionary base lemma before つもり",
+        "contextNote": "Intention"
+      },
+      {
+        "japanese": "ご飯を食べる前に手を洗う。",
+        "furigana": "ごはん を たべる まえ に て を あらう。",
+        "romaji": "Gohan o taberu mae ni te o arau.",
+        "english": "Wash your hands before eating a meal.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "Dictionary base lemma before 前に",
+        "contextNote": "Hygiene Rule"
+      }
+    ]
+  },
+  {
+    "id": "c_masu",
+    "ruleName": "Polite Masu Form (ます形)",
+    "japaneseName": "丁寧形・連用形 (ます形)",
+    "romaji": "Masu-kei",
+    "category": "foundational",
+    "categoryId": "ccat_01_foundational",
+    "categoryNumber": "01",
+    "categoryTitle": "Foundational Base Forms (基本形・活用)",
+    "globalIndex": 2,
+    "globalNumberStr": "#02",
+    "categoryIndex": 2,
+    "categoryNumberStr": "01.02",
+    "jlpt": "N5",
+    "primaryFunction": "Standard Social Politeness (です / ます調)",
+    "detailedExplanation": "The ます (masu) form is the bedrock of polite Japanese society (丁寧語). It establishes a respectful, harmonious social distance when addressing acquaintances, colleagues, clients, or strangers. Its stem (連用形) is also used to form compound verbs (飲み始める, 食べ終わる) and express purpose with に (買い物に行く).",
+    "formationGodan": "Shift the final 'u'-row vowel to the 'i'-row, then add ます (書く → 書きます, 話す → 話します, 飲む → 飲みます).",
+    "formationIchidan": "Drop the final る and add ます (食べる → 食べます, 見る → 見ます).",
+    "formationIrregular": "する → します; 来る (くる) → 来ます (きます).",
+    "exceptions": [
+      "ござる → ございます, いらっしゃる → いらっしゃいます, なさる → なさいます."
+    ],
+    "nuanceNotes": "Conveys courtesy and social respect without being overly stiff or subservient.",
+    "commonMistakes": [
+      {
+        "incorrect": "食べるます",
+        "correct": "食べます",
+        "explanation": "Ichidan verbs drop the entire る before attaching ます."
+      },
+      {
+        "incorrect": "行くます",
+        "correct": "行きます",
+        "explanation": "Godan verbs must shift their final vowel from 'u' to 'i' (く → き)."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "毎朝緑茶を飲みます。",
+        "furigana": "まいあさ りょくちゃ を のみます。",
+        "romaji": "Maiasa ryokucha o nomimasu.",
+        "english": "I drink green tea every morning.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のみ + ます",
+        "contextNote": "Polite Daily Routine"
+      },
+      {
+        "japanese": "毎日日本語を勉強します。",
+        "furigana": "まいにち にほんご を べんきょう します。",
+        "romaji": "Mainichi nihongo o benkyou shimasu.",
+        "english": "I study Japanese every day.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → し + ます",
+        "contextNote": "Polite Habit"
+      },
+      {
+        "japanese": "明日京都へ行きます。",
+        "furigana": "あした きょうと へ いきます。",
+        "romaji": "Ashita Kyouto e ikimasu.",
+        "english": "I will go to Kyoto tomorrow.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いき + ます",
+        "contextNote": "Polite Future Plan"
+      },
+      {
+        "japanese": "先生と面談で話します。",
+        "furigana": "せんせい と めんだん で はなします。",
+        "romaji": "Sensei to mendan de hanashimasu.",
+        "english": "I speak with the teacher in an interview.",
+        "baseWord": "話す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "はなす → はなし + ます",
+        "contextNote": "Polite Meeting"
+      },
+      {
+        "japanese": "夜日本のドラマを見ます。",
+        "furigana": "よる にほん の ドラマ を みます。",
+        "romaji": "Yoru Nihon no dorama o mimasu.",
+        "english": "I watch Japanese dramas in the evening.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → み + ます",
+        "contextNote": "Polite Hobby"
+      },
+      {
+        "japanese": "クラシック音楽を聞きます。",
+        "furigana": "クラシック おんがく を ききます。",
+        "romaji": "Kurasshikku ongaku o kikimasu.",
+        "english": "I listen to classical music.",
+        "baseWord": "聞く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "きく → きき + ます",
+        "contextNote": "Polite Leisure"
+      },
+      {
+        "japanese": "家族へ手紙を書きます。",
+        "furigana": "かぞく へ てがみ を かきます。",
+        "romaji": "Kazoku e tegami o kakimasu.",
+        "english": "I write a letter to my family.",
+        "baseWord": "書く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "かく → かき + ます",
+        "contextNote": "Polite Correspondence"
+      },
+      {
+        "japanese": "新しいパソコンを買います。",
+        "furigana": "あたらしい パソコン を かいます。",
+        "romaji": "Atarashii pasokon o kaimasu.",
+        "english": "I am going to buy a new laptop.",
+        "baseWord": "買う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "かう → かい + ます",
+        "contextNote": "Polite Shopping"
+      },
+      {
+        "japanese": "ロビーで山田さんを待ちます。",
+        "furigana": "ロビー で やまださん を まちます。",
+        "romaji": "Robii de Yamada-san o machimasu.",
+        "english": "I will wait for Mr. Yamada in the lobby.",
+        "baseWord": "待つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "まつ → まち + ます",
+        "contextNote": "Polite Business"
+      },
+      {
+        "japanese": "プールで一キロ泳ぎます。",
+        "furigana": "プール で いっきろ およぎます。",
+        "romaji": "Puuru de ikkiro oyogimasu.",
+        "english": "I swim one kilometer in the pool.",
+        "baseWord": "泳ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "およぐ → およぎ + ます",
+        "contextNote": "Polite Exercise"
+      },
+      {
+        "japanese": "朝六時に起きます。",
+        "furigana": "あさ ろくじ に おきます。",
+        "romaji": "Asa rokuji ni okimasu.",
+        "english": "I get up at 6 AM.",
+        "baseWord": "起きる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おきる → おき + ます",
+        "contextNote": "Polite Morning"
+      },
+      {
+        "japanese": "夜十時に寝ます。",
+        "furigana": "よる じゅうじ に ねます。",
+        "romaji": "Yoru juuji ni nemasu.",
+        "english": "I sleep at 10 PM.",
+        "baseWord": "寝る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "ねる → ね + ます",
+        "contextNote": "Polite Schedule"
+      },
+      {
+        "japanese": "七時に家へ帰ります。",
+        "furigana": "しちじ に うち へ かえります。",
+        "romaji": "Shichiji ni uchi e kaerimasu.",
+        "english": "I return home at seven.",
+        "baseWord": "帰る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "かえる → かえり + ます",
+        "contextNote": "Polite Commute"
+      },
+      {
+        "japanese": "来週留学生が来ます。",
+        "furigana": "らいしゅう りゅうがくせい が きます。",
+        "romaji": "Raishuu ryuugakusei ga kimasu.",
+        "english": "An exchange student will arrive next week.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → き + ます",
+        "contextNote": "Polite Arrival"
+      },
+      {
+        "japanese": "図書館で雑誌を読みます。",
+        "furigana": "としょかん で ざっし を よみます。",
+        "romaji": "Toshokan de zasshi o yomimasu.",
+        "english": "I read magazines in the library.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よみ + ます",
+        "contextNote": "Polite Reading"
+      },
+      {
+        "japanese": "写真を撮ります。",
+        "furigana": "しゃしん を とります。",
+        "romaji": "Shashin o torimasu.",
+        "english": "I take photographs.",
+        "baseWord": "撮る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "とる → とり + ます",
+        "contextNote": "Polite Photography"
+      },
+      {
+        "japanese": "週末友達と遊びます。",
+        "furigana": "しゅうまつ ともだち と あそびます。",
+        "romaji": "Shuumatsu tomodachi to asobimasu.",
+        "english": "I hang out with friends on weekends.",
+        "baseWord": "遊ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "あそぶ → あそび + ます",
+        "contextNote": "Polite Social"
+      },
+      {
+        "japanese": "英語を教えます。",
+        "furigana": "えいご を おしえます。",
+        "romaji": "Eigo o oshiemasu.",
+        "english": "I teach English.",
+        "baseWord": "教える",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おしえる → おしえ + ます",
+        "contextNote": "Polite Profession"
+      },
+      {
+        "japanese": "一緒に昼ご飯を食べませんか。",
+        "furigana": "いっしょ に ひるごはん を たべませんか。",
+        "romaji": "Issho ni hirugohan o tabemasen ka.",
+        "english": "Would you like to have lunch together?",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべ + ません (Invitation)",
+        "contextNote": "Polite Invitation"
+      },
+      {
+        "japanese": "お茶を飲みましょう。",
+        "furigana": "おちゃ を のみましょう。",
+        "romaji": "Ocha o nomimashou.",
+        "english": "Let's drink tea.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のみ + ましょう",
+        "contextNote": "Polite Suggestion"
+      },
+      {
+        "japanese": "荷物を持ちましょうか。",
+        "furigana": "にもつ を もちましょうか。",
+        "romaji": "Nimotsu o mochimashou ka.",
+        "english": "Shall I carry your luggage?",
+        "baseWord": "持つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "もつ → もち + ましょうか",
+        "contextNote": "Polite Offer"
+      },
+      {
+        "japanese": "昨日は何もしませんでした。",
+        "furigana": "きのう は なに も しませんでした。",
+        "romaji": "Kinou wa nani mo shimasen deshita.",
+        "english": "I did not do anything yesterday.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → し + ませんでした",
+        "contextNote": "Polite Past Negative"
+      }
+    ]
+  },
+  {
+    "id": "c_te",
+    "ruleName": "Te Form (て形 - Connecting & Continuous)",
+    "japaneseName": "て形 (接続・進行・依頼・許可)",
+    "romaji": "Te-kei",
+    "category": "foundational",
+    "categoryId": "ccat_01_foundational",
+    "categoryNumber": "01",
+    "categoryTitle": "Foundational Base Forms (基本形・活用)",
+    "globalIndex": 3,
+    "globalNumberStr": "#03",
+    "categoryIndex": 3,
+    "categoryNumberStr": "01.03",
+    "jlpt": "N5",
+    "primaryFunction": "Clause Conjunction, Continuous Aspect (ている), Requests (てください) & Permission",
+    "detailedExplanation": "The て (te) form is the most versatile connecting engine in the Japanese language. It links sequential actions, forms continuous/progressive tenses with いる (〜ている), polite requests with ください (〜てください), permission with もいい (〜てもいい), prohibition with は行けない (〜てはいけない), and favors with あげる/もらう/くれる.",
+    "formationGodan": "Undergoes euphonic sound shifts (音便): う・つ・る ➔ って (促音便); む・ぶ・ぬ ➔ んで (撥音便); く ➔ いて, ぐ ➔ いで (イ音便); す ➔ して.",
+    "formationIchidan": "Drop final る and add て (食べる ➔ 食べて, 見る ➔ 見て).",
+    "formationIrregular": "する ➔ して; 来る (くる) ➔ 来て (きて).",
+    "exceptions": [
+      "行く (iku) undergoes 促音便: 行って (itte), NOT 行いて."
+    ],
+    "nuanceNotes": "Essential grammatical connector. Links verbs smoothly in chronological sequence.",
+    "commonMistakes": [
+      {
+        "incorrect": "行きてください",
+        "correct": "行ってください",
+        "explanation": "行く is the famous exception to the く➔いて rule: it becomes 行って."
+      },
+      {
+        "incorrect": "本を読んで、そして寝た。",
+        "correct": "本を読んで寝た。",
+        "explanation": "The て form already connects clauses sequentially, making extra 'そして' redundant in natural Japanese."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "朝起きて、顔を洗います。",
+        "furigana": "あさ おきて、かお を あらいます。",
+        "romaji": "Asa okite, kao o araimasu.",
+        "english": "I wake up in the morning and wash my face.",
+        "baseWord": "起きる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おきる → おきて (Sequential)",
+        "contextNote": "Sequential Actions"
+      },
+      {
+        "japanese": "図書館へ行って、本を借りました。",
+        "furigana": "としょかん へ いって、ほん を かりました。",
+        "romaji": "Toshokan e itte, hon o karimashita.",
+        "english": "I went to the library and borrowed books.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いって (Exception!)",
+        "contextNote": "Past Sequence"
+      },
+      {
+        "japanese": "本を読んで、感想を書きました。",
+        "furigana": "ほん を よんで、かんそう を かきました。",
+        "romaji": "Hon o yonde, kansou o kakimashita.",
+        "english": "I read the book and wrote my impressions.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よんで (Voiced nasal shift)",
+        "contextNote": "Study Report"
+      },
+      {
+        "japanese": "今日本語を勉強しています。",
+        "furigana": "いま にほんご を べんきょう して います。",
+        "romaji": "Ima nihongo o benkyou shite imasu.",
+        "english": "I am studying Japanese right now.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → して + います (Continuous)",
+        "contextNote": "Ongoing Action"
+      },
+      {
+        "japanese": "田中さんは今電話で話しています。",
+        "furigana": "たなかさん は いま でんわ で はなして います。",
+        "romaji": "Tanaka-san wa ima denwa de hanashite imasu.",
+        "english": "Mr. Tanaka is talking on the phone right now.",
+        "baseWord": "話す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "はなす → はなして + います",
+        "contextNote": "Workplace Communication"
+      },
+      {
+        "japanese": "窓を開けてください。",
+        "furigana": "まど を あけて ください。",
+        "romaji": "Mado o akete kudasai.",
+        "english": "Please open the window.",
+        "baseWord": "開ける",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "あける → あけて + ください",
+        "contextNote": "Polite Request"
+      },
+      {
+        "japanese": "辞書を使ってもいいですか。",
+        "furigana": "じしょ を つかって も いい です か。",
+        "romaji": "Jisho o tsukatte mo ii desu ka.",
+        "english": "May I use the dictionary?",
+        "baseWord": "使う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "つかう → つかって + もいい",
+        "contextNote": "Asking Permission"
+      },
+      {
+        "japanese": "ここでタバコを吸ってはいけません。",
+        "furigana": "ここ で タバコ を すって は いけません。",
+        "romaji": "Koko de tabako o sutte wa ikemasen.",
+        "english": "You must not smoke here.",
+        "baseWord": "吸う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "すう → すって + はいけません",
+        "contextNote": "Strict Prohibition"
+      },
+      {
+        "japanese": "傘を持って出かけました。",
+        "furigana": "かさ を もって でかけました。",
+        "romaji": "Kasa o motte dekakemashita.",
+        "english": "I went out carrying an umbrella.",
+        "baseWord": "持つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "もつ → もって (Double consonant shift)",
+        "contextNote": "State of Manner"
+      },
+      {
+        "japanese": "雨が降って寒くなりました。",
+        "furigana": "あめ が ふって さむく なりました。",
+        "romaji": "Ame ga futte samuku narimashita.",
+        "english": "It rained, and so it became cold.",
+        "baseWord": "降る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ふる → ふって (Cause & effect)",
+        "contextNote": "Weather / Reason"
+      },
+      {
+        "japanese": "急いで駅に向かいました。",
+        "furigana": "いそいで えき に むかいました。",
+        "romaji": "Isoide eki ni mukaimashita.",
+        "english": "I hurried towards the station.",
+        "baseWord": "急ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "いそぐ → いそいで (Voiced shift)",
+        "contextNote": "Manner of Motion"
+      },
+      {
+        "japanese": "薬を飲んで寝てください。",
+        "furigana": "くすり を のんで ねて ください。",
+        "romaji": "Kusuri o nonde nete kudasai.",
+        "english": "Take medicine and please get some sleep.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のんで",
+        "contextNote": "Health Advice"
+      },
+      {
+        "japanese": "友達を待って一緒に映画を見ました。",
+        "furigana": "ともだち を まって いっしょ に えいが を みました。",
+        "romaji": "Tomodachi o matte issho ni eiga o mimashita.",
+        "english": "I waited for my friend and we watched a movie together.",
+        "baseWord": "待つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "まつ → まって",
+        "contextNote": "Weekend Outing"
+      },
+      {
+        "japanese": "ペンを借りてもよろしいでしょうか。",
+        "furigana": "ペン を かりて も よろしい でしょう か。",
+        "romaji": "Pen o karite mo yoroshii deshou ka.",
+        "english": "Would it be all right if I borrow a pen?",
+        "baseWord": "借りる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "かりる → かりて",
+        "contextNote": "Formal Request"
+      },
+      {
+        "japanese": "写真を見せてください。",
+        "furigana": "しゃしん を みせて ください。",
+        "romaji": "Shashin o misete kudasai.",
+        "english": "Please show me the photograph.",
+        "baseWord": "見せる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みせる → みせて",
+        "contextNote": "Sharing Media"
+      },
+      {
+        "japanese": "宿題を忘れてしまいました。",
+        "furigana": "しゅくだい を わすれて しまいました。",
+        "romaji": "Shukudai o wasurete shimaimashita.",
+        "english": "I regrettably forgot my homework.",
+        "baseWord": "忘れる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "わすれる → わすれて + しまう",
+        "contextNote": "Regret / Completion"
+      },
+      {
+        "japanese": "漢字を書いて覚えます。",
+        "furigana": "かんじ を かいて おぼえます。",
+        "romaji": "Kanji o kaite oboemasu.",
+        "english": "I memorize kanji by writing them down.",
+        "baseWord": "書く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "かく → かいて (Means / Manner)",
+        "contextNote": "Study Technique"
+      },
+      {
+        "japanese": "ご飯を食べてから出かけます。",
+        "furigana": "ごはん を たべて から でかけます。",
+        "romaji": "Gohan o tabete kara dekakemasu.",
+        "english": "I will head out after eating a meal.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべて + から",
+        "contextNote": "Temporal Sequence"
+      },
+      {
+        "japanese": "東京に来てから三年になります。",
+        "furigana": "とうきょう に きて から さんねん に なります。",
+        "romaji": "Toukyou ni kite kara sannen ni narimasu.",
+        "english": "It has been three years since I came to Tokyo.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → きて + から",
+        "contextNote": "Life Milestone"
+      },
+      {
+        "japanese": "母に花を買ってあげました。",
+        "furigana": "はは に はな を かって あげました。",
+        "romaji": "Haha ni hana o katte agemashita.",
+        "english": "I bought flowers for my mother.",
+        "baseWord": "買う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "かう → かって + あげる",
+        "contextNote": "Favor Giving"
+      },
+      {
+        "japanese": "先生に発音を教えてもらいました。",
+        "furigana": "せんせい に はつおん を おしえて もらいました。",
+        "romaji": "Sensei ni hatsuon o oshiete moraimashita.",
+        "english": "I had the teacher teach me pronunciation.",
+        "baseWord": "教える",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おしえる → おしえて + もらう",
+        "contextNote": "Favor Receiving"
+      },
+      {
+        "japanese": "切符を無くして困っています。",
+        "furigana": "きっぷ を なくして こまって います。",
+        "romaji": "Kippu o nakushite komatte imasu.",
+        "english": "I lost my ticket and am in trouble.",
+        "baseWord": "無くす",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "なくす → なくして",
+        "contextNote": "Troublesome Situation"
+      }
+    ]
+  },
+  {
+    "id": "c_ta",
+    "ruleName": "Ta Form / Plain Past (た形 / 過去形)",
+    "japaneseName": "た形・過去完了形",
+    "romaji": "Ta-kei",
+    "category": "foundational",
+    "categoryId": "ccat_01_foundational",
+    "categoryNumber": "01",
+    "categoryTitle": "Foundational Base Forms (基本形・活用)",
+    "globalIndex": 4,
+    "globalNumberStr": "#04",
+    "categoryIndex": 4,
+    "categoryNumberStr": "01.04",
+    "jlpt": "N5",
+    "primaryFunction": "Past Tense, Completed Action & Past Experience (ことがある)",
+    "detailedExplanation": "The た (ta) form is the plain informal past/perfective tense. Its phonological conjugation rules mirror the て (te) form exactly (replace て/で with た/だ). It expresses completed actions in casual speech, forms past experiences with ことがある (行ったことがある = I have been to), and noun-modifying past clauses (昨日買った本 = the book I bought yesterday).",
+    "formationGodan": "Identical shifts as te-form, but ending in た/だ: う・つ・る ➔ った; む・ぶ・ぬ ➔ んだ; く ➔ いた; ぐ ➔ いだ; す ➔ した.",
+    "formationIchidan": "Drop る and add た (食べる ➔ 食べた, 見る ➔ 見た).",
+    "formationIrregular": "する ➔ した; 来る (くる) ➔ 来た (きた).",
+    "exceptions": [
+      "行く ➔ 行った (itta), NOT 行いた."
+    ],
+    "nuanceNotes": "Marks both past chronological events and the completion of a state.",
+    "commonMistakes": [
+      {
+        "incorrect": "昨日映画を見ました友達",
+        "correct": "昨日映画を見た友達",
+        "explanation": "Relative clauses modifying nouns must use the plain た form (見た友達), never the polite ました form."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "昨日美味しい寿司を食べた。",
+        "furigana": "きのう おいしい すし を たべた。",
+        "romaji": "Kinou oishii sushi o tabeta.",
+        "english": "I ate delicious sushi yesterday.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべた",
+        "contextNote": "Past Casual"
+      },
+      {
+        "japanese": "先週京都へ行った。",
+        "furigana": "せんしゅう きょうと へ いった。",
+        "romaji": "Senshuu Kyouto e itta.",
+        "english": "I went to Kyoto last week.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いった (Sound exception)",
+        "contextNote": "Past Travel"
+      },
+      {
+        "japanese": "さっき友達から電話が来た。",
+        "furigana": "さっき ともだち から でんわ が きた。",
+        "romaji": "Sakki tomodachi kara denwa ga kita.",
+        "english": "A call came from a friend just now.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → きた",
+        "contextNote": "Recent Event"
+      },
+      {
+        "japanese": "昨日一日中部屋を掃除した。",
+        "furigana": "きのう いちにちじゅう へや を そうじ した。",
+        "romaji": "Kinou ichinichijuu heya o souji shita.",
+        "english": "I cleaned my room all day yesterday.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → した",
+        "contextNote": "Completed Chore"
+      },
+      {
+        "japanese": "駅前の本屋で小説を買った。",
+        "furigana": "えきまえ の ほんや で しょうせつ を かった。",
+        "romaji": "Ekimae no honya de shousetsu o katta.",
+        "english": "I bought a novel at the bookstore near the station.",
+        "baseWord": "買う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "かう → かった",
+        "contextNote": "Past Purchase"
+      },
+      {
+        "japanese": "一時間友達を待った。",
+        "furigana": "いちじかん ともだち を まった。",
+        "romaji": "Ichijikan tomodachi o matta.",
+        "english": "I waited for my friend for an hour.",
+        "baseWord": "待つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "まつ → まった",
+        "contextNote": "Past Duration"
+      },
+      {
+        "japanese": "先生とたくさん話した。",
+        "furigana": "せんせい と たくさん はなした。",
+        "romaji": "Sensei to takusan hanashita.",
+        "english": "I talked a lot with my teacher.",
+        "baseWord": "話す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "はなす → はなした",
+        "contextNote": "Past Conversation"
+      },
+      {
+        "japanese": "昨日面白い本を読んだ。",
+        "furigana": "きのう おもしろい ほん を よんだ。",
+        "romaji": "Kinou omoshiroi hon o yonda.",
+        "english": "I read an interesting book yesterday.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よんだ",
+        "contextNote": "Past Reading"
+      },
+      {
+        "japanese": "プールで五百メートル泳いだ。",
+        "furigana": "プール で ごひゃくめーとる およいだ。",
+        "romaji": "Puuru de gohyakumeetoru oyoida.",
+        "english": "I swam 500 meters in the pool.",
+        "baseWord": "泳ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "およぐ → およいだ",
+        "contextNote": "Past Athletic"
+      },
+      {
+        "japanese": "日本へ行ったことがありますか。",
+        "furigana": "にほん へ いった こと が あります か。",
+        "romaji": "Nihon e itta koto ga arimasu ka.",
+        "english": "Have you ever been to Japan?",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いった + ことがある (Experience)",
+        "contextNote": "Life Experience"
+      },
+      {
+        "japanese": "富士山に登ったことがある。",
+        "furigana": "ふじさん に のぼった こと が ある。",
+        "romaji": "Fujisan ni nobotta koto ga aru.",
+        "english": "I have climbed Mt. Fuji before.",
+        "baseWord": "登る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "のぼる → のぼった + ことがある",
+        "contextNote": "Casual Experience"
+      },
+      {
+        "japanese": "休みの日は本を読んだり散歩したりします。",
+        "furigana": "やすみ の ひ は ほん を よんだり さんぽ したり します。",
+        "romaji": "Yasumi no hi wa hon o yondari sanpo shitari shimasu.",
+        "english": "On days off I do things like read books and take walks.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よんだり",
+        "contextNote": "Representative Actions"
+      },
+      {
+        "japanese": "映画を見たり音楽を聞いたりした。",
+        "furigana": "えいが を みたり おんがく を きいたり した。",
+        "romaji": "Eiga o mitari ongaku o kiitari shita.",
+        "english": "I did things like watch movies and listen to music.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → みたり",
+        "contextNote": "Past Activities"
+      },
+      {
+        "japanese": "宿題が終わった後で遊びます。",
+        "furigana": "しゅくだい が おわった あと で あそびます。",
+        "romaji": "Shukudai ga owatta ato de asobimasu.",
+        "english": "I will hang out after my homework has finished.",
+        "baseWord": "終わる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "おわる → おわった + あとで",
+        "contextNote": "Sequence Condition"
+      },
+      {
+        "japanese": "財布を落としたことに気づいた。",
+        "furigana": "さいふ を おとした こと に きづいた。",
+        "romaji": "Saifu o otoshita koto ni kidzuita.",
+        "english": "I realized that I had dropped my wallet.",
+        "baseWord": "落とす",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "おとす → おとした",
+        "contextNote": "Discovery"
+      },
+      {
+        "japanese": "雨が止んだ。",
+        "furigana": "あめ が やんだ。",
+        "romaji": "Ame ga yanda.",
+        "english": "The rain stopped.",
+        "baseWord": "止む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "やむ → やんだ",
+        "contextNote": "Natural Change"
+      },
+      {
+        "japanese": "新しい靴を履いた。",
+        "furigana": "あたらしい くつ を はいた。",
+        "romaji": "Atarashii kutsu o haita.",
+        "english": "I put on my new shoes.",
+        "baseWord": "履く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "はく → はいた",
+        "contextNote": "Apparel"
+      },
+      {
+        "japanese": "朝早く起きた。",
+        "furigana": "あさ はやく おきた。",
+        "romaji": "Asa hayaku okita.",
+        "english": "I woke up early this morning.",
+        "baseWord": "起きる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おきる → おきた",
+        "contextNote": "Morning Habit"
+      },
+      {
+        "japanese": "たくさん走って疲れた。",
+        "furigana": "たくさん はしって つかれた。",
+        "romaji": "Takusan hashitte tsukareta.",
+        "english": "I ran a lot and got tired.",
+        "baseWord": "疲れる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "つかれる → つかれた",
+        "contextNote": "Physical Condition"
+      },
+      {
+        "japanese": "電車に傘を忘れた。",
+        "furigana": "でんしゃ に かさ を わすれた。",
+        "romaji": "Densha ni kasa o wasureta.",
+        "english": "I left my umbrella on the train.",
+        "baseWord": "忘れる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "わすれる → わすれた",
+        "contextNote": "Careless Mistake"
+      },
+      {
+        "japanese": "合格したと聞いて嬉しかった。",
+        "furigana": "ごうかく した と きいて うれしかった。",
+        "romaji": "Goukaku shita to kiite ureshikatta.",
+        "english": "I was thrilled to hear that I passed.",
+        "baseWord": "聞く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "きく → きいた",
+        "contextNote": "Good News"
+      },
+      {
+        "japanese": "日本に来たばかりです。",
+        "furigana": "にほん に きた ばかり です。",
+        "romaji": "Nihon ni kita bakari desu.",
+        "english": "I have only just arrived in Japan.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → きた + ばかり",
+        "contextNote": "Recent Milestone"
+      }
+    ]
+  },
+  {
+    "id": "c_nai",
+    "ruleName": "Nai Form / Plain Negative (ない形 / 否定形)",
+    "japaneseName": "ない形・未然形 (否定)",
+    "romaji": "Nai-kei",
+    "category": "foundational",
+    "categoryId": "ccat_01_foundational",
+    "categoryNumber": "01",
+    "categoryTitle": "Foundational Base Forms (基本形・活用)",
+    "globalIndex": 5,
+    "globalNumberStr": "#05",
+    "categoryIndex": 5,
+    "categoryNumberStr": "01.05",
+    "jlpt": "N5",
+    "primaryFunction": "Plain Negation ('Do not / Will not') & Negative Grammatical Patterns",
+    "detailedExplanation": "The ない (nai) form expresses plain negative polarity ('does not do', 'will not do'). Once conjugated, the verb grammatically behaves like an I-adjective (ない ➔ なかった ➔ なくて). It is essential for grammar patterns such as requests not to do (〜ないでください), obligation (〜なければならない = must do), and non-necessity (〜なくてもいい = don't have to).",
+    "formationGodan": "Shift the final 'u'-row vowel to the 'a'-row and add ない (書く ➔ 書かない, 飲む ➔ 飲まない). Note: verbs ending in う shift to わ (買う ➔ 買わない, NOT かあない).",
+    "formationIchidan": "Drop final る and add ない (食べる ➔ 食べない, 見る ➔ 見ない).",
+    "formationIrregular": "する ➔ しない; 来る (くる) ➔ 来ない (こない).",
+    "exceptions": [
+      "ある (aru) has the irregular negative ない (nai), NOT あらない."
+    ],
+    "nuanceNotes": "Nai-form conjugates like an I-adjective: past is なかった, te-form is なくて or ないで.",
+    "commonMistakes": [
+      {
+        "incorrect": "買あない",
+        "correct": "買わない",
+        "explanation": "Godan verbs ending in う shift to わ, never あ (買う ➔ 買わない, 会う ➔ 会わない)."
+      },
+      {
+        "incorrect": "あらない",
+        "correct": "ない",
+        "explanation": "The negative of the existence verb ある is simply ない."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "朝ご飯を食べないで学校へ行った。",
+        "furigana": "あさごはん を たべない で がっこう へ いった。",
+        "romaji": "Asagohan o tabenai de gakkou e itta.",
+        "english": "I went to school without eating breakfast.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべない (Drop る + ない)",
+        "contextNote": "Daily Routine Negation"
+      },
+      {
+        "japanese": "お酒をまったく飲まない。",
+        "furigana": "おさけ を まったく のまない。",
+        "romaji": "Osake o mattaku nomanai.",
+        "english": "I do not drink alcohol at all.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のま + ない (a-row)",
+        "contextNote": "Lifestyle Habit"
+      },
+      {
+        "japanese": "明日はどこへも行かない。",
+        "furigana": "あした は どこ へ も いかない。",
+        "romaji": "Ashita wa doko e mo ikanai.",
+        "english": "I will not go anywhere tomorrow.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いか + ない",
+        "contextNote": "Weekend Plan"
+      },
+      {
+        "japanese": "その秘密は誰にも言わない。",
+        "furigana": "その ひみつ は だれ に も いわない。",
+        "romaji": "Sono himitsu wa dare ni mo iwanai.",
+        "english": "I won't tell that secret to anyone.",
+        "baseWord": "言う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "いう → いわ + ない (Sound shift to わ!)",
+        "contextNote": "Promise"
+      },
+      {
+        "japanese": "夜遅くまでスマホを見ないでください。",
+        "furigana": "よる おそく まで スマホ を みない で ください。",
+        "romaji": "Yoru osoku made sumaho o minaide kudasai.",
+        "english": "Please do not look at your smartphone until late at night.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → みない + でください",
+        "contextNote": "Polite Negative Request"
+      },
+      {
+        "japanese": "無理をしないでください。",
+        "furigana": "むり を しない で ください。",
+        "romaji": "Muri o shinaide kudasai.",
+        "english": "Please do not push yourself too hard.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → しない + でください",
+        "contextNote": "Gentle Concern"
+      },
+      {
+        "japanese": "今日は来ないでください。",
+        "furigana": "きょう は こない で ください。",
+        "romaji": "Kyou wa konaide kudasai.",
+        "english": "Please do not come today.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → こない (Pronounced こ!)",
+        "contextNote": "Instruction"
+      },
+      {
+        "japanese": "部屋の電気を消さないで寝てしまった。",
+        "furigana": "へや の でんき を けさない で ねて しまった。",
+        "romaji": "Heya no denki o kesanaide nete shimatta.",
+        "english": "I fell asleep without turning off the room light.",
+        "baseWord": "消す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "けす → けさ + ない",
+        "contextNote": "Careless Action"
+      },
+      {
+        "japanese": "急がないと遅刻するよ。",
+        "furigana": "いそがない と ちこく する よ。",
+        "romaji": "Isoganai to chikoku suru yo.",
+        "english": "If we don't hurry, we will be late.",
+        "baseWord": "急ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "いそぐ → いそが + ない",
+        "contextNote": "Urgent Condition"
+      },
+      {
+        "japanese": "毎日漢字を復習しなければならない。",
+        "furigana": "まいにち かんじ を ふくしゅう しなければ ならない。",
+        "romaji": "Mainichi kanji o fukushuu shinakereba naranai.",
+        "english": "I must review kanji every day.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "しない → しなければ ならない (Obligation)",
+        "contextNote": "Study Requirement"
+      },
+      {
+        "japanese": "靴を脱がなくてもいいです。",
+        "furigana": "くつ を ぬがなくて も いい です。",
+        "romaji": "Kutsu o nuganakute mo ii desu.",
+        "english": "You do not have to take off your shoes.",
+        "baseWord": "脱ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "ぬぐ → ぬがなくて + もいい",
+        "contextNote": "Lack of Obligation"
+      },
+      {
+        "japanese": "バスを待たないで歩きました。",
+        "furigana": "バス を またない で あるきました。",
+        "romaji": "Basu o matanaide arukimashita.",
+        "english": "I walked without waiting for the bus.",
+        "baseWord": "待つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "まつ → また + ない",
+        "contextNote": "Commute Decision"
+      },
+      {
+        "japanese": "名前を書かないで提出してしまった。",
+        "furigana": "なまえ を かかない で ていしゅつ して しまった。",
+        "romaji": "Namae o kakanaide teishutsu shite shimatta.",
+        "english": "I submitted it without writing my name.",
+        "baseWord": "書く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "かく → かか + ない",
+        "contextNote": "Test Blunder"
+      },
+      {
+        "japanese": "お金が足りない。",
+        "furigana": "おかね が たりない。",
+        "romaji": "Okane ga tarinai.",
+        "english": "Money is insufficient.",
+        "baseWord": "足りる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たりる → たりない",
+        "contextNote": "Shortage"
+      },
+      {
+        "japanese": "まだ諦めない。",
+        "furigana": "まだ あきらめない。",
+        "romaji": "Mada akiramenai.",
+        "english": "I will not give up yet.",
+        "baseWord": "諦める",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "あきらめる → あきらめない",
+        "contextNote": "Determination"
+      },
+      {
+        "japanese": "約束を破らない。",
+        "furigana": "やくそく を やぶらない。",
+        "romaji": "Yakusoku o yaburanai.",
+        "english": "I will never break my promise.",
+        "baseWord": "破る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "やぶる → やぶら + ない",
+        "contextNote": "Moral Resolve"
+      },
+      {
+        "japanese": "これ以上待てない。",
+        "furigana": "これ いじょう まてない。",
+        "romaji": "Kore ijou matenai.",
+        "english": "I can't wait any longer.",
+        "baseWord": "待てる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "まてる → まてない",
+        "contextNote": "Impatience"
+      },
+      {
+        "japanese": "彼の住所を知らない。",
+        "furigana": "かれ の じゅうしょ を しらない。",
+        "romaji": "Kare no juusho o shiranai.",
+        "english": "I don't know his address.",
+        "baseWord": "知る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "しる → しら + ない",
+        "contextNote": "Lack of Information"
+      },
+      {
+        "japanese": "理由も聞かないで怒られた。",
+        "furigana": "りゆう も きかない で おこられた。",
+        "romaji": "Riyuu mo kikanaide okorareta.",
+        "english": "I was scolded without even being asked the reason.",
+        "baseWord": "聞く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "きく → きか + ない",
+        "contextNote": "Unfair Treatment"
+      },
+      {
+        "japanese": "夜一人で出歩かないほうがいい。",
+        "furigana": "よる ひとり で であるかない ほう が いい。",
+        "romaji": "Yoru hitori de dekarukanai hou ga ii.",
+        "english": "It is better not to walk around alone at night.",
+        "baseWord": "出歩く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "あるく → あるか + ないほうがいい",
+        "contextNote": "Safety Advice"
+      },
+      {
+        "japanese": "傘を持たないで出かけた。",
+        "furigana": "かさ を もたない で でかけた。",
+        "romaji": "Kasa o motanaide dekaketa.",
+        "english": "I left the house without carrying an umbrella.",
+        "baseWord": "持つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "もつ → もた + ない",
+        "contextNote": "Careless Departure"
+      },
+      {
+        "japanese": "あの人の言うことを信じない。",
+        "furigana": "あの ひと の いう こと を しんじない。",
+        "romaji": "Ano hito no iu koto o shinjinai.",
+        "english": "I don't believe what that person says.",
+        "baseWord": "信じる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "しんじる → しんじない",
+        "contextNote": "Distrust"
+      }
+    ]
+  },
+  {
+    "id": "c_potential",
+    "ruleName": "Potential Form (可能形 - Ability & Potential)",
+    "japaneseName": "可能形 (能力・可能)",
+    "romaji": "Kanou-kei",
+    "category": "voice",
+    "categoryId": "ccat_02_voice",
+    "categoryNumber": "02",
+    "categoryTitle": "Auxiliary Voice Transformations (態の活用)",
+    "globalIndex": 6,
+    "globalNumberStr": "#06",
+    "categoryIndex": 1,
+    "categoryNumberStr": "02.01",
+    "jlpt": "N4",
+    "primaryFunction": "Expressing Inherent Ability & Situational Possibility ('Can / Able to')",
+    "detailedExplanation": "The potential form (可能形) expresses that an agent possesses the capacity or situational possibility to perform an action ('can do', 'is able to do'). Once transformed into the potential form, all verbs conjugate as Ichidan verbs. Furthermore, the direct object particle を frequently shifts to が (日本語が話せる).",
+    "formationGodan": "Shift the final 'u'-row vowel to the 'e'-row and add る (話す ➔ 話せる, 書く ➔ 書ける, 飲む ➔ 飲める).",
+    "formationIchidan": "Drop final る and add られる (食べる ➔ 食べられる, 見る ➔ 見られる). Colloquially, ら is often dropped (ら抜き言葉: 食べれる).",
+    "formationIrregular": "する ➔ できる; 来る (くる) ➔ 来られる (こられる).",
+    "exceptions": [
+      "ある has no potential form (ability does not apply to inanimate existence)."
+    ],
+    "nuanceNotes": "Potential verbs are stative; their target of ability typically takes が (英語が話せる).",
+    "commonMistakes": [
+      {
+        "incorrect": "日本語をできる",
+        "correct": "日本語ができる",
+        "explanation": "できる is a stative potential verb; its object requires が, not を."
+      },
+      {
+        "incorrect": "書かられる",
+        "correct": "書ける",
+        "explanation": "Godan verbs shift to 'e'-row + る (書く ➔ 書ける). Do not add られる to Godan verbs."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "日本語の日常会話が話せます。",
+        "furigana": "にほんご の にちじょう かいわ が はなせます。",
+        "romaji": "Nihongo no nichijou kaiwa ga hanasemasu.",
+        "english": "I can speak everyday Japanese.",
+        "baseWord": "話す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "はなす → はなせる / はなせます",
+        "contextNote": "Language Skill"
+      },
+      {
+        "japanese": "難しい漢字もたくさん書けます。",
+        "furigana": "むずかしい かんじ も たくさん かけます。",
+        "romaji": "Muzukashii kanji mo takusan kakemasu.",
+        "english": "I can also write many difficult kanji.",
+        "baseWord": "書く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "かく → かける / かけます",
+        "contextNote": "Kanji Mastery"
+      },
+      {
+        "japanese": "納豆が食べられますか。",
+        "furigana": "なっとう が たべられます か。",
+        "romaji": "Nattou ga taberaremasu ka.",
+        "english": "Can you eat natto?",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべられる (Drop る + られる)",
+        "contextNote": "Food Preference"
+      },
+      {
+        "japanese": "日本のアニメが字幕なしで見られます。",
+        "furigana": "にほん の アニメ が じまく なし で みられます。",
+        "romaji": "Nihon no anime ga jimaku nashi de miraremasu.",
+        "english": "I can watch Japanese anime without subtitles.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → みられる",
+        "contextNote": "Listening Comprehension"
+      },
+      {
+        "japanese": "一人で新幹線に乗れます。",
+        "furigana": "ひとり で しんかんせん に のれます。",
+        "romaji": "Hitori de shinkansen ni noremasu.",
+        "english": "I can ride the bullet train by myself.",
+        "baseWord": "乗る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "のる → のれる",
+        "contextNote": "Travel Independence"
+      },
+      {
+        "japanese": "来週のパーティーに来られますか。",
+        "furigana": "らいしゅう の パーティー に こられます か。",
+        "romaji": "Raishuu no paatii ni koraremasu ka.",
+        "english": "Can you come to next week's party?",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → こられる (Pronounced こ!)",
+        "contextNote": "Social Event"
+      },
+      {
+        "japanese": "一人で宿題が全部できます。",
+        "furigana": "ひとり で しゅくだい が ぜんぶ できます。",
+        "romaji": "Hitori de shukudai ga zenbu dekimasu.",
+        "english": "I can do all my homework on my own.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → できる (Complete substitution)",
+        "contextNote": "Academic Autonomy"
+      },
+      {
+        "japanese": "プールで一キロ泳げます。",
+        "furigana": "プール で いっきろ およげます。",
+        "romaji": "Puuru de ikkiro oyogemasu.",
+        "english": "I can swim one kilometer in the pool.",
+        "baseWord": "泳ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "およぐ → およげる",
+        "contextNote": "Athletic Capability"
+      },
+      {
+        "japanese": "日本の新聞が読めますか。",
+        "furigana": "にほん の しんぶん が よめます か。",
+        "romaji": "Nihon no shinbun ga yomemasu ka.",
+        "english": "Can you read Japanese newspapers?",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よめる",
+        "contextNote": "Literacy Capability"
+      },
+      {
+        "japanese": "この店でクレジットカードが使えます。",
+        "furigana": "この みせ で クレジットカード が つかえます。",
+        "romaji": "Kono mise de kurejittokaado ga tsukaemasu.",
+        "english": "You can use credit cards at this shop.",
+        "baseWord": "使う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "つかう → つかえる",
+        "contextNote": "Store Payment"
+      },
+      {
+        "japanese": "駅まで十分で歩けます。",
+        "furigana": "えき まで じっぷん で あるけます。",
+        "romaji": "Eki made jippun de arukemasu.",
+        "english": "I can walk to the station in ten minutes.",
+        "baseWord": "歩く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "あるく → あるける",
+        "contextNote": "Commuting Speed"
+      },
+      {
+        "japanese": "朝早く起きられません。",
+        "furigana": "あさ はやく おきられません。",
+        "romaji": "Asa hayaku okiraremasen.",
+        "english": "I cannot wake up early in the morning.",
+        "baseWord": "起きる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おきる → おきられない / おきられません",
+        "contextNote": "Morning Struggle"
+      },
+      {
+        "japanese": "ギターが少し弾けます。",
+        "furigana": "ギター が すこし ひけます。",
+        "romaji": "Gitaa ga sukoshi hikemasu.",
+        "english": "I can play the guitar a little.",
+        "baseWord": "弾く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "ひく → ひける",
+        "contextNote": "Musical Instrument"
+      },
+      {
+        "japanese": "辛い料理が全然食べられない。",
+        "furigana": "からい りょうり が ぜんぜん たべられない。",
+        "romaji": "Karai ryouri ga zenzen taberarenai.",
+        "english": "I cannot eat spicy food at all.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべられない",
+        "contextNote": "Taste Limitation"
+      },
+      {
+        "japanese": "綺麗な景色が見えます。",
+        "furigana": "きれい な けしき が みえます。",
+        "romaji": "Kirei na keshiki ga miemasu.",
+        "english": "A beautiful scenery can be seen (spontaneous).",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みえる (Spontaneous vs 見られる)",
+        "contextNote": "Visual Perception"
+      },
+      {
+        "japanese": "波の音が聞こえます。",
+        "furigana": "なみ の おと が きこえます。",
+        "romaji": "Nami no oto ga kikoemasu.",
+        "english": "The sound of waves can be heard.",
+        "baseWord": "聞く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "きこえる (Natural Auditory)",
+        "contextNote": "Auditory Perception"
+      },
+      {
+        "japanese": "車を安全に運転できます。",
+        "furigana": "くるま を あんぜん に うんてん できます。",
+        "romaji": "Kuruma o anzen ni unten dekimasu.",
+        "english": "I can drive a car safely.",
+        "baseWord": "運転する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "うんてんする → うんてんできる",
+        "contextNote": "Driving Ability"
+      },
+      {
+        "japanese": "英語のニュースが聞き取れます。",
+        "furigana": "えいご の ニュース が ききとれます。",
+        "romaji": "Eigo no nyuusu ga kikitoremasu.",
+        "english": "I can catch and comprehend English news.",
+        "baseWord": "聞き取る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ききとる → ききとれる",
+        "contextNote": "Listening Proficiency"
+      },
+      {
+        "japanese": "チケットが買えました。",
+        "furigana": "チケット が かえました。",
+        "romaji": "Chiketto ga kaemashita.",
+        "english": "I was able to buy the tickets.",
+        "baseWord": "買う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "かう → かえる / かえました",
+        "contextNote": "Successful Purchase"
+      },
+      {
+        "japanese": "明日電話に出られますか。",
+        "furigana": "あした でんわ に でられます か。",
+        "romaji": "Ashita denwa ni deraremasu ka.",
+        "english": "Can you answer the phone tomorrow?",
+        "baseWord": "出る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "でる → でられる",
+        "contextNote": "Availability"
+      },
+      {
+        "japanese": "高いところから遠くの街が見渡せます。",
+        "furigana": "たかい ところ から とおく の まち が みわたせます。",
+        "romaji": "Takai tokoro kara tooku no machi ga miwatasemasu.",
+        "english": "From this high vantage point you can overlook distant towns.",
+        "baseWord": "見渡す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "みわたす → みわたせる",
+        "contextNote": "Panoramic View"
+      },
+      {
+        "japanese": "このアプリで何でも調べられます。",
+        "furigana": "この アプリ で なんでも しらべられます。",
+        "romaji": "Kono apuri de nandemo shiraberaremasu.",
+        "english": "With this app, you can look up anything.",
+        "baseWord": "調べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "しらべる → しらべられる",
+        "contextNote": "Digital Research"
+      }
+    ]
+  },
+  {
+    "id": "c_passive",
+    "ruleName": "Passive Form (受身形 - Being Affected & Suffering)",
+    "japaneseName": "受身形 (被動・迷惑・敬語)",
+    "romaji": "Ukemi-kei",
+    "category": "voice",
+    "categoryId": "ccat_02_voice",
+    "categoryNumber": "02",
+    "categoryTitle": "Auxiliary Voice Transformations (態の活用)",
+    "globalIndex": 7,
+    "globalNumberStr": "#07",
+    "categoryIndex": 2,
+    "categoryNumberStr": "02.02",
+    "jlpt": "N4",
+    "primaryFunction": "Direct Passive, Suffering/Adversity Passive (迷惑受身) & Respectful Honorifics",
+    "detailedExplanation": "The passive form (受身形) shifts the sentence perspective so the grammatical subject is the recipient of an action performed by an agent (marked with に). Beyond standard direct passive, Japanese uniquely features the 'adversity/suffering passive' (迷惑受身), where an intransitive action causes inconvenience to the subject (雨に降られた = I was rained on).",
+    "formationGodan": "Shift final 'u'-row vowel to 'a'-row and add れる (叱る ➔ 叱られる, 踏む ➔ 踏まれる). う shifts to わ (笑う ➔ 笑われる).",
+    "formationIchidan": "Drop final る and add られる (褒める ➔ 褒められる, 食べる ➔ 食べられる).",
+    "formationIrregular": "する ➔ される; 来る (くる) ➔ 来られる (こられる).",
+    "exceptions": [
+      "Passive verbs conjugate as Ichidan verbs."
+    ],
+    "nuanceNotes": "Frequently conveys that the subject suffered nuisance, harm, or psychological burden.",
+    "commonMistakes": [
+      {
+        "incorrect": "泥棒は財布を盗まれました。",
+        "correct": "私は泥棒に財布を盗まれました。",
+        "explanation": "The victim is the subject (私は), the perpetrator takes に (泥棒に), and the stolen item takes を (財布を)."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "先生に褒められました。",
+        "furigana": "せんせい に ほめられました。",
+        "romaji": "Sensei ni homeraremashita.",
+        "english": "I was praised by the teacher.",
+        "baseWord": "褒める",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "ほめる → ほめられる (Direct Passive)",
+        "contextNote": "Academic Praise"
+      },
+      {
+        "japanese": "満員電車で足を踏まれました。",
+        "furigana": "まんいんでんしゃ で あし を ふまれました。",
+        "romaji": "Man'inden'sha de ashi o fumaremashita.",
+        "english": "My foot was stepped on in a crowded train.",
+        "baseWord": "踏む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "ふむ → ふまれる (Suffering Passive)",
+        "contextNote": "Commute Incident"
+      },
+      {
+        "japanese": "雨に降られて服がびしょ濡れになった。",
+        "furigana": "あめ に ふられて ふく が びしょぬれ に なった。",
+        "romaji": "Ame ni furarete fuku ga bishonure ni natta.",
+        "english": "I got rained on and my clothes got soaked.",
+        "baseWord": "降る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ふる → ふられる (Adversity Passive)",
+        "contextNote": "Unlucky Weather"
+      },
+      {
+        "japanese": "泥棒に財布を盗まれた。",
+        "furigana": "どろぼう に さいふ を ぬすまれた。",
+        "romaji": "Dorobou ni saifu o nusumareta.",
+        "english": "My wallet was stolen by a thief.",
+        "baseWord": "盗む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "ぬすむ → ぬすまれる",
+        "contextNote": "Crime / Loss"
+      },
+      {
+        "japanese": "後ろの人に話しかけられた。",
+        "furigana": "うしろ の ひと に はなしかけられた。",
+        "romaji": "Ushiro no hito ni hanashikakerareta.",
+        "english": "I was spoken to by the person behind me.",
+        "baseWord": "話しかける",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "はなしかける → はなしかけられる",
+        "contextNote": "Public Encounter"
+      },
+      {
+        "japanese": "弟にケーキを食べられてしまった。",
+        "furigana": "おとうと に ケーキ を たべられて しまった。",
+        "romaji": "Otouto ni keeki o taberate shimatta.",
+        "english": "My cake was eaten by my younger brother (to my annoyance).",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべられる",
+        "contextNote": "Sibling Friction"
+      },
+      {
+        "japanese": "夜遅くに友達に来られて困った。",
+        "furigana": "よる おそく に ともだち に こられて こまった。",
+        "romaji": "Yoru osoku ni tomodachi ni korarete komatta.",
+        "english": "I was troubled because a friend dropped by late at night.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → こられる (Intransitive Passive)",
+        "contextNote": "Inconvenient Visit"
+      },
+      {
+        "japanese": "部長に仕事をたくさん頼まれました。",
+        "furigana": "ぶちょう に しごと を たくさん たのまれました。",
+        "romaji": "Buchou ni shigoto o takusan tanomaremashita.",
+        "english": "I was asked to handle a lot of work by the director.",
+        "baseWord": "頼む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "たのむ → たのまれる",
+        "contextNote": "Workplace Assignment"
+      },
+      {
+        "japanese": "この寺は四百年前に建てられました。",
+        "furigana": "この てら は よんひゃくねん まえ に たてられました。",
+        "romaji": "Kono tera wa yonhyakunen mae ni tateraremashita.",
+        "english": "This temple was built 400 years ago.",
+        "baseWord": "建てる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たてる → たてられる (Historical Fact)",
+        "contextNote": "Historic Architecture"
+      },
+      {
+        "japanese": "日本の車は世界中で使われています。",
+        "furigana": "にほん の くるま は せかいじゅう で つかわれて います。",
+        "romaji": "Nihon no kuruma wa sekaijuu de tsukawarete imasu.",
+        "english": "Japanese cars are used all around the world.",
+        "baseWord": "使う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "つかう → つかわれる (Inanimate Passive)",
+        "contextNote": "Global Trade"
+      },
+      {
+        "japanese": "知らない人にじっと見られた。",
+        "furigana": "しらない ひと に じっと みられた。",
+        "romaji": "Shiranai hito ni jitto mirareta.",
+        "english": "I was stared at by a stranger.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → みられる",
+        "contextNote": "Awkward Experience"
+      },
+      {
+        "japanese": "母に日記を読まれた。",
+        "furigana": "はは に にっき を よまれた。",
+        "romaji": "Haha ni nikki o yomareta.",
+        "english": "My diary was read by my mother.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よまれる",
+        "contextNote": "Privacy Violation"
+      },
+      {
+        "japanese": "隣の部屋の音楽に一晩中邪魔された。",
+        "furigana": "となり の へや の おんがく に ひとばんじゅう じゃま された。",
+        "romaji": "Tonari no heya no ongaku ni hitobanjuu jama sareta.",
+        "english": "I was disturbed all night by music from the adjacent room.",
+        "baseWord": "邪魔する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "じゃまする → じゃまされる",
+        "contextNote": "Noisy Neighbors"
+      },
+      {
+        "japanese": "赤ちゃんに泣かれて眠れなかった。",
+        "furigana": "あかちゃん に なかれて ねむれなかった。",
+        "romaji": "Akachan ni nakarete nemurenakatta.",
+        "english": "I couldn't sleep because the baby cried on me.",
+        "baseWord": "泣く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "なく → なかれる (Intransitive Adversity)",
+        "contextNote": "Sleepless Night"
+      },
+      {
+        "japanese": "上司に叱られました。",
+        "furigana": "じょうし に しかられました。",
+        "romaji": "Joushi ni shikararemashita.",
+        "english": "I was scolded by my supervisor.",
+        "baseWord": "叱る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "しかる → しかられる",
+        "contextNote": "Workplace Reprimand"
+      },
+      {
+        "japanese": "友達に嘘をつかれて悲しかった。",
+        "furigana": "ともだち に うそ を つかれて かなしかった。",
+        "romaji": "Tomodachi ni uso o tsukarete kanashikatta.",
+        "english": "I felt sad because I was lied to by my friend.",
+        "baseWord": "つく",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "つく → つかれる",
+        "contextNote": "Betrayal"
+      },
+      {
+        "japanese": "会議で突然意見を求められた。",
+        "furigana": "かいぎ で とつぜん いけん を もとめられた。",
+        "romaji": "Kaigi de totsuzen iken o motomerareta.",
+        "english": "I was suddenly asked for my opinion at the meeting.",
+        "baseWord": "求める",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "もとめる → もとめられる",
+        "contextNote": "Business Meeting"
+      },
+      {
+        "japanese": "犬に手を噛まれました。",
+        "furigana": "いぬ に て を かまれました。",
+        "romaji": "Inu ni te o kamaremashita.",
+        "english": "My hand was bitten by a dog.",
+        "baseWord": "噛む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "かむ → かまれる",
+        "contextNote": "Animal Encounter"
+      },
+      {
+        "japanese": "先生に名前を呼ばれました。",
+        "furigana": "せんせい に なまえ を よばれました。",
+        "romaji": "Sensei ni namae o yobaremashita.",
+        "english": "My name was called by the teacher.",
+        "baseWord": "呼ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "よぶ → よばれる",
+        "contextNote": "Classroom Roll Call"
+      },
+      {
+        "japanese": "この本は多くの人に読まれている。",
+        "furigana": "この ほん は おおく の ひと に よまれて いる。",
+        "romaji": "Kono hon wa tooku no hito ni yomarete iru.",
+        "english": "This book is widely read by many people.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よまれている",
+        "contextNote": "Bestseller Popularity"
+      },
+      {
+        "japanese": "風に帽子を飛ばされた。",
+        "furigana": "かぜ に ぼうし を とばされた。",
+        "romaji": "Kaze ni boushi o tobasareta.",
+        "english": "My hat was blown away by the wind.",
+        "baseWord": "飛ばす",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "とばす → とばされる",
+        "contextNote": "Windy Day"
+      },
+      {
+        "japanese": "社長に新しいプロジェクトを任されました。",
+        "furigana": "しゃちょう に あたらしい プロジェクト を まかされました。",
+        "romaji": "Shachou ni atarashii purojekuto o makasaremashita.",
+        "english": "I was entrusted with a new project by the president.",
+        "baseWord": "任す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "まかす → まかされる",
+        "contextNote": "Career Promotion"
+      }
+    ]
+  },
+  {
+    "id": "c_causative",
+    "ruleName": "Causative Form (使役形 - Make / Let Someone Do)",
+    "japaneseName": "使役形 (強制・使役・許可)",
+    "romaji": "Shieki-kei",
+    "category": "voice",
+    "categoryId": "ccat_02_voice",
+    "categoryNumber": "02",
+    "categoryTitle": "Auxiliary Voice Transformations (態の活用)",
+    "globalIndex": 8,
+    "globalNumberStr": "#08",
+    "categoryIndex": 3,
+    "categoryNumberStr": "02.03",
+    "jlpt": "N4",
+    "primaryFunction": "Compelling ('Make do') or Permitting ('Let do') an Action",
+    "detailedExplanation": "The causative form (使役形) indicates that the subject makes or allows another person (the causee, marked with に or を) to perform an action. Depending on context and social relationship, it carries either a tone of coercion ('make someone study') or benevolent permission ('let someone play'). Combined with てください (〜させてください), it creates the humble request 'Please allow me to...'.",
+    "formationGodan": "Shift final 'u'-row vowel to 'a'-row and add せる (書く ➔ 書かせる, 読む ➔ 読ませる). う shifts to わ (買う ➔ 買わせる).",
+    "formationIchidan": "Drop final る and add させる (食べる ➔ 食べさせる, 見る ➔ 見させる).",
+    "formationIrregular": "する ➔ させる; 来る (くる) ➔ 来させる (こさせる).",
+    "exceptions": [
+      "Causative verbs conjugate as Ichidan verbs."
+    ],
+    "nuanceNotes": "Intransitive actions mark the causee with を (子供を走らせる). Transitive actions mark the causee with に (子供に本を読ませる).",
+    "commonMistakes": [
+      {
+        "incorrect": "子供を本を読ませる",
+        "correct": "子供に本を読ませる",
+        "explanation": "Avoid two を particles in one clause. When a direct object already exists (本を), the causee must take に."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "母は弟に部屋を掃除させました。",
+        "furigana": "はは は おとうと に へや を そうじ させました。",
+        "romaji": "Haha wa otouto ni heya o souji sasemashita.",
+        "english": "Mother made my younger brother clean his room.",
+        "baseWord": "掃除する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "そうじする → そうじさせる",
+        "contextNote": "Parental Mandate"
+      },
+      {
+        "japanese": "先生は生徒に本を読ませた。",
+        "furigana": "せんせい は せいと に ほん を よませた。",
+        "romaji": "Sensei wa seito ni hon o yomaseta.",
+        "english": "The teacher made the students read the book.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よませる (a-row + せる)",
+        "contextNote": "School Instruction"
+      },
+      {
+        "japanese": "子供に野菜を食べさせます。",
+        "furigana": "こども に やさい を たべさせます。",
+        "romaji": "Kodomo ni yasai o tabesasemasu.",
+        "english": "I make my child eat vegetables.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべさせる (Drop る + させる)",
+        "contextNote": "Healthy Diet"
+      },
+      {
+        "japanese": "少し休ませてください。",
+        "furigana": "すこし やすませて ください。",
+        "romaji": "Sukoshi yasumasete kudasai.",
+        "english": "Please let me rest for a little while.",
+        "baseWord": "休む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "やすむ → やすませる + てください (Permission)",
+        "contextNote": "Asking For Rest"
+      },
+      {
+        "japanese": "自己紹介をさせていただけますか。",
+        "furigana": "じこしょうかい を させて いただけます か。",
+        "romaji": "Jikoshoukai o sasete itadakemasu ka.",
+        "english": "May I introduce myself, please?",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → させる + ていただく",
+        "contextNote": "Polite Permission"
+      },
+      {
+        "japanese": "子供にピアノを習わせている。",
+        "furigana": "こども に ピアノ を ならわせて いる。",
+        "romaji": "Kodomo ni piano o narawasete iru.",
+        "english": "I let / make my child learn the piano.",
+        "baseWord": "習う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "ならう → ならわせる",
+        "contextNote": "Child Extracurricular"
+      },
+      {
+        "japanese": "母を心配させてしまった。",
+        "furigana": "はは を しんぱい させて しまった。",
+        "romaji": "Haha o shinpai sasete shimatta.",
+        "english": "I made my mother worry (emotional causation).",
+        "baseWord": "心配する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "しんぱいする → しんぱいさせる",
+        "contextNote": "Emotional Trigger"
+      },
+      {
+        "japanese": "面白い冗談を言って友達を笑わせた。",
+        "furigana": "おもしろい じょうだん を いって ともだち を わらわせた。",
+        "romaji": "Omoshiroi joudan o itte tomodachi o warawaseta.",
+        "english": "I told a funny joke and made my friends laugh.",
+        "baseWord": "笑う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "わらう → わらわせる",
+        "contextNote": "Humor / Social"
+      },
+      {
+        "japanese": "悲しい映画が私を泣かせた。",
+        "furigana": "かなしい えいが が わたし を なかせた。",
+        "romaji": "Kanashii eiga ga watashi o nakaseta.",
+        "english": "The sad movie brought me to tears.",
+        "baseWord": "泣く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "なく → なかせる",
+        "contextNote": "Emotional Reaction"
+      },
+      {
+        "japanese": "社長は部下に企画書を書かせた。",
+        "furigana": "しゃちょう は ぶか に きかくしょ を かかせた。",
+        "romaji": "Shachou wa buka ni kikakusho o kakaseta.",
+        "english": "The president made the subordinate draft the proposal.",
+        "baseWord": "書く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "かく → かかせる",
+        "contextNote": "Business Delegation"
+      },
+      {
+        "japanese": "子供たちを外で自由に遊ばせる。",
+        "furigana": "こどもたち を そと で じゆう に あそばせる。",
+        "romaji": "Kodomotachi o soto de jiyuu ni asobaseru.",
+        "english": "I let the children play freely outside.",
+        "baseWord": "遊ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "あそぶ → あそばせる (Permissive)",
+        "contextNote": "Parenting Style"
+      },
+      {
+        "japanese": "彼をここに待たせておこう。",
+        "furigana": "かれ を ここ に またせて おこう。",
+        "romaji": "Kare o koko ni matasete okou.",
+        "english": "Let's keep him waiting right here.",
+        "baseWord": "待つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "まつ → またせる",
+        "contextNote": "Instruction"
+      },
+      {
+        "japanese": "私にその仕事をやらせてください。",
+        "furigana": "わたし に その しごと を やらせて ください。",
+        "romaji": "Watashi ni sono shigoto o yarasete kudasai.",
+        "english": "Please let me handle that job.",
+        "baseWord": "やる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "やる → やらせる + てください",
+        "contextNote": "Enthusiastic Volunteering"
+      },
+      {
+        "japanese": "明日休ませていただけないでしょうか。",
+        "furigana": "あした やすませて いただけない でしょう か。",
+        "romaji": "Ashita yasumasete itadakenai deshou ka.",
+        "english": "Could you kindly permit me to take tomorrow off?",
+        "baseWord": "休む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "やすむ → やすませて + いただく",
+        "contextNote": "Time-Off Request"
+      },
+      {
+        "japanese": "コーチは選手を何周も走らせた。",
+        "furigana": "コーチ は せんしゅ を なんしゅう も はしらせた。",
+        "romaji": "Koochi wa senshu o nanshuu mo hashiraseta.",
+        "english": "The coach made the athletes run numerous laps.",
+        "baseWord": "走る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "はしる → はしらせる",
+        "contextNote": "Athletic Training"
+      },
+      {
+        "japanese": "犬を庭で走らせる。",
+        "furigana": "いぬ を にわ で はしらせる。",
+        "romaji": "Inu o niwa de hashiraseru.",
+        "english": "I let the dog run around in the yard.",
+        "baseWord": "走る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "はしる → はしらせる (Permissive)",
+        "contextNote": "Pet Care"
+      },
+      {
+        "japanese": "先生が生徒を教室に来させた。",
+        "furigana": "せんせい が せいと を きょうしつ に こさせた。",
+        "romaji": "Sensei ga seito o kyoushitsu ni kosaseta.",
+        "english": "The teacher had the students come to the classroom.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → こさせる (Pronounced こ!)",
+        "contextNote": "Summons"
+      },
+      {
+        "japanese": "父は妹に毎日薬を飲ませている。",
+        "furigana": "ちち は いもうと に まいにち くすり を のませて いる。",
+        "romaji": "Chichi wa imouto ni mainichi kusuri o nomasete iru.",
+        "english": "Father makes my little sister take medicine every day.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のませる",
+        "contextNote": "Healthcare Oversight"
+      },
+      {
+        "japanese": "お客様を長い時間待たせてはいけません。",
+        "furigana": "おきゃくさま を ながい じかん またせて は いけません。",
+        "romaji": "Okyakusama o nagai jikan matasete wa ikemasen.",
+        "english": "You must not make the customer wait for a long time.",
+        "baseWord": "待つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "まつ → またせる",
+        "contextNote": "Customer Service"
+      },
+      {
+        "japanese": "弟に荷物を持たせました。",
+        "furigana": "おとうと に にもつ を もたせました。",
+        "romaji": "Otouto ni nimotsu o motasemashita.",
+        "english": "I had my younger brother carry the luggage.",
+        "baseWord": "持つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "もつ → もたせる",
+        "contextNote": "Household Assistance"
+      },
+      {
+        "japanese": "生徒に意見を自由に言わせる方針です。",
+        "furigana": "せいと に いけん を じゆう に いわせる ほうしん です。",
+        "romaji": "Seito ni iken o jiyuu ni iwaseru houshin desu.",
+        "english": "It is the policy to allow students to speak their minds freely.",
+        "baseWord": "言う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "いう → いわせる",
+        "contextNote": "Educational Philosophy"
+      },
+      {
+        "japanese": "この驚きのニュースが世間を騒がせた。",
+        "furigana": "この おどろき の ニュース が せけん を さわがせた。",
+        "romaji": "Kono odoroki no nyuusu ga seken o sawagaseta.",
+        "english": "This shocking piece of news caused quite a stir in society.",
+        "baseWord": "騒ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "さわぐ → さわがせる",
+        "contextNote": "Public Media"
+      }
+    ]
+  },
+  {
+    "id": "c_causative_passive",
+    "ruleName": "Causative-Passive Form (使役受身形 - Forced to Do)",
+    "japaneseName": "使役受身形 (強制・不本意な動作)",
+    "romaji": "Shieki-Ukemi-kei",
+    "category": "voice",
+    "categoryId": "ccat_02_voice",
+    "categoryNumber": "02",
+    "categoryTitle": "Auxiliary Voice Transformations (態の活用)",
+    "globalIndex": 9,
+    "globalNumberStr": "#09",
+    "categoryIndex": 4,
+    "categoryNumberStr": "02.04",
+    "jlpt": "N3",
+    "primaryFunction": "Coercion & Reluctant Action ('Made to do against one's will')",
+    "detailedExplanation": "The causative-passive form (使役受身形) combines causative (させる) with passive (られる) to express that the speaker was forced, coerced, or socially pressured into performing an unwanted action by someone else ('I was made to sing', 'I was forced to drink').",
+    "formationGodan": "Standard: 'a'-row + せられる (飲ませられる). Contracted (more common): 'a'-row + される (飲まされる, 書かされる, 待たされる). Note: Verbs ending in す can only take the long せられる form (話させられる).",
+    "formationIchidan": "Drop final る and add させられる (食べさせられる, 見させられる).",
+    "formationIrregular": "する ➔ させられる; 来る (くる) ➔ 来させられる (こさせられる).",
+    "exceptions": [
+      "Godan verbs ending in す do not contract (話させられる, never はなさされる)."
+    ],
+    "nuanceNotes": "Strongly conveys reluctance, lack of agency, or social obligation.",
+    "commonMistakes": [
+      {
+        "incorrect": "話さされる",
+        "correct": "話させられる",
+        "explanation": "Godan verbs ending in す cannot use the contracted form; use 話させられる."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "子供の時、嫌いなピーマンを食べさせられた。",
+        "furigana": "こども の とき、きらい な ピーマン を たべさせられた。",
+        "romaji": "Kodomo no toki, kirai na piiman o tabesaserareta.",
+        "english": "As a child, I was forced to eat bell peppers which I disliked.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべさせられる",
+        "contextNote": "Childhood Memory"
+      },
+      {
+        "japanese": "上司にお酒を何杯も飲まされた。",
+        "furigana": "じょうし に おさけ を なんばい も のまされた。",
+        "romaji": "Joushi ni osake o nanbai mo nomasata.",
+        "english": "I was pressured by my boss into drinking many glasses of sake.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のまされる (Contracted form)",
+        "contextNote": "Drinking Party Pressure"
+      },
+      {
+        "japanese": "雨の中、外で一時間も待たされた。",
+        "furigana": "あめ の なか、そと で いちじかん も またされた。",
+        "romaji": "Ame no naka, soto de ichijikan mo matasareta.",
+        "english": "I was made to wait outside in the rain for a full hour.",
+        "baseWord": "待つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "まつ → またされる",
+        "contextNote": "Miserable Wait"
+      },
+      {
+        "japanese": "会議で突然発表させられました。",
+        "furigana": "かいぎ で とつぜん はっぴょう させられました。",
+        "romaji": "Kaigi de totsuzen happyou saseraremashita.",
+        "english": "I was suddenly made to give a presentation at the meeting.",
+        "baseWord": "発表する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "はっぴょうする → はっぴょうさせられる",
+        "contextNote": "Public Speaking Pressure"
+      },
+      {
+        "japanese": "昨日三時間も残業させられた。",
+        "furigana": "きのう さんじかん も ざんぎょう させられた。",
+        "romaji": "Kinou sanjikan mo zangyou saserareta.",
+        "english": "I was made to work three hours of overtime yesterday.",
+        "baseWord": "残業する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "ざんぎょうする → ざんぎょうさせられる",
+        "contextNote": "Work Exhaustion"
+      },
+      {
+        "japanese": "みんなの前で歌を歌わされた。",
+        "furigana": "みんな の まえ で うた を うたわされた。",
+        "romaji": "Minna no mae de uta o utawasareta.",
+        "english": "I was forced to sing a song in front of everyone.",
+        "baseWord": "歌う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "うたう → うたわされる",
+        "contextNote": "Karaoke Embarrassment"
+      },
+      {
+        "japanese": "母に部屋の掃除を手伝わされた。",
+        "furigana": "はは に へや の そうじ を てつだわされた。",
+        "romaji": "Haha ni heya no souji o tetsudawasareta.",
+        "english": "I was made to help clean the room by my mother.",
+        "baseWord": "手伝う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "てつだう → てつだわされる",
+        "contextNote": "Weekend Chore"
+      },
+      {
+        "japanese": "休みなのに会社に来させられた。",
+        "furigana": "やすみ なのに かいしゃ に こさせられた。",
+        "romaji": "Yasumi nanoni kaisha ni kosaserareta.",
+        "english": "Even though it was my day off, I was made to come to the company.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → こさせられる",
+        "contextNote": "Day-Off Recall"
+      },
+      {
+        "japanese": "退屈な話を二時間も聞かされた。",
+        "furigana": "たいくつ な はなし を にじかん も きかされた。",
+        "romaji": "Taikutsu na hanashi o nijikan mo kikasareta.",
+        "english": "I was forced to listen to a boring speech for two hours.",
+        "baseWord": "聞く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "きく → きかされる",
+        "contextNote": "Tedious Speech"
+      },
+      {
+        "japanese": "先生に反省文を書かされました。",
+        "furigana": "せんせい に はんせいぶん を かかされました。",
+        "romaji": "Sensei ni hanseibun o kakasaremashita.",
+        "english": "I was made to write a letter of reflection by the teacher.",
+        "baseWord": "書く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "かく → かかされる",
+        "contextNote": "Disciplinary Task"
+      },
+      {
+        "japanese": "部活動で校庭を十周走らされた。",
+        "furigana": "ぶかつどう で こうてい を じゅっしゅう はしらされた。",
+        "romaji": "Bukatsudou de koutei o jusshuu hashirasareta.",
+        "english": "In club activities, I was forced to run 10 laps around the schoolyard.",
+        "baseWord": "走る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "はしる → はしらされる",
+        "contextNote": "Sports Discipline"
+      },
+      {
+        "japanese": "弟の面倒を見させられた。",
+        "furigana": "おとうと の めんどう を みさせられた。",
+        "romaji": "Otouto no mendou o misaserareta.",
+        "english": "I was made to baby-sit my younger brother.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → みさせられる",
+        "contextNote": "Babysitting Burden"
+      },
+      {
+        "japanese": "欲しくない高価な壺を買わされた。",
+        "furigana": "ほしくない こうか な つぼ を かわされた。",
+        "romaji": "Hoshikunai kouka na tsubo o kawasareta.",
+        "english": "I was pressured into buying an expensive vase I didn't want.",
+        "baseWord": "買う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "かう → かわされる",
+        "contextNote": "Aggressive Sales"
+      },
+      {
+        "japanese": "無実なのに謝らされた。",
+        "furigana": "むじつ なのに あやまらされた。",
+        "romaji": "Mujitsu nanoni ayamarasa reta.",
+        "english": "Even though I was innocent, I was forced to apologize.",
+        "baseWord": "謝る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "あやまる → あやまらされる",
+        "contextNote": "Unjust Coercion"
+      },
+      {
+        "japanese": "重い荷物を運ばされた。",
+        "furigana": "おもい にもつ を はこばされた。",
+        "romaji": "Omoi nimotsu o hakobasareta.",
+        "english": "I was made to carry heavy luggage.",
+        "baseWord": "運ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "はこぶ → はこばされる",
+        "contextNote": "Labor Fatigue"
+      },
+      {
+        "japanese": "興味のないアンケートに答えさせられた。",
+        "furigana": "きょうみ の ない アンケート に こたえさせられた。",
+        "romaji": "Kyoumi no nai ankeeto ni kotaesaserareta.",
+        "english": "I was compelled to answer a survey I had no interest in.",
+        "baseWord": "答える",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "こたえる → こたえさせられる",
+        "contextNote": "Street Survey"
+      },
+      {
+        "japanese": "変な服を着させられた。",
+        "furigana": "へん な ふく を きさせられた。",
+        "romaji": "Hen na fuku o kisaserareta.",
+        "english": "I was made to wear weird clothes.",
+        "baseWord": "着る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "きる → きさせられる",
+        "contextNote": "Costume Ordeal"
+      },
+      {
+        "japanese": "真実を言わされた。",
+        "furigana": "しんじつ を いわされた。",
+        "romaji": "Shinjitsu o iwasareta.",
+        "english": "I was pressured into admitting the truth.",
+        "baseWord": "言う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "いう → いわされる",
+        "contextNote": "Interrogation"
+      },
+      {
+        "japanese": "自分の意志に反して同意させられた。",
+        "furigana": "じぶん の いし に はんして どうい させられた。",
+        "romaji": "Jibun no ishi ni hanshite doui saserareta.",
+        "english": "I was forced to agree against my own will.",
+        "baseWord": "同意する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "どういする → どういさせられる",
+        "contextNote": "Involuntary Agreement"
+      },
+      {
+        "japanese": "一日中立ち番をさせられた。",
+        "furigana": "いちにちじゅう たちばん を させられた。",
+        "romaji": "Ichinichijuu tachiban o saserareta.",
+        "english": "I was made to stand on guard duty all day long.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → させられる",
+        "contextNote": "Guard Duty"
+      },
+      {
+        "japanese": "親の希望で医学部を受験させられた。",
+        "furigana": "おや の きぼう で いがくぶ を じゅけん させられた。",
+        "romaji": "Oya no kibou de igakubu o juken saserareta.",
+        "english": "By my parents' wishes, I was made to take the medical school entrance exam.",
+        "baseWord": "受験する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "じゅけんする → じゅけんさせられる",
+        "contextNote": "Parental Ambition"
+      },
+      {
+        "japanese": "悪口に同調させられそうになった。",
+        "furigana": "わるくち に どうちょう させられそう に なった。",
+        "romaji": "Warukuchi ni douchou saserare sou ni natta.",
+        "english": "I was almost pressured into chiming in with the badmouthing.",
+        "baseWord": "同調する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "どうちょうする → どうちょうさせられる",
+        "contextNote": "Peer Pressure"
+      }
+    ]
+  },
+  {
+    "id": "c_volitional",
+    "ruleName": "Volitional Form (意向形 - Let's & Intention)",
+    "japaneseName": "意向形 (勧誘・決意・意志)",
+    "romaji": "Ikou-kei",
+    "category": "mood_volition",
+    "categoryId": "ccat_03_mood_volition",
+    "categoryNumber": "03",
+    "categoryTitle": "Mood, Volition & Commands (法・意向・命令)",
+    "globalIndex": 10,
+    "globalNumberStr": "#10",
+    "categoryIndex": 1,
+    "categoryNumberStr": "03.01",
+    "jlpt": "N4",
+    "primaryFunction": "Casual Invitations ('Let's...') & Internal Resolve (〜ようと思う)",
+    "detailedExplanation": "The volitional form (意向形) represents the casual plain equivalent of 〜ましょう ('Let's do...'). In casual speech with friends, it serves as an enthusiastic invitation ('行こう！' = Let's go!). Combined with と思う (〜ようと思う), it expresses the speaker's internal intention or premeditated resolve ('I think I will do...').",
+    "formationGodan": "Shift final 'u'-row vowel to long 'o'-row sound (お・う): 書く ➔ 書こう, 話す ➔ 話そう, 行く ➔ 行こう, 飲む ➔ 飲もう.",
+    "formationIchidan": "Drop final る and add よう (食べる ➔ 食べよう, 見る ➔ 見よう).",
+    "formationIrregular": "する ➔ しよう; 来る (くる) ➔ 来よう (こよう).",
+    "exceptions": [],
+    "nuanceNotes": "Casual 'let's'. When speaking to superiors, always use the polite 〜ましょう / 〜ましょうか instead.",
+    "commonMistakes": [
+      {
+        "incorrect": "先生、一緒に食べよう！",
+        "correct": "先生、一緒に食べましょう！",
+        "explanation": "The volitional plain form is informal. Addressing superiors requires the polite 〜ましょう."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "一緒に美味しいラーメンを食べよう！",
+        "furigana": "いっしょ に おいしい ラーメン を たべよう！",
+        "romaji": "Issho ni oishii raamen o tabeyou!",
+        "english": "Let's eat delicious ramen together!",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべよう (Drop る + よう)",
+        "contextNote": "Casual Lunch Invitation"
+      },
+      {
+        "japanese": "明日から早起きしよう。",
+        "furigana": "あした から はやおき しよう。",
+        "romaji": "Ashita kara hayaoki shiyou.",
+        "english": "Let's wake up early starting tomorrow.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → しよう (Irregular)",
+        "contextNote": "Personal Resolution"
+      },
+      {
+        "japanese": "週末どこかドライブに行こう。",
+        "furigana": "しゅうまつ どこか ドライブ に いこう。",
+        "romaji": "Shuumatsu dokoka doraibu ni ikou.",
+        "english": "Let's go for a drive somewhere this weekend.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いこう (o-row + う)",
+        "contextNote": "Casual Suggestion"
+      },
+      {
+        "japanese": "今夜は映画を見ようか。",
+        "furigana": "こんや は えいが を みよう か。",
+        "romaji": "Kon'ya wa eiga o miyou ka.",
+        "english": "Shall we watch a movie tonight?",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → みよう + か",
+        "contextNote": "Proposing an Idea"
+      },
+      {
+        "japanese": "来年日本へ留学しようと思っています。",
+        "furigana": "らいねん にほん へ りゅうがく しよう と おもって います。",
+        "romaji": "Rainen Nihon e ryuugaku shiyou to omotte imasu.",
+        "english": "I am thinking of studying abroad in Japan next year.",
+        "baseWord": "留学する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "りゅうがくする → りゅうがくしよう と思っている",
+        "contextNote": "Long-Term Goal"
+      },
+      {
+        "japanese": "諦めずに最後まで走ろう！",
+        "furigana": "あきらめず に さいご まで はしろう！",
+        "romaji": "Akiramezu ni saigo made hashirou!",
+        "english": "Let's run to the very end without giving up!",
+        "baseWord": "走る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "はしる → はしろう",
+        "contextNote": "Encouraging Team"
+      },
+      {
+        "japanese": "少し休もうよ、疲れたから。",
+        "furigana": "すこし やすもう よ、つかれた から。",
+        "romaji": "Sukoshi yasumou yo, tsukareta kara.",
+        "english": "Let's rest a bit, because we're tired.",
+        "baseWord": "休む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "やすむ → やすもう",
+        "contextNote": "Relaxation Proposal"
+      },
+      {
+        "japanese": "先生に相談してみよう。",
+        "furigana": "せんせい に そうだん して みよう。",
+        "romaji": "Sensei ni soudan shite miyou.",
+        "english": "Let's try consulting with our teacher.",
+        "baseWord": "してみる",
+        "wordType": "Compound Auxiliary",
+        "conjugationStep": "みる → みよう",
+        "contextNote": "Trial Attempt"
+      },
+      {
+        "japanese": "この本を全部読もうと決めた。",
+        "furigana": "この ほん を ぜんぶ よもう と きめた。",
+        "romaji": "Kono hon o zenbu yomou to kimeta.",
+        "english": "I decided to read this entire book.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よもう と決めた",
+        "contextNote": "Personal Commitment"
+      },
+      {
+        "japanese": "駅前のカフェでお茶を飲もう。",
+        "furigana": "えきまえ の カフェ で おちゃ を のもう。",
+        "romaji": "Ekimae no kafe de ocha o nomou.",
+        "english": "Let's grab tea at the station-front cafe.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のもう",
+        "contextNote": "Social Hangout"
+      },
+      {
+        "japanese": "写真を撮ろう！",
+        "furigana": "しゃしん を とろう！",
+        "romaji": "Shashin o torou!",
+        "english": "Let's take a photo!",
+        "baseWord": "撮る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "とる → とろう",
+        "contextNote": "Memorial Snapshot"
+      },
+      {
+        "japanese": "分からないところを質問しよう。",
+        "furigana": "わからない ところ を しつもん しよう。",
+        "romaji": "Wakaranai tokoro o shitsumon shiyou.",
+        "english": "Let's ask about the parts we don't understand.",
+        "baseWord": "質問する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "しつもんする → しつもんしよう",
+        "contextNote": "Study Collaboration"
+      },
+      {
+        "japanese": "また明日遊ぼうね。",
+        "furigana": "また あした あそぼう ね。",
+        "romaji": "Mata ashita asobou ne.",
+        "english": "Let's hang out again tomorrow, okay?",
+        "baseWord": "遊ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "あそぶ → あそぼう",
+        "contextNote": "Friendly Farewell"
+      },
+      {
+        "japanese": "新しい靴を買おうと思う。",
+        "furigana": "あたらしい くつ を かおう と おもう。",
+        "romaji": "Atarashii kutsu o kaou to omou.",
+        "english": "I think I'll buy new shoes.",
+        "baseWord": "買う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "かう → かおう と思う",
+        "contextNote": "Casual Decision"
+      },
+      {
+        "japanese": "今夜は早く寝よう。",
+        "furigana": "こんや は はやく ねよう。",
+        "romaji": "Kon'ya wa hayaku neyou.",
+        "english": "Let's turn in early tonight.",
+        "baseWord": "寝る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "ねる → ねよう",
+        "contextNote": "Self-Care Choice"
+      },
+      {
+        "japanese": "友達を家に呼ぼう。",
+        "furigana": "ともだち を うち に よぼう。",
+        "romaji": "Tomodachi o uchi ni yobou.",
+        "english": "Let's invite friends over to the house.",
+        "baseWord": "呼ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "よぶ → よぼう",
+        "contextNote": "Hosting Idea"
+      },
+      {
+        "japanese": "明日またここに来よう。",
+        "furigana": "あした また ここ に こよう。",
+        "romaji": "Ashita mata koko ni koyou.",
+        "english": "Let's come here again tomorrow.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → こよう (Pronounced こ!)",
+        "contextNote": "Return Plan"
+      },
+      {
+        "japanese": "困ったときは助け合おう。",
+        "furigana": "こまった とき は たすけあおう。",
+        "romaji": "Komatta toki wa tasukeaou.",
+        "english": "Let us help one another when times are tough.",
+        "baseWord": "助け合う",
+        "wordType": "Compound Godan",
+        "conjugationStep": "たすけあう → たすけあおう",
+        "contextNote": "Mutual Support"
+      },
+      {
+        "japanese": "日本語でスピーチをしようと頑張っている。",
+        "furigana": "にほんご で スピーチ を しよう と がんばって いる。",
+        "romaji": "Nihongo de supiichi o shiyou to ganbatte iru.",
+        "english": "I'm working hard intending to deliver a speech in Japanese.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → しよう としている",
+        "contextNote": "Effort Toward Goal"
+      },
+      {
+        "japanese": "みんなで力を合わせよう！",
+        "furigana": "みんな で ちから を あわせよう！",
+        "romaji": "Minna de chikara o awaseyou!",
+        "english": "Let's combine our strengths together, everyone!",
+        "baseWord": "合わせる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "あわせる → あわせよう",
+        "contextNote": "Rallying Cry"
+      },
+      {
+        "japanese": "もっとたくさん本を読もう。",
+        "furigana": "もっと たくさん ほん を よもう。",
+        "romaji": "Motto takusan hon o yomou.",
+        "english": "Let's read a lot more books.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よもう",
+        "contextNote": "Self Improvement"
+      },
+      {
+        "japanese": "乾杯しよう！",
+        "furigana": "かんぱい しよう！",
+        "romaji": "Kanpai shiyou!",
+        "english": "Let's make a toast!",
+        "baseWord": "乾杯する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "かんぱいする → かんぱいしよう",
+        "contextNote": "Celebratory Toast"
+      }
+    ]
+  },
+  {
+    "id": "c_imperative",
+    "ruleName": "Imperative Form (命令形 - Direct Commands)",
+    "japaneseName": "命令形 (強命令・指示・緊急事態)",
+    "romaji": "Meirei-kei",
+    "category": "mood_volition",
+    "categoryId": "ccat_03_mood_volition",
+    "categoryNumber": "03",
+    "categoryTitle": "Mood, Volition & Commands (法・意向・命令)",
+    "globalIndex": 11,
+    "globalNumberStr": "#11",
+    "categoryIndex": 2,
+    "categoryNumberStr": "03.02",
+    "jlpt": "N3",
+    "primaryFunction": "Urgent Commands, Military/Police Orders, Sports Cheering & Reported Speech",
+    "detailedExplanation": "The imperative form (命令形) expresses blunt, direct, forceful commands ('Do it!'). In modern society, its standalone usage is strictly limited to emergency warnings (逃げろ！ = Run!), traffic signs (止まれ = Stop), passionate sports cheering (頑張れ！ = Hang in there!), military/police commands, or frustrated scolding by male speakers. In standard polite Japanese, it appears primarily inside reported speech (〜と言われた).",
+    "formationGodan": "Shift final 'u'-row vowel to the 'e'-row (書く ➔ 書け, 行く ➔ 行け, 走る ➔ 走れ, 待つ ➔ 待て).",
+    "formationIchidan": "Drop final る and add ろ (食べる ➔ 食べろ, 見る ➔ 見ろ). In formal/classical writing, よ is sometimes used (見よ).",
+    "formationIrregular": "する ➔ しろ (or せよ in formal written mandates); 来る (くる) ➔ 来い (こい).",
+    "exceptions": [
+      "くれる ➔ くれ (irregular imperative)."
+    ],
+    "nuanceNotes": "Extremely blunt and authoritative. Never use directly with social superiors or customers.",
+    "commonMistakes": [
+      {
+        "incorrect": "先生、早く来い！",
+        "correct": "先生、早く来てください！",
+        "explanation": "Imperative is an authoritarian order. Respectful requests must use てください or なさい."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "早く起きろ！学校に遅れるぞ！",
+        "furigana": "はやく おきろ！ がっこう に おくれる ぞ！",
+        "romaji": "Hayaku okiro! Gakkou ni okureru zo!",
+        "english": "Wake up fast! You'll be late for school!",
+        "baseWord": "起きる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おきる → おきろ (Drop る + ろ)",
+        "contextNote": "Urgent Parental Command"
+      },
+      {
+        "japanese": "最後まで諦めるな！前を向け！",
+        "furigana": "さいご まで あきらめる な！ まえ を むけ！",
+        "romaji": "Saigo made akirameru na! Mae o muke!",
+        "english": "Don't give up till the end! Face forward!",
+        "baseWord": "向く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "むく → むけ (e-row command)",
+        "contextNote": "Coach Motivation"
+      },
+      {
+        "japanese": "静かにしろ！図書館だぞ。",
+        "furigana": "しずかに しろ！ としょかん だ ぞ。",
+        "romaji": "Shizukani shiro! Toshokan da zo.",
+        "english": "Be quiet! It's a library.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → しろ (Irregular command)",
+        "contextNote": "Strict Admonition"
+      },
+      {
+        "japanese": "早くここへ来い！",
+        "furigana": "はやく ここ へ こい！",
+        "romaji": "Hayaku koko e koi!",
+        "english": "Come over here quickly!",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → こい (Irregular command)",
+        "contextNote": "Emergency Summons"
+      },
+      {
+        "japanese": "もっと速く走れ！",
+        "furigana": "もっと はやく はしれ！",
+        "romaji": "Motto hayaku hashire!",
+        "english": "Run faster!",
+        "baseWord": "走る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "はしる → はしれ",
+        "contextNote": "Sports Cheering"
+      },
+      {
+        "japanese": "しっかり聞け！大事な連絡だ。",
+        "furigana": "しっかり きけ！ だいじ な れんらく だ。",
+        "romaji": "Shikkari kike! Daiji na renraku da.",
+        "english": "Listen closely! This is important news.",
+        "baseWord": "聞く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "きく → きけ",
+        "contextNote": "Command to Listen"
+      },
+      {
+        "japanese": "答えを書け！",
+        "furigana": "こたえ を かけ！",
+        "romaji": "Kotae o kake!",
+        "english": "Write down the answer!",
+        "baseWord": "書く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "かく → かけ",
+        "contextNote": "Teacher Exam Command"
+      },
+      {
+        "japanese": "よく見ろ！ここが間違っている。",
+        "furigana": "よく みろ！ ここ が まちがって いる。",
+        "romaji": "Yoku miro! Koko ga machigatte iru.",
+        "english": "Look carefully! Here is where the mistake is.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → みろ",
+        "contextNote": "Pointing Out Error"
+      },
+      {
+        "japanese": "急げ！電車が出発するぞ！",
+        "furigana": "いそげ！ でんしゃ が しゅっぱつ する ぞ！",
+        "romaji": "Isoge! Densha ga shuppatsu suru zo!",
+        "english": "Hurry up! The train is about to depart!",
+        "baseWord": "急ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "いそぐ → いそげ",
+        "contextNote": "Urgent Departure"
+      },
+      {
+        "japanese": "荷物を持て！",
+        "furigana": "にもつ を もて！",
+        "romaji": "Nimotsu o mote!",
+        "english": "Carry the luggage!",
+        "baseWord": "持つ",
+        "wordType": "Godan Verb (つ)",
+        "conjugationStep": "もつ → もて",
+        "contextNote": "Blunt Order"
+      },
+      {
+        "japanese": "あっちへ行け！邪魔だ。",
+        "furigana": "あっち へ いけ！ じゃま だ。",
+        "romaji": "Acchi e ike! Jama da.",
+        "english": "Get lost! You're in the way.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いけ",
+        "contextNote": "Aggressive Dismissal"
+      },
+      {
+        "japanese": "堂々と話せ！",
+        "furigana": "どうどう と はなせ！",
+        "romaji": "Doudou to hanase!",
+        "english": "Speak with confidence!",
+        "baseWord": "話す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "はなす → はなせ",
+        "contextNote": "Speech Coaching"
+      },
+      {
+        "japanese": "早く食べろ、冷めてしまうぞ。",
+        "furigana": "はやく たべろ、さめて しまう ぞ。",
+        "romaji": "Hayaku tabero, samete shimau zo.",
+        "english": "Eat quickly, or it'll get cold.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべろ",
+        "contextNote": "Casual Imperative"
+      },
+      {
+        "japanese": "薬を飲め！治らないぞ。",
+        "furigana": "くすり を のめ！ なおらない ぞ。",
+        "romaji": "Kusuri o nome! Naoranai zo.",
+        "english": "Take your medicine! You won't get well otherwise.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のめ",
+        "contextNote": "Firm Command"
+      },
+      {
+        "japanese": "止まれ！赤信号だ。",
+        "furigana": "とまれ！ あかしんごう だ。",
+        "romaji": "Tomare! Akashingou da.",
+        "english": "Stop! It's a red light.",
+        "baseWord": "止まる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "とまる → とまれ (Road signs)",
+        "contextNote": "Road Traffic Sign"
+      },
+      {
+        "japanese": "自分の頭で考えろ！",
+        "furigana": "じぶん の あたま で かんがえろ！",
+        "romaji": "Jibun no atama de kangaero!",
+        "english": "Think with your own brain!",
+        "baseWord": "考える",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "かんがえる → かんがえろ",
+        "contextNote": "Intellectual Challenge"
+      },
+      {
+        "japanese": "立ち上がれ！戦え！",
+        "furigana": "たちあがれ！ たたかえ！",
+        "romaji": "Tachiagare! Tatakae!",
+        "english": "Stand up! Fight!",
+        "baseWord": "立ち上がる",
+        "wordType": "Compound Godan",
+        "conjugationStep": "たちあがる → たちあがれ",
+        "contextNote": "Anime / Dramatic"
+      },
+      {
+        "japanese": "嘘をつくな、本当のことを言え！",
+        "furigana": "うそ を つく な、ほんとう の こと を いえ！",
+        "romaji": "Uso o tsuku na, hontou no koto o ie!",
+        "english": "Don't lie, speak the truth!",
+        "baseWord": "言う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "いう → いえ",
+        "contextNote": "Demanding Truth"
+      },
+      {
+        "japanese": "ドアを開けろ！",
+        "furigana": "ドア を あけろ！",
+        "romaji": "Doa o akero!",
+        "english": "Open the door!",
+        "baseWord": "開ける",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "あける → あけろ",
+        "contextNote": "Demanding Entry"
+      },
+      {
+        "japanese": "全力で跳べ！",
+        "furigana": "ぜんりょく で とべ！",
+        "romaji": "Zenryoku de tobe!",
+        "english": "Jump with all your might!",
+        "baseWord": "跳ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "とぶ → とべ",
+        "contextNote": "Track & Field"
+      },
+      {
+        "japanese": "集中しろ！油断するな。",
+        "furigana": "しゅうちゅう しろ！ ゆだん する な。",
+        "romaji": "Shuuchuu shiro! Yudan suru na.",
+        "english": "Focus! Don't let your guard down.",
+        "baseWord": "集中する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "しゅうちゅうする → しゅうちゅうしろ",
+        "contextNote": "Discipline"
+      },
+      {
+        "japanese": "頑張れ！君ならできる！",
+        "furigana": "がんばれ！ きみ なら できる！",
+        "romaji": "Ganbare! Kimi nara dekiru!",
+        "english": "Do your best! You can do it!",
+        "baseWord": "頑張る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "がんばる → がんばれ (Encouraging)",
+        "contextNote": "Enthusiastic Cheer"
+      }
+    ]
+  },
+  {
+    "id": "c_prohibitive",
+    "ruleName": "Prohibitive Form (禁止形 - Do Not!)",
+    "japaneseName": "禁止形 (強い禁止・警告)",
+    "romaji": "Kinshi-kei",
+    "category": "mood_volition",
+    "categoryId": "ccat_03_mood_volition",
+    "categoryNumber": "03",
+    "categoryTitle": "Mood, Volition & Commands (法・意向・命令)",
+    "globalIndex": 12,
+    "globalNumberStr": "#12",
+    "categoryIndex": 3,
+    "categoryNumberStr": "03.03",
+    "jlpt": "N3",
+    "primaryFunction": "Absolute Prohibition, Danger Warnings & Urgent Forbidding ('Do not!')",
+    "detailedExplanation": "The prohibitive form (禁止形) forcefully forbids an action ('Do not do that!'). Formed by simply attaching the particle な to any plain dictionary form verb (食べるな, 行くな, 触るな). It is seen on warning signs (入るな = Keep Out), used in high-stakes emergencies by commanders, or uttered in angry masculine speech.",
+    "formationGodan": "Dictionary Form + な (行く ➔ 行くな, 話す ➔ 話すな, 押す ➔ 押すな).",
+    "formationIchidan": "Dictionary Form + な (食べる ➔ 食べるな, 見る ➔ 見るな).",
+    "formationIrregular": "する ➔ するな; 来る (くる) ➔ 来るな (くるな).",
+    "exceptions": [
+      "Identical formation across all verb groups: Dictionary form + な."
+    ],
+    "nuanceNotes": "Strict prohibition. Contrast with soft requests: 〜ないでください.",
+    "commonMistakes": [
+      {
+        "incorrect": "食べないな",
+        "correct": "食べるな",
+        "explanation": "Prohibitive is formed from the affirmative dictionary form + な, not the negative form."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "ここにゴミを捨てるな！",
+        "furigana": "ここ に ゴミ を すてる な！",
+        "romaji": "Koko ni gomi o suteru na!",
+        "english": "Do not dump garbage here!",
+        "baseWord": "捨てる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "すてる + な (Direct Prohibitive)",
+        "contextNote": "Public Warning Sign"
+      },
+      {
+        "japanese": "芝生に入るな！",
+        "furigana": "しばふ に はいる な！",
+        "romaji": "Shibafu ni hairu na!",
+        "english": "Keep off the grass!",
+        "baseWord": "入る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "はいる + な",
+        "contextNote": "Park Regulation"
+      },
+      {
+        "japanese": "嘘をつくな！",
+        "furigana": "うそ を つく な！",
+        "romaji": "Uso o tsuku na!",
+        "english": "Do not tell lies!",
+        "baseWord": "つく",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "つく + な",
+        "contextNote": "Moral Prohibition"
+      },
+      {
+        "japanese": "諦めるな！最後まで走りきれ。",
+        "furigana": "あきらめる な！ さいご まで はしりきれ。",
+        "romaji": "Akirameru na! Saigo made hashirikire.",
+        "english": "Do not give up! Run through to the end.",
+        "baseWord": "諦める",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "あきらめる + な",
+        "contextNote": "Sports Encouragement"
+      },
+      {
+        "japanese": "触るな！危険だぞ！",
+        "furigana": "さわる な！ きけん だ ぞ！",
+        "romaji": "Sawaru na! Kiken da zo!",
+        "english": "Do not touch! It is hazardous!",
+        "baseWord": "触る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "さわる + な",
+        "contextNote": "Danger Warning"
+      },
+      {
+        "japanese": "勝手に動くな！",
+        "furigana": "かって に うごく な！",
+        "romaji": "Katte ni ugoku na!",
+        "english": "Do not move arbitrarily!",
+        "baseWord": "動く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "うごく + な",
+        "contextNote": "Stern Order"
+      },
+      {
+        "japanese": "大声を出すな！",
+        "furigana": "おおごえ を だす な！",
+        "romaji": "Oogoe o dasu na!",
+        "english": "Do not shout out loud!",
+        "baseWord": "出す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "だす + な",
+        "contextNote": "Quiet Regulation"
+      },
+      {
+        "japanese": "悪口を言うな！",
+        "furigana": "わるくち を いう な！",
+        "romaji": "Warukuchi o iu na!",
+        "english": "Do not speak ill of others!",
+        "baseWord": "言う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "いう + な",
+        "contextNote": "Ethical Admonition"
+      },
+      {
+        "japanese": "私の物を勝手に使うな！",
+        "furigana": "わたし の もの を かって に つかう な！",
+        "romaji": "Watashi no mono o katte ni tsukau na!",
+        "english": "Do not use my belongings without asking!",
+        "baseWord": "使う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "つかう + な",
+        "contextNote": "Personal Boundary"
+      },
+      {
+        "japanese": "忘れ物をするなよ！",
+        "furigana": "わすれもの を する な よ！",
+        "romaji": "Wasuremono o suru na yo!",
+        "english": "Don't go leaving things behind!",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する + な",
+        "contextNote": "Reminder"
+      },
+      {
+        "japanese": "無駄遣いをするな。",
+        "furigana": "むだづかい を する な。",
+        "romaji": "Mudadzukai o suru na.",
+        "english": "Do not waste your money.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する + な",
+        "contextNote": "Financial Advice"
+      },
+      {
+        "japanese": "遅刻するな！時間厳守だ。",
+        "furigana": "ちこく する な！ じかん げんしゅ だ。",
+        "romaji": "Chikoku suru na! Jikan genshu da.",
+        "english": "Do not be late! Punctuality is strict.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する + な",
+        "contextNote": "Workplace Rule"
+      },
+      {
+        "japanese": "一人で危険な川で泳ぐな！",
+        "furigana": "ひとり で きけん な かわ で およぐ な！",
+        "romaji": "Hitori de kiken na kawa de oyogu na!",
+        "english": "Do not swim in dangerous rivers alone!",
+        "baseWord": "泳ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "およぐ + な",
+        "contextNote": "Water Safety"
+      },
+      {
+        "japanese": "まだ帰るな、話は終わっていない。",
+        "furigana": "まだ かえる な、はなし は おわって いない。",
+        "romaji": "Mada kaeru na, hanashi wa owatte inai.",
+        "english": "Do not leave yet, our discussion isn't over.",
+        "baseWord": "帰る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "かえる + な",
+        "contextNote": "Confrontation"
+      },
+      {
+        "japanese": "人の秘密をバラすなよ。",
+        "furigana": "ひと の ひみつ を バラす な よ。",
+        "romaji": "Hito no himitsu o barasu na yo.",
+        "english": "Don't you dare spill people's secrets.",
+        "baseWord": "バラす",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "ばらす + な",
+        "contextNote": "Secret Trust"
+      },
+      {
+        "japanese": "弱音を吐くな！",
+        "furigana": "よわね を はく な！",
+        "romaji": "Yowane o haku na!",
+        "english": "Don't whine or show weakness!",
+        "baseWord": "吐く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "はく + な",
+        "contextNote": "Tough Motivation"
+      },
+      {
+        "japanese": "焦るな！落ち着いて解け。",
+        "furigana": "あせる な！ おちついて とけ。",
+        "romaji": "Aseru na! Ochitsuite toke.",
+        "english": "Do not panic! Solve it calmly.",
+        "baseWord": "焦る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "あせる + な",
+        "contextNote": "Exam Coaching"
+      },
+      {
+        "japanese": "邪魔をするな！",
+        "furigana": "じゃま を する な！",
+        "romaji": "Jama o suru na!",
+        "english": "Do not get in the way!",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する + な",
+        "contextNote": "Dismissal"
+      },
+      {
+        "japanese": "車内での飲食はご遠慮ください（食べるな・飲むな）。",
+        "furigana": "しゃない で の いんしょく は ごえんりょ ください。",
+        "romaji": "Shanai de no inshoku wa go-enryo kudasai.",
+        "english": "Please refrain from eating or drinking in the car.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべるな / のむな (Official polite equivalent)",
+        "contextNote": "Public Transit Polite"
+      },
+      {
+        "japanese": "酒を飲んで運転するな！（飲酒運転禁止）",
+        "furigana": "さけ を のんで うんてん する な！",
+        "romaji": "Sake o nonde unten suru na!",
+        "english": "Do not drink and drive!",
+        "baseWord": "運転する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "うんてんする + な",
+        "contextNote": "Strict Traffic Law"
+      },
+      {
+        "japanese": "立ち止まるな！前に進め！",
+        "furigana": "たちどまる な！ まえ に すすめ！",
+        "romaji": "Tachidomaru na! Mae ni susume!",
+        "english": "Do not stand still! Move forward!",
+        "baseWord": "立ち止まる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "たちどまる + な",
+        "contextNote": "Crowd Direction"
+      },
+      {
+        "japanese": "約束を忘れるなよ！",
+        "furigana": "やくそく を わすれる な よ！",
+        "romaji": "Yakusoku o wasureru na yo!",
+        "english": "Don't forget our promise!",
+        "baseWord": "忘れる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "わすれる + な",
+        "contextNote": "Friendship Bond"
+      }
+    ]
+  },
+  {
+    "id": "c_conditional_ba",
+    "ruleName": "Conditional Ba Form (仮定形・ば形)",
+    "japaneseName": "仮定形・ば形 (条件・前提・ことわざ)",
+    "romaji": "Ba-kei",
+    "category": "conditionals_desires",
+    "categoryId": "ccat_04_conditionals_desires",
+    "categoryNumber": "04",
+    "categoryTitle": "Conditionals, Desires & Conjectures (条件・願望・推量)",
+    "globalIndex": 13,
+    "globalNumberStr": "#13",
+    "categoryIndex": 1,
+    "categoryNumberStr": "04.01",
+    "jlpt": "N4",
+    "primaryFunction": "Hypothetical Condition ('If condition A holds, then B follows')",
+    "detailedExplanation": "The ば (ba) form represents pure hypothetical conditional logic ('If X, then Y'). The event in the second clause is directly dependent on the realization of the first clause. It frequently appears in proverbs (聞けば分かる), instructional guidelines, advice (〜ばいい), and correlative structures (〜ば〜ほど = the more... the more...).",
+    "formationGodan": "Shift final 'u'-row vowel to 'e'-row and add ば (書く ➔ 書けば, 飲む ➔ 飲めば, 行く ➔ 行けば).",
+    "formationIchidan": "Drop final る and add れば (食べる ➔ 食べれば, 見る ➔ 見れば).",
+    "formationIrregular": "する ➔ すれば; 来る (くる) ➔ 来れば (くれば).",
+    "exceptions": [
+      "Adjectives: drop final い and add ければ (高い ➔ 高ければ, いい ➔ よければ)."
+    ],
+    "nuanceNotes": "Focuses on the logical dependency between condition and result.",
+    "commonMistakes": [
+      {
+        "incorrect": "雨が降れば、傘を買いました。",
+        "correct": "雨が降ったので、傘を買いました。",
+        "explanation": "ば cannot connect past factual events that already occurred."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "安ければ買います。",
+        "furigana": "やすければ かいます。",
+        "romaji": "Yasukereba kaimasu.",
+        "english": "If it is cheap, I will buy it.",
+        "baseWord": "安い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "やすい → やすければ (drop い + ければ)",
+        "contextNote": "Shopping Condition"
+      },
+      {
+        "japanese": "明日雨が降れば、ピクニックは中止です。",
+        "furigana": "あした あめ が ふれば、ピクニック は ちゅうし です。",
+        "romaji": "Ashita ame ga fureba, pikunikku wa chuushi desu.",
+        "english": "If it rains tomorrow, the picnic is cancelled.",
+        "baseWord": "降る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ふる → ふれば (e-row + ば)",
+        "contextNote": "Weather Condition"
+      },
+      {
+        "japanese": "毎日練習すれば、必ず上手になります。",
+        "furigana": "まいにち れんしゅう すれば、かならず じょうず に なります。",
+        "romaji": "Mainichi renshuu sureba, kanarazu jouzu ni narimasu.",
+        "english": "If you practice every day, you will definitely improve.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "する → すれば",
+        "contextNote": "Skill Mastery"
+      },
+      {
+        "japanese": "先生に聞けば分かりますよ。",
+        "furigana": "せんせい に きけば わかります よ。",
+        "romaji": "Sensei ni kikeba wakarimasu yo.",
+        "english": "If you ask the teacher, you will understand.",
+        "baseWord": "聞く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "きく → きけば",
+        "contextNote": "Advice"
+      },
+      {
+        "japanese": "早く起きれば、朝食をゆっくり食べられる。",
+        "furigana": "はやく おきれば、ちょうしょく を ゆっくり たべられる。",
+        "romaji": "Hayaku okireba, choushoku o yukkuri taberareru.",
+        "english": "If you wake up early, you can eat breakfast at leisure.",
+        "baseWord": "起きる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おきる → おきれば",
+        "contextNote": "Morning Routine"
+      },
+      {
+        "japanese": "薬を飲めば治ります。",
+        "furigana": "くすり を のめば なおります。",
+        "romaji": "Kusuri o nomeba naorimasu.",
+        "english": "If you take medicine, you will recover.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のめば",
+        "contextNote": "Medical Advice"
+      },
+      {
+        "japanese": "努力すれば夢は叶う。",
+        "furigana": "どりょく すれば ゆめ は かなう。",
+        "romaji": "Doryoku sureba yume wa kanau.",
+        "english": "If you make an effort, dreams will come true.",
+        "baseWord": "努力する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "どりょくする → どりょくすれば",
+        "contextNote": "Inspirational Principle"
+      },
+      {
+        "japanese": "春になれば、桜の花が咲きます。",
+        "furigana": "はる に なれば、さくら の はな が さきます。",
+        "romaji": "Haru ni nareba, sakura no hana ga sakimasu.",
+        "english": "When spring comes, cherry blossoms will bloom.",
+        "baseWord": "なる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "なる → なれば (Natural constant)",
+        "contextNote": "Seasonal Law"
+      },
+      {
+        "japanese": "静かならば勉強に集中できる。",
+        "furigana": "しずか ならば べんきょう に しゅうちゅう できる。",
+        "romaji": "Shizuka naraba benkyou ni shuuchuu dekiru.",
+        "english": "If it is quiet, one can focus on study.",
+        "baseWord": "静か",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "しずか → しずかなら(ば)",
+        "contextNote": "Environment Condition"
+      },
+      {
+        "japanese": "急げば終電に間に合います。",
+        "furigana": "いそげば しゅうでん に まにあいます。",
+        "romaji": "Isogeba shuuden ni maniaimasu.",
+        "english": "If we hurry, we will make the last train.",
+        "baseWord": "急ぐ",
+        "wordType": "Godan Verb (ぐ)",
+        "conjugationStep": "いそぐ → いそげば",
+        "contextNote": "Commuting Rush"
+      },
+      {
+        "japanese": "ボタンを押せば切符が出ます。",
+        "furigana": "ボタン を おせば きっぷ が でます。",
+        "romaji": "Botan o oseba kippu ga demasu.",
+        "english": "If you press the button, the ticket will come out.",
+        "baseWord": "押す",
+        "wordType": "Godan Verb (す)",
+        "conjugationStep": "おす → おせば",
+        "contextNote": "Machine Operation"
+      },
+      {
+        "japanese": "よく見れば違いが分かります。",
+        "furigana": "よく みれば ちがい が わかります。",
+        "romaji": "Yoku mireba chigai ga wakarimasu.",
+        "english": "If you look closely, you will see the difference.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → みれば",
+        "contextNote": "Detailed Inspection"
+      },
+      {
+        "japanese": "たくさん読めば語彙が増えます。",
+        "furigana": "たくさん よめば ごい が ふえます。",
+        "romaji": "Takusan yomeba goi ga fuemasu.",
+        "english": "If you read extensively, your vocabulary will grow.",
+        "baseWord": "読む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "よむ → よめば",
+        "contextNote": "Language Acquisition"
+      },
+      {
+        "japanese": "時間に余裕があれば手伝ってください。",
+        "furigana": "じかん に よゆう が あれば てつだって ください。",
+        "romaji": "Jikan ni yoyuu ga areba tetsudatte kudasai.",
+        "english": "If you have some free time, please lend a hand.",
+        "baseWord": "ある",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ある → あれば",
+        "contextNote": "Polite Condition"
+      },
+      {
+        "japanese": "道が分からなければナビを使ってください。",
+        "furigana": "みち が わからなければ ナビ を つかって ください。",
+        "romaji": "Michi ga wakaranakereba nabi o tsukatte kudasai.",
+        "english": "If you do not know the way, please use navigation.",
+        "baseWord": "分かる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "わからない → わからなければ (Negative ba)",
+        "contextNote": "Navigation Help"
+      },
+      {
+        "japanese": "行けば分かるさ。",
+        "furigana": "いけば わかる さ。",
+        "romaji": "Ikeba wakaru sa.",
+        "english": "If you go, you'll find out.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いけば",
+        "contextNote": "Casual Encouragement"
+      },
+      {
+        "japanese": "彼が来れば話が早くなる。",
+        "furigana": "かれ が くれば はなし が はやく なる。",
+        "romaji": "Kare ga kureba hanashi ga hayaku naru.",
+        "english": "If he comes, things will get settled faster.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "くる → くれば (Pronounced く!)",
+        "contextNote": "Meeting Attendance"
+      },
+      {
+        "japanese": "美味しくなければ食べなくていいよ。",
+        "furigana": "おいしくなければ たべなくて いい よ。",
+        "romaji": "Oishikunakereba tabenakute ii yo.",
+        "english": "If it is not tasty, you don't have to eat it.",
+        "baseWord": "美味しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "おいしくない → おいしくなければ",
+        "contextNote": "Taste Conditional"
+      },
+      {
+        "japanese": "寒ければ暖房をつけてください。",
+        "furigana": "さむければ だんぼう を つけて ください。",
+        "romaji": "Samukereba danbou o tsukete kudasai.",
+        "english": "If it's cold, please turn on the heating.",
+        "baseWord": "寒い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "さむい → さむければ",
+        "contextNote": "Comfort Instruction"
+      },
+      {
+        "japanese": "健康であれば何でも挑戦できる。",
+        "furigana": "けんこう で あれば なんでも ちょうせん できる。",
+        "romaji": "Kenkou de areba nandemo chousen dekiru.",
+        "english": "If one has good health, one can take on any challenge.",
+        "baseWord": "健康",
+        "wordType": "Na-Noun",
+        "conjugationStep": "けんこうであれば",
+        "contextNote": "Life Philosophy"
+      },
+      {
+        "japanese": "安く買えれば得をする。",
+        "furigana": "やすく かえれば とく を する。",
+        "romaji": "Yasuku kaereba toku o suru.",
+        "english": "If you can buy it cheaply, you get a good deal.",
+        "baseWord": "買える",
+        "wordType": "Potential Ichidan",
+        "conjugationStep": "かえる → かえれば",
+        "contextNote": "Thrift"
+      },
+      {
+        "japanese": "雨が降らなければ散歩に行こう。",
+        "furigana": "あめ が ふらなければ さんぽ に いこう。",
+        "romaji": "Ame ga furanakereba sanpo ni ikou.",
+        "english": "If it doesn't rain, let's go for a walk.",
+        "baseWord": "降る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ふらない → ふらなければ",
+        "contextNote": "Outdoor Plan"
+      }
+    ]
+  },
+  {
+    "id": "c_conditional_tara",
+    "ruleName": "Conditional Tara Form (たら形 - When & If)",
+    "japaneseName": "たら形 (仮定・完了・きっかけ)",
+    "romaji": "Tara-kei",
+    "category": "conditionals_desires",
+    "categoryId": "ccat_04_conditionals_desires",
+    "categoryNumber": "04",
+    "categoryTitle": "Conditionals, Desires & Conjectures (条件・願望・推量)",
+    "globalIndex": 14,
+    "globalNumberStr": "#14",
+    "categoryIndex": 2,
+    "categoryNumberStr": "04.02",
+    "jlpt": "N5",
+    "primaryFunction": "Temporal Succession ('When/Once X happens') & Hypothetical Condition ('If X')",
+    "detailedExplanation": "The たら (tara) form is formed by adding ら to the past た/だ form. It is the most versatile and widespread conditional in everyday spoken Japanese. It signifies both 'if' (hypothetical) and 'when / once' (temporal succession: action B takes place after action A is accomplished). Unlike ば, たら comfortably allows commands, requests, and volitional desires in the second clause (駅に着いたら、電話してください).",
+    "formationGodan": "Past Ta-form + ら: 書いた ➔ 書いたら, 読んだ ➔ 読んだら, 行った ➔ 行ったら.",
+    "formationIchidan": "Past Ta-form + ら: 食べた ➔ 食べたら, 見た ➔ 見たら.",
+    "formationIrregular": "した ➔ したら; 来た (きた) ➔ 来たら (きたら).",
+    "exceptions": [
+      "Mirrors the exact phonological shifts of the past た-form."
+    ],
+    "nuanceNotes": "When the main clause is an instruction, request, or intention, たら is almost always the correct natural choice.",
+    "commonMistakes": [
+      {
+        "incorrect": "駅に着けば、電話してください。",
+        "correct": "駅に着いたら、電話してください。",
+        "explanation": "When the consequence is a request (〜てください), たら must be used instead of ば."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "家に着いたら連絡してください。",
+        "furigana": "うち に ついたら れんらく して ください。",
+        "romaji": "Uchi ni tsuitara renraku shite kudasai.",
+        "english": "Please get in touch when you arrive home.",
+        "baseWord": "着く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "つく → ついた + ら (Past ta + ra)",
+        "contextNote": "Arrival Condition"
+      },
+      {
+        "japanese": "雨が降ったらタクシーで行きましょう。",
+        "furigana": "あめ が ふったら タクシー で いきましょう。",
+        "romaji": "Ame ga futtara takushii de ikimashou.",
+        "english": "If it rains, let's go by taxi.",
+        "baseWord": "降る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ふる → ふった + ら",
+        "contextNote": "Contingency Plan"
+      },
+      {
+        "japanese": "東京に着いたら美味しいラーメンを食べたい。",
+        "furigana": "とうきょう に ついたら おいしい ラーメン を たべたい。",
+        "romaji": "Toukyou ni tsuitara oishii raamen o tabetai.",
+        "english": "When I arrive in Tokyo, I want to eat delicious ramen.",
+        "baseWord": "着く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "ついた + ら",
+        "contextNote": "Travel Wish"
+      },
+      {
+        "japanese": "宿題が終わったらゲームをしてもいいよ。",
+        "furigana": "しゅくだい が おわったら ゲーム を しても いい よ。",
+        "romaji": "Shukudai ga owattara geemu o shite mo ii yo.",
+        "english": "When your homework is finished, you may play video games.",
+        "baseWord": "終わる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "おわった + ら",
+        "contextNote": "Parental Permission"
+      },
+      {
+        "japanese": "春になったら桜が咲く。",
+        "furigana": "はる に なったら さくら が さく。",
+        "romaji": "Haru ni nattara sakura ga saku.",
+        "english": "When spring arrives, cherry blossoms bloom.",
+        "baseWord": "なる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "なった + ら",
+        "contextNote": "Natural Transition"
+      },
+      {
+        "japanese": "安かったら二つ買います。",
+        "furigana": "やすかったら ふたつ かいます。",
+        "romaji": "Yasukattara futatsu kaimasu.",
+        "english": "If it was cheap, I will buy two.",
+        "baseWord": "安い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "やすかった + ら",
+        "contextNote": "Adjective Condition"
+      },
+      {
+        "japanese": "暇だったら映画を見に行かない？",
+        "furigana": "ひま だったら えいが を み に いかない？",
+        "romaji": "Hima dattara eiga o mi ni ikanai?",
+        "english": "If you are free, won't you go watch a movie with me?",
+        "baseWord": "暇",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "ひまだった + ら",
+        "contextNote": "Casual Invitation"
+      },
+      {
+        "japanese": "宝くじが当たったら世界一周旅行をする。",
+        "furigana": "たからくじ が あたったら せかいいっしゅう りょこう を する。",
+        "romaji": "Takarakuji ga atattara sekai isshuu ryokou o suru.",
+        "english": "If I won the lottery, I would travel around the world.",
+        "baseWord": "当たる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "あたった + ら (Hypothetical)",
+        "contextNote": "Hypothetical Dream"
+      },
+      {
+        "japanese": "薬を飲んだら熱が下がりました。",
+        "furigana": "くすり を のんだら ねつ が さがりました。",
+        "romaji": "Kusuri o nondara netsu ga sagarimashita.",
+        "english": "When I took the medicine, the fever went down (discovery).",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のんだ + ら (Discovery)",
+        "contextNote": "Medical Recovery"
+      },
+      {
+        "japanese": "窓を開けたら富士山が見えた。",
+        "furigana": "まど を あけたら ふじさん が みえた。",
+        "romaji": "Mado o aketara Fujisan ga mieta.",
+        "english": "When I opened the window, Mt. Fuji was in view (surprise).",
+        "baseWord": "開ける",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "あけた + ら (Surprise discovery)",
+        "contextNote": "Scenic Surprise"
+      },
+      {
+        "japanese": "お腹が空いたら何か食べよう。",
+        "furigana": "おなか が すいたら なにか たべよう。",
+        "romaji": "Onaka ga suitara nanika tabeyou.",
+        "english": "When we get hungry, let's eat something.",
+        "baseWord": "空く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "すいた + ら",
+        "contextNote": "Casual Dining"
+      },
+      {
+        "japanese": "準備ができたら教えてください。",
+        "furigana": "じゅんび が できたら おしえて ください。",
+        "romaji": "Junbi ga dekitara oshiete kudasai.",
+        "english": "Please let me know when preparations are ready.",
+        "baseWord": "できる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "できた + ら",
+        "contextNote": "Work Coordination"
+      },
+      {
+        "japanese": "田中さんが来たら会議を始めます。",
+        "furigana": "たなかさん が きたら かいぎ を はじめます。",
+        "romaji": "Tanaka-san ga kitara kaigi o hajimemasu.",
+        "english": "When Mr. Tanaka arrives, we will start the meeting.",
+        "baseWord": "来る",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "きた + ら",
+        "contextNote": "Meeting Schedule"
+      },
+      {
+        "japanese": "困ったことがあったらいつでも電話してね。",
+        "furigana": "こまった こと が あったら いつでも でんわ して ね。",
+        "romaji": "Komatta koto ga attara itsudemo denwa shite ne.",
+        "english": "If something troublesome happens, call me anytime.",
+        "baseWord": "ある",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "あった + ら",
+        "contextNote": "Friendly Support"
+      },
+      {
+        "japanese": "二十歳になったらお酒が飲める。",
+        "furigana": "はたち に なったら おさけ が のめる。",
+        "romaji": "Hatachi ni nattara osake ga nomeru.",
+        "english": "When you turn twenty, you can drink alcohol.",
+        "baseWord": "なる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "なった + ら",
+        "contextNote": "Legal Milestone"
+      },
+      {
+        "japanese": "熱があったら無理をしないで休んでください。",
+        "furigana": "ねつ が あったら むり を しないで やすんで ください。",
+        "romaji": "Netsu ga attara muri o shinaide yasunde kudasai.",
+        "english": "If you have a fever, please don't push yourself and rest.",
+        "baseWord": "ある",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "あった + ら",
+        "contextNote": "Health Advice"
+      },
+      {
+        "japanese": "分からなかったら質問してください。",
+        "furigana": "わからなかったら しつもん して ください。",
+        "romaji": "Wakaranakattara shitsumon shite kudasai.",
+        "english": "If you didn't understand, please ask questions.",
+        "baseWord": "分かる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "わからなかった + ら",
+        "contextNote": "Classroom Prompt"
+      },
+      {
+        "japanese": "映画が終わったらご飯を食べに行こう。",
+        "furigana": "えいが が おわったら ごはん を たべ に いこう。",
+        "romaji": "Eiga ga owattara gohan o tabe ni ikou.",
+        "english": "When the movie ends, let's go get food.",
+        "baseWord": "終わる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "おわった + ら",
+        "contextNote": "Dating Schedule"
+      },
+      {
+        "japanese": "天気が良かったら散歩に行きましょう。",
+        "furigana": "てんき が よかったら さんぽ に いきましょう。",
+        "romaji": "Tenki ga yokattara sanpo ni ikimashou.",
+        "english": "If the weather is good, let's go for a walk.",
+        "baseWord": "いい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "よかった + ら",
+        "contextNote": "Weekend Plan"
+      },
+      {
+        "japanese": "日本に行ったら何をしたいですか。",
+        "furigana": "にほん に いったら なに を したい です か。",
+        "romaji": "Nihon ni ittara nani o shitai desu ka.",
+        "english": "When you go to Japan, what do you want to do?",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いった + ら",
+        "contextNote": "Travel Aspirations"
+      },
+      {
+        "japanese": "家に帰ったらまず手を洗います。",
+        "furigana": "うち に かえったら まず て を あらいます。",
+        "romaji": "Uchi ni kaettara mazu te o araimasu.",
+        "english": "When I return home, I wash my hands first.",
+        "baseWord": "帰る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "かえった + ら",
+        "contextNote": "Daily Hygiene"
+      },
+      {
+        "japanese": "もっと勉強したら合格できたかもしれない。",
+        "furigana": "もっと べんきょう したら ごうかく できた かもしれない。",
+        "romaji": "Motto benkyou shitara goukaku dekita kamoshirenai.",
+        "english": "If I had studied more, I might have passed.",
+        "baseWord": "勉強する",
+        "wordType": "Compound Verb",
+        "conjugationStep": "べんきょうした + ら (Counterfactual)",
+        "contextNote": "Regretful Reflection"
+      }
+    ]
+  },
+  {
+    "id": "c_tai",
+    "ruleName": "Desire Tai Form (たい形 - Personal Wishes)",
+    "japaneseName": "たい形・願望表現",
+    "romaji": "Tai-kei",
+    "category": "conditionals_desires",
+    "categoryId": "ccat_04_conditionals_desires",
+    "categoryNumber": "04",
+    "categoryTitle": "Conditionals, Desires & Conjectures (条件・願望・推量)",
+    "globalIndex": 15,
+    "globalNumberStr": "#15",
+    "categoryIndex": 3,
+    "categoryNumberStr": "04.03",
+    "jlpt": "N5",
+    "primaryFunction": "Expressing First-Person Desire ('I want to do X')",
+    "detailedExplanation": "The たい (tai) form expresses the speaker's personal desire to execute an action ('I want to do...'). Attached to the masu-stem (連用形). Once transformed, the whole word conjugates identically to an I-adjective (たくない = don't want to; たかった = wanted to; たくなかった = didn't want to). The direct object particle can be either を or が (水が飲みたい / 水を飲みたい).",
+    "formationGodan": "Masu-stem + たい (書く ➔ 書きたい, 行く ➔ 行きたい, 飲む ➔ 飲みたい).",
+    "formationIchidan": "Drop る + たい (食べる ➔ 食べたい, 見る ➔ 見たい).",
+    "formationIrregular": "する ➔ したい; 来る (くる) ➔ 来たい (きたい).",
+    "exceptions": [
+      "Third-person desires require 〜たがる / 〜たがっている (田中さんは行きたがっている)."
+    ],
+    "nuanceNotes": "Restricted to first-person speaker desires in statements, or second-person in direct questions.",
+    "commonMistakes": [
+      {
+        "incorrect": "田中さんは日本へ行きたいです。",
+        "correct": "田中さんは日本へ行きたがっています。",
+        "explanation": "Third-person desires must use 〜たがっている because we cannot directly experience someone else's internal state."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "日本へ旅行に行きたいです。",
+        "furigana": "にほん へ りょこう に いきたい です。",
+        "romaji": "Nihon e ryokou ni ikitai desu.",
+        "english": "I want to travel to Japan.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いき + たい (Masu-stem + tai)",
+        "contextNote": "Travel Wish"
+      },
+      {
+        "japanese": "美味しい本場の寿司を食べたい。",
+        "furigana": "おいしい ほんば の すし を たべたい。",
+        "romaji": "Oishii honba no sushi o tabetai.",
+        "english": "I want to eat authentic, delicious sushi.",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべる → たべ + たい",
+        "contextNote": "Gourmet Desire"
+      },
+      {
+        "japanese": "富士山の頂上に登りたい。",
+        "furigana": "ふじさん の ちょうじょう に のぼりたい。",
+        "romaji": "Fujisan no choujou ni noboritai.",
+        "english": "I want to climb to the summit of Mt. Fuji.",
+        "baseWord": "登る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "のぼる → のぼり + たい",
+        "contextNote": "Adventure Goal"
+      },
+      {
+        "japanese": "新しいスマートフォンを買いたい。",
+        "furigana": "あたらしい スマートフォン を かいたい。",
+        "romaji": "Atarashii sumaatofon o kaitai.",
+        "english": "I want to buy a new smartphone.",
+        "baseWord": "買う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "かう → かい + たい",
+        "contextNote": "Gadget Desire"
+      },
+      {
+        "japanese": "日本語がもっと上手に話せるようになりたい。",
+        "furigana": "にほんご が もっと じょうず に はなせる よう に なりたい。",
+        "romaji": "Nihongo ga motto jouzu ni hanaseru you ni naritai.",
+        "english": "I want to become able to speak Japanese more fluently.",
+        "baseWord": "なる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "なる → なり + たい",
+        "contextNote": "Language Goal"
+      },
+      {
+        "japanese": "今夜は疲れたから早く寝たい。",
+        "furigana": "こんや は つかれた から はやく ねたい。",
+        "romaji": "Kon'ya wa tsukareta kara hayaku netai.",
+        "english": "I am exhausted tonight, so I want to sleep early.",
+        "baseWord": "寝る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "ねる → ね + たい",
+        "contextNote": "Rest Desire"
+      },
+      {
+        "japanese": "冷たい水を一杯飲みたいです。",
+        "furigana": "つめたい みず を いっぱい のみたい です。",
+        "romaji": "Tsumetai mizu o ippai nomitai desu.",
+        "english": "I want to drink a glass of cold water.",
+        "baseWord": "飲む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "のむ → のみ + たい",
+        "contextNote": "Thirst"
+      },
+      {
+        "japanese": "先生に直接会って感謝を伝えたい。",
+        "furigana": "せんせい に ちょくせつ あって かんしゃ を つたえたい。",
+        "romaji": "Sensei ni chokusetsu atte kansha o tsutaetai.",
+        "english": "I want to meet the teacher in person and convey my gratitude.",
+        "baseWord": "伝える",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "つたえる → つたえ + たい",
+        "contextNote": "Gratitude"
+      },
+      {
+        "japanese": "海外で働いてみたい。",
+        "furigana": "かいがい で はたらいて みたい。",
+        "romaji": "Kaigai de hataraite mitai.",
+        "english": "I want to try working overseas.",
+        "baseWord": "みる",
+        "wordType": "Auxiliary Verb",
+        "conjugationStep": "みる → み + たい (〜てみたい)",
+        "contextNote": "Career Ambition"
+      },
+      {
+        "japanese": "今日は何もしたくない。",
+        "furigana": "きょう は なにも したくない。",
+        "romaji": "Kyou wa nanimo shitakunai.",
+        "english": "I don't want to do anything today.",
+        "baseWord": "する",
+        "wordType": "Irregular Verb",
+        "conjugationStep": "したい → したくない (Negative tai)",
+        "contextNote": "Lazy Day"
+      },
+      {
+        "japanese": "この映画は見たくない。",
+        "furigana": "この えいが は みたくない。",
+        "romaji": "Kono eiga wa mitakunai.",
+        "english": "I do not want to watch this movie.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みたい → みたくない",
+        "contextNote": "Disinterest"
+      },
+      {
+        "japanese": "子供のころ医者になりたかった。",
+        "furigana": "こども の ころ いしゃ に なりたかった。",
+        "romaji": "Kodomo no koro isha ni naritakatta.",
+        "english": "I wanted to become a doctor when I was a child.",
+        "baseWord": "なる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "なりたい → なりたかった (Past tai)",
+        "contextNote": "Childhood Dream"
+      },
+      {
+        "japanese": "ずっと日本のアニメを字幕なしで見たいと思っていた。",
+        "furigana": "ずっと にほん の アニメ を じまく なし で みたい と おもって いた。",
+        "romaji": "Zutto Nihon no anime o jimaku nashi de mitai to omotte ita.",
+        "english": "I have always wanted to watch Japanese anime without subtitles.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みたい と思っていた",
+        "contextNote": "Ongoing Aspiration"
+      },
+      {
+        "japanese": "何を食べたいですか。",
+        "furigana": "なに を たべたい です か。",
+        "romaji": "Nani o tabetai desu ka.",
+        "english": "What do you want to eat?",
+        "baseWord": "食べる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "たべたい ですか (Polite inquiry)",
+        "contextNote": "Asking Preference"
+      },
+      {
+        "japanese": "彼女は日本に行きたがっている。",
+        "furigana": "かのじょ は にほん に いきたがって いる。",
+        "romaji": "Kanojo wa Nihon ni ikitagatte iru.",
+        "english": "She appears to want to go to Japan (3rd person).",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いきたい → いきたがる (3rd person)",
+        "contextNote": "Third-Person Wish"
+      },
+      {
+        "japanese": "家族に会いたい。",
+        "furigana": "かぞく に あいたい。",
+        "romaji": "Kazoku ni aitai.",
+        "english": "I miss and want to see my family.",
+        "baseWord": "会う",
+        "wordType": "Godan Verb (う)",
+        "conjugationStep": "あう → あい + たい",
+        "contextNote": "Homesickness"
+      },
+      {
+        "japanese": "少し一人にしてほしい（休みたい）。",
+        "furigana": "すこし ひとり に して ほしい（やすみたい）。",
+        "romaji": "Sukoshi hitori ni shite hoshii (yasumitai).",
+        "english": "I want to be left alone for a bit (I want to rest).",
+        "baseWord": "休む",
+        "wordType": "Godan Verb (む)",
+        "conjugationStep": "やすむ → やすみ + たい",
+        "contextNote": "Personal Space"
+      },
+      {
+        "japanese": "新しい言語を学びたい。",
+        "furigana": "あたらしい げんご を まなびたい。",
+        "romaji": "Atarashii gengo o manabitai.",
+        "english": "I want to learn a new language.",
+        "baseWord": "学ぶ",
+        "wordType": "Godan Verb (ぶ)",
+        "conjugationStep": "まなぶ → まなび + たい",
+        "contextNote": "Lifelong Learning"
+      },
+      {
+        "japanese": "ゆっくり温泉に入りたいです。",
+        "furigana": "ゆっくり おんせん に はいりたい です。",
+        "romaji": "Yukkuri onsen ni hairitai desu.",
+        "english": "I want to soak leisurely in a hot spring.",
+        "baseWord": "入る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "はいる → はいり + たい",
+        "contextNote": "Relaxation"
+      },
+      {
+        "japanese": "夢を諦めたくない。",
+        "furigana": "ゆめ を あきらめたくない。",
+        "romaji": "Yume o akirametakunai.",
+        "english": "I do not want to give up on my dreams.",
+        "baseWord": "諦める",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "あきらめたい → あきらめたくない",
+        "contextNote": "Resolve"
+      },
+      {
+        "japanese": "東京の夜景を見たい。",
+        "furigana": "とうきょう の やけい を みたい。",
+        "romaji": "Toukyou no yakei o mitai.",
+        "english": "I want to see the night skyline of Tokyo.",
+        "baseWord": "見る",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "みる → み + たい",
+        "contextNote": "Sightseeing"
+      },
+      {
+        "japanese": "一度でいいからオーロラを見に行きたい。",
+        "furigana": "いちど で いい から オーロラ を み に いきたい。",
+        "romaji": "Ichido de ii kara oorora o mi ni ikitai.",
+        "english": "Even just once would be enough; I want to go see the aurora.",
+        "baseWord": "行く",
+        "wordType": "Godan Verb (く)",
+        "conjugationStep": "いく → いき + たい",
+        "contextNote": "Bucket List"
+      }
+    ]
+  },
+  {
+    "id": "c_souda",
+    "ruleName": "Conjectural Souda Form (推量形・そうだ - Looks Like)",
+    "japaneseName": "様態推量・そうだ (見た目の推量)",
+    "romaji": "Souda-kei",
+    "category": "conditionals_desires",
+    "categoryId": "ccat_04_conditionals_desires",
+    "categoryNumber": "04",
+    "categoryTitle": "Conditionals, Desires & Conjectures (条件・願望・推量)",
+    "globalIndex": 16,
+    "globalNumberStr": "#16",
+    "categoryIndex": 4,
+    "categoryNumberStr": "04.04",
+    "jlpt": "N3",
+    "primaryFunction": "Perceptual Conjecture & Impending Action ('Looks like / About to')",
+    "detailedExplanation": "Attached to the verb masu-stem or adjective stem, そうだ (souda) expresses an immediate sensory evaluation based on direct visual appearance ('looks like it's about to happen', 'looks delicious'). With verbs, it signals impending occurrence (今にも雨が降りそうだ = it looks like it's about to rain at any second). Negated with そうにない / そうもない.",
+    "formationGodan": "Masu-stem + そうだ (降る ➔ 降りそうだ, 壊れる ➔ 壊れそうだ).",
+    "formationIchidan": "Drop る + そうだ (落ちる ➔ 落ちそうだ, 倒れる ➔ 倒れそうだ).",
+    "formationIrregular": "する ➔ しそうだ; 来る (くる) ➔ 来そうだ (きそうだ).",
+    "exceptions": [
+      "いい (good) becomes よさそうだ (looks good); ない (not) becomes なさそうだ (looks absent)."
+    ],
+    "nuanceNotes": "Distinct from hearsay そうだ, which attaches to the full dictionary form (雨が降るそうだ = I heard it will rain).",
+    "commonMistakes": [
+      {
+        "incorrect": "美味しそうだ を 美味しいそうだ (hearsay meaning)",
+        "correct": "美味しそうだ (visual conjecture)",
+        "explanation": "For visual appearance ('looks delicious'), drop the final い: 美味しそうだ. Leaving the い makes it hearsay ('I heard it is delicious')."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "今にも雨が降りそうです。",
+        "furigana": "いま に も あめ が ふりそう です。",
+        "romaji": "Ima ni mo ame ga furisou desu.",
+        "english": "It looks like it will start raining at any moment.",
+        "baseWord": "降る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ふる → ふり + そうだ (Conjectural)",
+        "contextNote": "Imminent Weather"
+      },
+      {
+        "japanese": "このケーキはとても美味しそうですね！",
+        "furigana": "この ケーキ は とても おいしそう です ね！",
+        "romaji": "Kono keeki wa totemo oishisou desu ne!",
+        "english": "This cake looks so delicious!",
+        "baseWord": "美味しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "おいしい → おいし + そうだ (Drop い)",
+        "contextNote": "Appetizing Appearance"
+      },
+      {
+        "japanese": "荷物が棚から落ちそうですよ。",
+        "furigana": "にもつ が たな から おちそう です よ。",
+        "romaji": "Nimotsu ga tana kara ochisou desu yo.",
+        "english": "The luggage looks as if it's about to fall from the shelf.",
+        "baseWord": "落ちる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "おちる → おち + そうだ",
+        "contextNote": "Imminent Danger"
+      },
+      {
+        "japanese": "ボタンが取れそうになっています。",
+        "furigana": "ボタン が とれそう に なって います。",
+        "romaji": "Botan ga toresou ni natte imasu.",
+        "english": "The button looks about to come off.",
+        "baseWord": "取れる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "とれる → とれ + そうだ",
+        "contextNote": "Loose Clothing"
+      },
+      {
+        "japanese": "田中さんはとても忙しそうだ。",
+        "furigana": "たなかさん は とても いそがしそう だ。",
+        "romaji": "Tanaka-san wa totemo isogashisou da.",
+        "english": "Mr. Tanaka looks very busy.",
+        "baseWord": "忙しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "いそがしい → いそがし + そうだ",
+        "contextNote": "Observing State"
+      },
+      {
+        "japanese": "この問題は難しそうに見えます。",
+        "furigana": "この もんだい は むずかしそう に みえます。",
+        "romaji": "Kono mondai wa muzukashisou ni miemasu.",
+        "english": "This problem looks difficult.",
+        "baseWord": "難しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "むずかしい → むずかし + そうだ",
+        "contextNote": "Apparent Difficulty"
+      },
+      {
+        "japanese": "彼は優しそうな人ですね。",
+        "furigana": "かれ は やさしそう な ひと です ね。",
+        "romaji": "Kare wa yasashisou na hito desu ne.",
+        "english": "He seems like a kind person, doesn't he?",
+        "baseWord": "優しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "やさしい → やさしそう + な (Noun modifier)",
+        "contextNote": "Impression of Character"
+      },
+      {
+        "japanese": "この靴はとても履きやすそうだ。",
+        "furigana": "この くつ は とても はきやすそう だ。",
+        "romaji": "Kono kutsu wa totemo hakiyasusou da.",
+        "english": "These shoes look very easy to wear.",
+        "baseWord": "履きやすい",
+        "wordType": "Compound Adj",
+        "conjugationStep": "はきやすい → はきやすそう",
+        "contextNote": "Product Assessment"
+      },
+      {
+        "japanese": "子供が今にも泣き出しそうです。",
+        "furigana": "こども が いま に も なきだしそう です。",
+        "romaji": "Kodomo ga ima ni mo nakidashisou desu.",
+        "english": "The child looks ready to burst into tears at any second.",
+        "baseWord": "泣き出す",
+        "wordType": "Compound Verb",
+        "conjugationStep": "なきだす → なきだし + そうだ",
+        "contextNote": "Emotional Climax"
+      },
+      {
+        "japanese": "そのカメラは高そうですね。",
+        "furigana": "その カメラ は たかそう です ね。",
+        "romaji": "Sono kamera wa takasou desu ne.",
+        "english": "That camera looks expensive.",
+        "baseWord": "高い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "たかい → たか + そうだ",
+        "contextNote": "Price Impression"
+      },
+      {
+        "japanese": "あのレストランは静かで良さそうだ。",
+        "furigana": "あの レストラン は しずか で よさそう だ。",
+        "romaji": "Ano resutoran wa shizuka de yosasou da.",
+        "english": "That restaurant is quiet and looks good (いい → よさそう!).",
+        "baseWord": "いい",
+        "wordType": "Irregular Adj",
+        "conjugationStep": "いい → よさそう (Special sound shift!)",
+        "contextNote": "Dining Assessment"
+      },
+      {
+        "japanese": "雨は降りそうにない。",
+        "furigana": "あめ は ふりそう に ない。",
+        "romaji": "Ame wa furisou ni nai.",
+        "english": "It does not look like it's going to rain.",
+        "baseWord": "降る",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "ふりそう + にない (Negative conjecture)",
+        "contextNote": "Clear Sky Outlook"
+      },
+      {
+        "japanese": "この仕事はすぐに終わりそうだ。",
+        "furigana": "この しごと は すぐ に おわりそう だ。",
+        "romaji": "Kono shigoto wa sugu ni owarisou da.",
+        "english": "This job looks like it will finish soon.",
+        "baseWord": "終わる",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "おわる → おわり + そうだ",
+        "contextNote": "Work Estimate"
+      },
+      {
+        "japanese": "美味しそうなお店を見つけました。",
+        "furigana": "おいしそう な おみせ を みつけました。",
+        "romaji": "Oishisou na omise o mitsukemashita.",
+        "english": "I found an appetizing-looking shop.",
+        "baseWord": "美味しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "おいしそう + な + お店",
+        "contextNote": "Discovery"
+      },
+      {
+        "japanese": "彼女はとても嬉しそうに微笑んだ。",
+        "furigana": "かのじょ は とても うれしそう に ほほえんだ。",
+        "romaji": "Kanojo wa totemo ureshisou ni hohoenda.",
+        "english": "She smiled looking very happy.",
+        "baseWord": "嬉しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "うれしそう + に (Adverbial)",
+        "contextNote": "Emotional Expression"
+      },
+      {
+        "japanese": "このロープは切れそうだ、気をつけて！",
+        "furigana": "この ロープ は きれそう だ、き を つけて！",
+        "romaji": "Kono roopu wa kiresou da, ki o tsukete!",
+        "english": "This rope looks like it's about to snap, be careful!",
+        "baseWord": "切れる",
+        "wordType": "Ichidan Verb",
+        "conjugationStep": "きれる → きれ + そうだ",
+        "contextNote": "Hazard Precaution"
+      },
+      {
+        "japanese": "天気予報によると、明日は雨が降るそうだ（伝聞）。",
+        "furigana": "てんきよほう に よると、あした は あめ が ふる そう だ。",
+        "romaji": "Tenkiyohou ni yoru to, ashita wa ame ga furu sou da.",
+        "english": "According to the weather forecast, I hear it will rain tomorrow (hearsay).",
+        "baseWord": "降る",
+        "wordType": "Dictionary Verb",
+        "conjugationStep": "ふる + そうだ (Hearsay plain form)",
+        "contextNote": "Hearsay Report"
+      },
+      {
+        "japanese": "先生は来週出張するそうです。",
+        "furigana": "せんせい は らいしゅう しゅっちょう する そう です。",
+        "romaji": "Sensei wa raishuu shutchou suru sou desu.",
+        "english": "I hear the teacher will go on a business trip next week.",
+        "baseWord": "する",
+        "wordType": "Dictionary Verb",
+        "conjugationStep": "する + そうです (Hearsay)",
+        "contextNote": "Official News"
+      },
+      {
+        "japanese": "昨日の事故で怪我人はいなかったそうです。",
+        "furigana": "きのう の じこ で けがにん は いなかった そう です。",
+        "romaji": "Kinou no jiko de keganin wa inakatta sou desu.",
+        "english": "I heard that nobody was injured in yesterday's accident.",
+        "baseWord": "いない",
+        "wordType": "Negative Verb",
+        "conjugationStep": "いなかった + そうです",
+        "contextNote": "News Report"
+      },
+      {
+        "japanese": "熱がありそうですね、顔が赤いです。",
+        "furigana": "ねつ が ありそう です ね、かお が あかい です。",
+        "romaji": "Netsu ga arisou desu ne, kao ga akai desu.",
+        "english": "You seem to have a fever; your face is flushed.",
+        "baseWord": "ある",
+        "wordType": "Godan Verb (る)",
+        "conjugationStep": "あり + そうだ",
+        "contextNote": "Physical Concern"
+      },
+      {
+        "japanese": "元気がなさそうですね、大丈夫ですか。",
+        "furigana": "げんき が なさそう です ね、だいじょうぶ です か。",
+        "romaji": "Genki ga nasasou desu ne, daijoubu desu ka.",
+        "english": "You don't look very energetic; are you all right?",
+        "baseWord": "ない",
+        "wordType": "Negative Aux",
+        "conjugationStep": "ない → なさそう (Special shift!)",
+        "contextNote": "Sympathetic Care"
+      },
+      {
+        "japanese": "この映画はとても面白そうだ。",
+        "furigana": "この えいが は とても おもしろそう だ。",
+        "romaji": "Kono eiga wa totemo omoshirosou da.",
+        "english": "This movie looks very interesting.",
+        "baseWord": "面白い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "おもしろい → おもしろ + そうだ",
+        "contextNote": "Entertainment Anticipation"
+      }
+    ]
+  },
+  {
+    "id": "c_i_adjective",
+    "ruleName": "I-Adjective Conjugation Suite (い形容詞活用)",
+    "japaneseName": "い形容詞・全活用変化 (基本・否定・過去・て形)",
+    "romaji": "I-Keiyoushi",
+    "category": "adjectives",
+    "categoryId": "ccat_05_adjectives",
+    "categoryNumber": "05",
+    "categoryTitle": "Adjective Conjugation Matrix (形容詞の活用)",
+    "globalIndex": 17,
+    "globalNumberStr": "#17",
+    "categoryIndex": 1,
+    "categoryNumberStr": "05.01",
+    "jlpt": "N5",
+    "primaryFunction": "Inherent Attributes, Sensation & Full Tense-Polarity Conjugation",
+    "detailedExplanation": "True Japanese I-adjectives (い形容詞) end in the syllable い and conjugate inherently like verbs. Their 4 core transformations are: (1) Present affirmative: 〜い (高い = expensive), (2) Present negative: 〜くない (高くない = not expensive), (3) Past affirmative: 〜かった (高かった = was expensive), and (4) Past negative: 〜くなかった (高くなかった = was not expensive). To connect with other clauses, they take 〜くて (高くて美味しい).",
+    "formationGodan": "N/A (True I-adjectives).",
+    "formationIchidan": "Drop い and add: negative ➔ くない; past ➔ かった; past neg ➔ くなかった; te-form ➔ くて.",
+    "formationIrregular": "N/A",
+    "exceptions": [
+      "いい (good) conjugates entirely from its historical root よい (よい ➔ よくない ➔ よかった ➔ よくなかった ➔ よくて)."
+    ],
+    "nuanceNotes": "Directly modify nouns without any particle: 高い山 (NOT 高いな山).",
+    "commonMistakes": [
+      {
+        "incorrect": "いくない / いかった",
+        "correct": "よくない / よかった",
+        "explanation": "いい always uses the stem よ for all conjugated forms."
+      },
+      {
+        "incorrect": "高くありませんでした (formal, but colloquial is 高くなかったです)",
+        "correct": "高くなかったです",
+        "explanation": "Standard polite past negative is formed by adding です to the plain past negative (高くなかったです)."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "富士山はとても高い山です。",
+        "furigana": "ふじさん は とても たかい やま です。",
+        "romaji": "Fujisan wa totemo takai yama desu.",
+        "english": "Mt. Fuji is a very tall mountain.",
+        "baseWord": "高い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "Plain present: 高い",
+        "contextNote": "Geography Fact"
+      },
+      {
+        "japanese": "昨日はあまり寒くなかったです。",
+        "furigana": "きのう は あまり さむくなかった です。",
+        "romaji": "Kinou wa amari samukunakatta desu.",
+        "english": "It was not very cold yesterday.",
+        "baseWord": "寒い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "さむい → さむくなかった (Past negative)",
+        "contextNote": "Weather Report"
+      },
+      {
+        "japanese": "このお茶は熱いから気をつけてください。",
+        "furigana": "この おちゃ は あつい から き を つけて ください。",
+        "romaji": "Kono ocha wa atsui kara ki o tsukete kudasai.",
+        "english": "Be careful because this tea is hot.",
+        "baseWord": "熱い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "熱い (Present attributive)",
+        "contextNote": "Dining Caution"
+      },
+      {
+        "japanese": "部屋を明るくしてください。",
+        "furigana": "へや を あかるく して ください。",
+        "romaji": "Heya o akaruku shite kudasai.",
+        "english": "Please brighten up the room.",
+        "baseWord": "明るい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "あかるい → あかるく + する (Adverbial modification)",
+        "contextNote": "Instruction"
+      },
+      {
+        "japanese": "天気が良くなりました。",
+        "furigana": "てんき が よく なりました。",
+        "romaji": "Tenki ga yoku narimashita.",
+        "english": "The weather became good.",
+        "baseWord": "いい (良い)",
+        "wordType": "Irregular I-Adj",
+        "conjugationStep": "いい → よく + なる (Exception!)",
+        "contextNote": "Natural Transition"
+      },
+      {
+        "japanese": "この辞書は新しくて便利です。",
+        "furigana": "この じしょ は あたらしくて べんり です。",
+        "romaji": "Kono jisho wa atarashikute benri desu.",
+        "english": "This dictionary is new and convenient.",
+        "baseWord": "新しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "あたらしい → あたらしくて (Te-form connecting)",
+        "contextNote": "Combined Attributes"
+      },
+      {
+        "japanese": "昨日のテストは難しかったです。",
+        "furigana": "きのう の テスト は むずかしかった です。",
+        "romaji": "Kinou no tesuto wa muzukashikatta desu.",
+        "english": "Yesterday's test was difficult.",
+        "baseWord": "難しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "むずかしい → むずかしかった (Past positive)",
+        "contextNote": "Academic Reflection"
+      },
+      {
+        "japanese": "値段が高ければ買いません。",
+        "furigana": "ねだん が たかければ かいません。",
+        "romaji": "Nedan ga takakereba kaimasen.",
+        "english": "If the price is expensive, I will not buy it.",
+        "baseWord": "高い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "たかい → たかければ (Conditional ba)",
+        "contextNote": "Consumer Decision"
+      },
+      {
+        "japanese": "安くても品質が悪ければ意味がない。",
+        "furigana": "やすくても ひんしつ が わるければ いみ が ない。",
+        "romaji": "Yasukute mo hinshitsu ga warukereba imi ga nai.",
+        "english": "Even if it's cheap, if the quality is bad there's no point.",
+        "baseWord": "悪い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "わるい → わるければ",
+        "contextNote": "Quality Philosophy"
+      },
+      {
+        "japanese": "大きく息を吸ってください。",
+        "furigana": "おおきく いき を すって ください。",
+        "romaji": "Ookiku iki o sutte kudasai.",
+        "english": "Please inhale deeply.",
+        "baseWord": "大きい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "おおきい → おおきく (Adverbial use)",
+        "contextNote": "Medical Command"
+      },
+      {
+        "japanese": "この靴は小さすぎて履けません。",
+        "furigana": "この くつ は ちいさすぎて はけません。",
+        "romaji": "Kono kutsu wa chiisasugite hakemasen.",
+        "english": "These shoes are too small to wear.",
+        "baseWord": "小さい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "ちいさい → ちいさ + すぎる",
+        "contextNote": "Fit Issue"
+      },
+      {
+        "japanese": "早起きはとても気持ちがいい。",
+        "furigana": "はやおき は とても きもち が いい。",
+        "romaji": "Hayaoki wa totemo kimochi ga ii.",
+        "english": "Waking up early feels very pleasant.",
+        "baseWord": "いい",
+        "wordType": "Irregular I-Adj",
+        "conjugationStep": "気持ちがいい",
+        "contextNote": "Healthy Morning"
+      },
+      {
+        "japanese": "昨晩の映画は面白くなかった。",
+        "furigana": "さくばん の えいが は おもしろくなかった。",
+        "romaji": "Sakuban no eiga wa omoshirokunakatta.",
+        "english": "Last night's movie was not interesting.",
+        "baseWord": "面白い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "おもしろい → おもしろくなかった",
+        "contextNote": "Movie Review"
+      },
+      {
+        "japanese": "もっと優しく話してください。",
+        "furigana": "もっと やさしく はなして ください。",
+        "romaji": "Motto yasashiku hanashite kudasai.",
+        "english": "Please speak more gently.",
+        "baseWord": "優しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "やさしい → やさしく",
+        "contextNote": "Manner Request"
+      },
+      {
+        "japanese": "この川の水は冷たくて気持ちいい。",
+        "furigana": "この かわ の みず は つめたくて きもちいい。",
+        "romaji": "Kono kawa no mizu wa tsumetakute kimochiii.",
+        "english": "The water of this river is cold and refreshing.",
+        "baseWord": "冷たい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "つめたい → つめたくて",
+        "contextNote": "Nature Enjoyment"
+      },
+      {
+        "japanese": "荷物が重かったら手伝いますよ。",
+        "furigana": "にもつ が おもかったら てつだいます よ。",
+        "romaji": "Nimotsu ga omokattara tetsudaimasu yo.",
+        "english": "If the luggage is heavy, I will give you a hand.",
+        "baseWord": "重い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "おもい → おもかったら (Conditional tara)",
+        "contextNote": "Helpful Offer"
+      },
+      {
+        "japanese": "広くて明るい部屋に住みたい。",
+        "furigana": "ひろくて あかるい へや に すみたい。",
+        "romaji": "Hirokute akarui heya ni sumitai.",
+        "english": "I want to live in a spacious and well-lit room.",
+        "baseWord": "広い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "ひろい → ひろくて",
+        "contextNote": "Apartment Wish"
+      },
+      {
+        "japanese": "夜道は暗くて危ないですから気をつけて。",
+        "furigana": "よみち は くらくて あぶない です から き を つけて。",
+        "romaji": "Yomichi wa kurakute abunai desu kara ki o tsukete.",
+        "english": "Night streets are dark and dangerous, so take care.",
+        "baseWord": "暗い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "くらい → くらくて",
+        "contextNote": "Night Safety"
+      },
+      {
+        "japanese": "日本語の発音は難しくないです。",
+        "furigana": "にほんご の はつおん は むずかしくない です。",
+        "romaji": "Nihongo no hatsuon wa muzukashikunai desu.",
+        "english": "Japanese pronunciation is not difficult.",
+        "baseWord": "難しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "むずかしい → むずかしくない (Present negative)",
+        "contextNote": "Language Reassurance"
+      },
+      {
+        "japanese": "遠くの山が白く輝いている。",
+        "furigana": "とおく の やま が しろく かがやいて いる。",
+        "romaji": "Tooku no yama ga shiroku kagayaite iru.",
+        "english": "The distant mountain is shining white.",
+        "baseWord": "白い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "しろい → しろく",
+        "contextNote": "Winter Landscape"
+      },
+      {
+        "japanese": "頭が痛かったので薬を飲んだ。",
+        "furigana": "あたま が いたかった ので くすり を のんだ。",
+        "romaji": "Atama ga itakatta node kusuri o nonda.",
+        "english": "Because my head was aching, I took some medicine.",
+        "baseWord": "痛い",
+        "wordType": "I-Adjective",
+        "conjugationStep": "いたい → いたかった (Past reason)",
+        "contextNote": "Health Recovery"
+      },
+      {
+        "japanese": "忙しくても毎日連絡を取り合う。",
+        "furigana": "いそがしくても まいにち れんらく を とりあう。",
+        "romaji": "Isogashikute mo mainichi renraku o toriau.",
+        "english": "Even if we are busy, we keep in touch every day.",
+        "baseWord": "忙しい",
+        "wordType": "I-Adjective",
+        "conjugationStep": "いそがしい → いそがしくても (Concessive temo)",
+        "contextNote": "Relationship Devotion"
+      }
+    ]
+  },
+  {
+    "id": "c_na_adjective",
+    "ruleName": "Na-Adjective Conjugation Suite (な形容詞活用)",
+    "japaneseName": "な形容詞・全活用変化 (形容動詞)",
+    "romaji": "Na-Keiyoushi",
+    "category": "adjectives",
+    "categoryId": "ccat_05_adjectives",
+    "categoryNumber": "05",
+    "categoryTitle": "Adjective Conjugation Matrix (形容詞の活用)",
+    "globalIndex": 18,
+    "globalNumberStr": "#18",
+    "categoryIndex": 2,
+    "categoryNumberStr": "05.02",
+    "jlpt": "N5",
+    "primaryFunction": "Descriptive States, Attributive Modification (〜な) & Copular Conjugation",
+    "detailedExplanation": "Na-adjectives (な形容詞 / 形容動詞) behave grammatically like descriptive nouns. When modifying a noun directly, they attach な (静かな部屋 = quiet room, きれいな花 = beautiful flower). In predicate positions, they conjugate via the copula だ / です: (1) Present aff: 静かだ / 静かです, (2) Present neg: 静かではない / 静かじゃありません, (3) Past aff: 静かだった / 静かでした, and (4) Past neg: 静かではなかった / 静かじゃありませんでした. Connects with で (静かで便利).",
+    "formationGodan": "N/A (Descriptive nominal stems).",
+    "formationIchidan": "N/A",
+    "formationIrregular": "Modifies nouns with な (きれいな). Predicate uses copula だ/です.",
+    "exceptions": [
+      "きれい (pretty/clean) and 嫌い (hated) end in い phonetically but are strictly Na-adjectives (きれいな, 嫌いな)."
+    ],
+    "nuanceNotes": "Adverbial form is created with に: 静かに歩く (walk quietly).",
+    "commonMistakes": [
+      {
+        "incorrect": "きれいな部屋でした を きれいい部屋",
+        "correct": "きれいな部屋",
+        "explanation": "きれい ends in 'i' sound but is a Na-adjective; it requires な when modifying nouns."
+      },
+      {
+        "incorrect": "静かかった",
+        "correct": "静かだった",
+        "explanation": "Na-adjectives do not conjugate like I-adjectives with かった. Use だった / でした."
+      }
+    ],
+    "exampleSentences": [
+      {
+        "japanese": "この町はとても静かです。",
+        "furigana": "この まち は とても しずか です。",
+        "romaji": "Kono machi wa totemo shizuka desu.",
+        "english": "This town is very quiet.",
+        "baseWord": "静か",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "しずか + です (Predicate present)",
+        "contextNote": "Peaceful Environment"
+      },
+      {
+        "japanese": "田中さんは日本語がとても上手ですね。",
+        "furigana": "たなかさん は にほんご が とても じょうず です ね。",
+        "romaji": "Tanaka-san wa nihongo ga totemo jouzu desu ne.",
+        "english": "Mr. Tanaka is very skillful at Japanese, isn't he?",
+        "baseWord": "上手",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "じょうず + です",
+        "contextNote": "Skill Compliment"
+      },
+      {
+        "japanese": "親切な店員さんが道を教えてくれました。",
+        "furigana": "しんせつ な てんいんさん が みち を おしえて くれました。",
+        "romaji": "Shinsetsu na ten'in-san ga michi o oshiete kuremashita.",
+        "english": "A kind shop clerk showed me the way.",
+        "baseWord": "親切",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "しんせつ + な (Noun modifying)",
+        "contextNote": "Kind Service"
+      },
+      {
+        "japanese": "京都は有名なお寺がたくさんあります。",
+        "furigana": "きょうと は ゆうめい な おてら が たくさん あります。",
+        "romaji": "Kyouto wa yuumei na otera ga takusan arimasu.",
+        "english": "Kyoto has many famous temples.",
+        "baseWord": "有名",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "ゆうめい + な",
+        "contextNote": "Sightseeing Fame"
+      },
+      {
+        "japanese": "部屋を綺麗に掃除しました。",
+        "furigana": "へや を きれい に そうじ しました。",
+        "romaji": "Heya o kirei ni souji shimashita.",
+        "english": "I cleaned the room cleanly.",
+        "baseWord": "綺麗",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "きれい + に (Adverbial modifying verb)",
+        "contextNote": "Tidy Room"
+      },
+      {
+        "japanese": "昔このあたりはあまり便利ではありませんでした。",
+        "furigana": "むかし この あたり は あまり べんり で は ありません でした。",
+        "romaji": "Mukashi kono atari wa amari benri de wa arimasen deshita.",
+        "english": "Long ago, this neighborhood was not very convenient.",
+        "baseWord": "便利",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "べんり + ではありませんでした (Past negative)",
+        "contextNote": "Historical Change"
+      },
+      {
+        "japanese": "健康な体を保つために運動する。",
+        "furigana": "けんこう な からだ を たもつ ため に うんどう する。",
+        "romaji": "Kenkou na karada o tamotsu tame ni undou suru.",
+        "english": "I exercise in order to maintain a healthy body.",
+        "baseWord": "健康",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "けんこう + な",
+        "contextNote": "Health Goal"
+      },
+      {
+        "japanese": "この問題は複雑でよく分かりません。",
+        "furigana": "この もんだい は ふくざつ で よく わかりません。",
+        "romaji": "Kono mondai wa fukuzatsu de yoku wakarimasen.",
+        "english": "This issue is complicated and I don't understand it well.",
+        "baseWord": "複雑",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "ふくざつ + で (Te-form connecting)",
+        "contextNote": "Complex Dilemma"
+      },
+      {
+        "japanese": "暇なときは何をしていますか。",
+        "furigana": "ひま な とき は なに を して います か。",
+        "romaji": "Hima na toki wa nani o shite imasu ka.",
+        "english": "What do you do when you are free?",
+        "baseWord": "暇",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "ひま + な (Noun modifying)",
+        "contextNote": "Leisure Routine"
+      },
+      {
+        "japanese": "静かになりましたね。",
+        "furigana": "しずか に なりました ね。",
+        "romaji": "Shizuka ni narimashita ne.",
+        "english": "It has become quiet, hasn't it?",
+        "baseWord": "静か",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "しずか + に + なる (State change)",
+        "contextNote": "Environment Change"
+      },
+      {
+        "japanese": "大切な書類を無くしてしまった。",
+        "furigana": "たいせつ な しょるい を なくして しまった。",
+        "romaji": "Taisetsu na shorui o nakushite shimatta.",
+        "english": "I carelessly lost important documents.",
+        "baseWord": "大切",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "たいせつ + な",
+        "contextNote": "Workplace Blunder"
+      },
+      {
+        "japanese": "英語が下手だったが、練習して上手になった。",
+        "furigana": "えいご が へた だった が、れんしゅう して じょうず に なった。",
+        "romaji": "Eigo ga heta datta ga, renshuu shite jouzu ni natta.",
+        "english": "I was poor at English, but after practicing I became good.",
+        "baseWord": "下手",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "へただった (Past plain)",
+        "contextNote": "Progress Narrative"
+      },
+      {
+        "japanese": "安全な場所へ避難してください。",
+        "furigana": "あんぜん な ばしょ へ ひなん して ください。",
+        "romaji": "Anzen na basho e hinan shite kudasai.",
+        "english": "Please evacuate to a safe location.",
+        "baseWord": "安全",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "あんぜん + な",
+        "contextNote": "Emergency Drill"
+      },
+      {
+        "japanese": "丁寧な言葉遣いを心がけましょう。",
+        "furigana": "ていねい な ことばづかい を こころがけましょう。",
+        "romaji": "Teinei na kotobadzukai o kokorogakemashou.",
+        "english": "Let us keep polite word usage in mind.",
+        "baseWord": "丁寧",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "ていねい + な",
+        "contextNote": "Etiquette Culture"
+      },
+      {
+        "japanese": "賑やかなお祭りに参加した。",
+        "furigana": "にぎやか な おまつり に さんか した。",
+        "romaji": "Nigiyaka na omatsuri ni sanka shita.",
+        "english": "I participated in a bustling festival.",
+        "baseWord": "賑やか",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "にぎやか + な",
+        "contextNote": "Cultural Celebration"
+      },
+      {
+        "japanese": "失礼な態度をとってはいけません。",
+        "furigana": "しつれい な たいど を とって は いけません。",
+        "romaji": "Shitsurei na taido o totte wa ikemasen.",
+        "english": "You must not take a rude attitude.",
+        "baseWord": "失礼",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "しつれい + な",
+        "contextNote": "Manners Guide"
+      },
+      {
+        "japanese": "真面目な学生がたくさん集まっています。",
+        "furigana": "まじめ な がくせい が たくさん あつまって います。",
+        "romaji": "Majime na gakusei ga takusan atsumatte imasu.",
+        "english": "Many diligent students are gathered here.",
+        "baseWord": "真面目",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "まじめ + な",
+        "contextNote": "Academic Community"
+      },
+      {
+        "japanese": "自然な日本語が身についた。",
+        "furigana": "しぜん な にほんご が み に ついた。",
+        "romaji": "Shizen na nihongo ga mi ni tsuita.",
+        "english": "I acquired natural-sounding Japanese.",
+        "baseWord": "自然",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "しぜん + な",
+        "contextNote": "Fluency Triumph"
+      },
+      {
+        "japanese": "このスマホは操作が簡単です。",
+        "furigana": "この スマホ は そうさ が かんたん です。",
+        "romaji": "Kono sumaho wa sousa ga kantan desu.",
+        "english": "Operation of this smartphone is simple.",
+        "baseWord": "簡単",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "かんたん + です",
+        "contextNote": "Tech Usability"
+      },
+      {
+        "japanese": "急な用事ができて行けなくなりました。",
+        "furigana": "きゅう な ようじ が できて いけなく なりました。",
+        "romaji": "Kyuu na youji ga dekite ikenaku narimashita.",
+        "english": "An urgent errand came up and I won't be able to go.",
+        "baseWord": "急",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "きゅう + な",
+        "contextNote": "Schedule Cancellation"
+      },
+      {
+        "japanese": "不便な場所ですが、家賃が安いです。",
+        "furigana": "ふべん な ばしょ です が、やちん が やすい です。",
+        "romaji": "Fuben na basho desu ga, yachin ga yasui desu.",
+        "english": "It is an inconvenient location, but the rent is cheap.",
+        "baseWord": "不便",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "ふべん + な",
+        "contextNote": "Housing Trade-off"
+      },
+      {
+        "japanese": "立派な大人になって恩返しをしたい。",
+        "furigana": "りっぱ な おとな に なって おんがえし を したい。",
+        "romaji": "Rippa na otona ni natte ongaeshi o shitai.",
+        "english": "I want to become an admirable adult and repay my gratitude.",
+        "baseWord": "立派",
+        "wordType": "Na-Adjective",
+        "conjugationStep": "りっぱ + な",
+        "contextNote": "Life Goal"
+      }
+    ]
+  }
+]

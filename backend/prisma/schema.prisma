@@ -1,0 +1,404 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ==========================================
+// 1. CURRICULUM & LANGUAGE DATA (SQL)
+// ==========================================
+
+model Kana {
+  id          String  @id
+  kana        String
+  romaji      String
+  type        String
+  category    String?
+  row         String?
+  column      String?
+  strokeCount Int?
+  mnemonic    String?
+  audioText   String?
+  exampleWord Json?
+
+  @@index([type])
+  @@index([category])
+}
+
+model Radical {
+  number       Int      @id
+  radical      String
+  variants     String[] @default([])
+  strokes      Int
+  nameKana     String?
+  nameRomaji   String?
+  meaning      String
+  position     String?
+  positionName String?
+  isHighYield  Boolean  @default(false)
+  mnemonic     String?
+  sampleKanji  Json?
+  dossier      Json?
+
+  @@index([strokes])
+  @@index([position])
+  @@index([isHighYield])
+}
+
+model Kanji {
+  id                String   @id
+  literal           String   @unique
+  jlpt              String
+  grade             Int?
+  strokeCount       Int?
+  meanings          String[] @default([])
+  readings          Json
+  etymology         Json?
+  compounds         Json?
+  frequencyRank     Int?
+  categoryId        String?
+  categoryNumber    Int?
+  categoryTitle     String?
+  globalIndex       Int?
+  globalNumberStr   String?
+  categoryIndex     Int?
+  categoryNumberStr String?
+  positions         String[] @default([])
+
+  @@index([jlpt])
+  @@index([strokeCount])
+  @@index([frequencyRank])
+  @@index([categoryId])
+}
+
+model KanjiPosition {
+  id          String   @id
+  positionKey String   @unique
+  kanjiList   String[] @default([])
+  payload     Json?
+}
+
+model KanjiReaction {
+  id             String   @id
+  resultKanji    String
+  english        String
+  jlpt           String
+  strokeCount    Int?
+  onyomi         String[] @default([])
+  kunyomi        String[] @default([])
+  theme          String?
+  formationType  String?
+  components     Json
+  equation       String
+  synthesisStory String?
+  vocabulary     Json?
+
+  @@index([jlpt])
+  @@index([theme])
+}
+
+model Vocabulary {
+  id                String   @id
+  word              String
+  reading           String
+  romaji            String
+  meanings          String[] @default([])
+  partOfSpeech      String?
+  jlpt              String
+  commonRank        Int?
+  pitchAccent       String?
+  nuanceNotes       String?
+  kanjiUsed         String[] @default([])
+  exampleSentences  Json?
+  categoryId        String?
+  categoryNumber    Int?
+  categoryTitle     String?
+  globalIndex       Int?
+  globalNumberStr   String?
+  categoryIndex     Int?
+  categoryNumberStr String?
+
+  @@index([jlpt])
+  @@index([word])
+  @@index([commonRank])
+  @@index([categoryId])
+}
+
+model Grammar {
+  id                   String  @id
+  title                String
+  structure            String
+  romajiStructure      String?
+  stage                Int?
+  stageName            String?
+  jlpt                 String
+  category             String?
+  difficulty           String?
+  lessonDuration       String?
+  meaning              String
+  explanation          String?
+  whenToUse            Json?
+  formationRules       Json?
+  commonMistakes       Json?
+  exampleSentences     Json?
+  starQuestionPractice Json?
+  sectionNumber        Int?
+  sectionPart          String?
+  sectionName          String?
+  register             String?
+  references           Json?
+  linguisticOrigin     String?
+  nativeMentalModel    String?
+  structuralMechanics  String?
+  usageWarnings        String?
+
+  @@index([jlpt])
+  @@index([category])
+  @@index([stage])
+}
+
+model Particle {
+  id                  String  @id
+  particle            String
+  romaji              String
+  jlpt                String
+  category            String?
+  categoryId          String?
+  categoryNumber      Int?
+  categoryTitle       String?
+  primaryFunction     String
+  detailedExplanation String?
+  nuanceNotes         String?
+  contrastingPairs    Json?
+  commonMistakes      Json?
+  exampleSentences    Json?
+  linguisticOrigin    String?
+  nativeMentalModel   String?
+  structuralMechanics String?
+  usageWarnings       String?
+  childAnalogy        String?
+  threeWs             Json?
+  globalIndex         Int?
+  categoryIndex       Int?
+
+  @@index([jlpt])
+  @@index([categoryId])
+}
+
+model Conjugation {
+  id                   String  @id
+  ruleName             String
+  japaneseName         String
+  romaji               String
+  category             String?
+  categoryId           String?
+  categoryNumber       Int?
+  categoryTitle        String?
+  jlpt                 String
+  primaryFunction      String
+  detailedExplanation  String?
+  formationGodan       Json?
+  formationIchidan     Json?
+  formationIrregular   Json?
+  exceptions           Json?
+  nuanceNotes          String?
+  commonMistakes       Json?
+  exampleSentences     Json?
+  globalIndex          Int?
+  categoryIndex        Int?
+
+  @@index([jlpt])
+  @@index([categoryId])
+}
+
+model Verb {
+  id                 String  @id
+  kanji              String
+  reading            String
+  romaji             String
+  meaning            String
+  jlpt               String
+  group              String?
+  transitivity       String?
+  transitivityPair   Json?
+  conjugations       Json?
+  particles          Json?
+  nuanceExplanation  String?
+  commonCollocations Json?
+  exampleSentences   Json?
+  formExamples       Json?
+  categoryId         String?
+  categoryTitle      String?
+  categoryNumber     Int?
+  categoryJapanese   String?
+  globalIndex        Int?
+  categoryIndex      Int?
+
+  @@index([jlpt])
+  @@index([group])
+  @@index([categoryId])
+}
+
+model Conversation {
+  id             String  @id
+  categoryId     String?
+  categoryNumber Int?
+  categoryTitle  String?
+  title          String
+  japaneseTitle  String?
+  romajiTitle    String?
+  englishTitle   String?
+  jlpt           String
+  situation      String?
+  speakers       Json?
+  culturalNotes  String?
+  keyVocabulary  Json?
+  dialogue       Json?
+  globalIndex    Int?
+
+  @@index([jlpt])
+  @@index([categoryId])
+}
+
+model ReadingPassage {
+  id                   String  @id
+  title                String
+  japaneseTitle        String?
+  romajiTitle          String?
+  englishTitle         String?
+  jlpt                 String
+  estimatedReadingTime String?
+  wordCount            Int?
+  genre                String?
+  synopsis             String?
+  paragraphs           Json?
+  vocabularyGlossary   Json?
+  comprehensionQuiz    Json?
+  categoryId           String?
+  categoryNumber       Int?
+  categoryTitle        String?
+  globalIndex          Int?
+
+  @@index([jlpt])
+  @@index([categoryId])
+}
+
+model Book {
+  id            String  @id
+  title         String
+  japaneseTitle String?
+  authors       Json?
+  publisher     String?
+  level         String?
+  category      String?
+  pageCount     Int?
+  fileSize      String?
+  pdfFile       String?
+  coverGradient String?
+  accentColor   String?
+  badge         String?
+  description   String?
+  keyFeatures   Json?
+
+  @@index([level])
+  @@index([category])
+}
+
+model TaxonomyMetadata {
+  key  String @id
+  data Json
+}
+
+// ==========================================
+// 2. USER ACCOUNTS & PROGRESS TRACKING
+// ==========================================
+
+model User {
+  id           String        @id @default(cuid())
+  username     String        @unique
+  email        String?       @unique
+  name         String?
+  role         String        @default("LEARNER") // 'ORGANIZER' | 'LEARNER'
+  isActive     Boolean       @default(true)
+  passwordHash String?
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  progress     UserProgress?
+  srsItems     SrsItem[]
+  bookmarks    Bookmark[]
+  studyLogs    StudyLog[]
+
+  @@index([role])
+}
+
+model UserProgress {
+  id                 String   @id @default(cuid())
+  userId             String   @unique
+  user               User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  selectedLevel      String   @default("N5")
+  encyclopediaMode   Boolean  @default(false)
+  guidedPace         String   @default("steady")
+  guidedCompletedIds String[] @default([])
+  bookViewMode       String   @default("cover")
+  bookLeafIndex      Int      @default(0)
+  hasVisitedBook     Boolean  @default(false)
+  placementCompleted Boolean  @default(false)
+  showRomaji         Boolean  @default(false)
+  furiganaMode       String   @default("always")
+  soundEnabled       Boolean  @default(true)
+  streakCount        Int      @default(0)
+  lastStudyDate      String?
+  totalXP            Int      @default(0)
+  completedReviews   Int      @default(0)
+  lastActivity       Json?
+  updatedAt          DateTime @updatedAt
+}
+
+model SrsItem {
+  id             String    @id @default(cuid())
+  userId         String
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  itemId         String
+  itemType       String    // 'kanji' | 'vocab' | 'kana' | 'grammar'
+  target         String
+  meaning        String
+  romaji         String?
+  srsLevel       Int       @default(0)
+  easeFactor     Float     @default(2.5)
+  interval       Int       @default(0)
+  repetitions    Int       @default(0)
+  lapses         Int       @default(0)
+  nextReviewAt   DateTime  @default(now())
+  lastReviewedAt DateTime?
+
+  @@unique([userId, itemId])
+  @@index([userId, nextReviewAt])
+}
+
+model Bookmark {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  itemId    String
+  itemType  String   // 'kanji' | 'vocab' | 'grammar'
+  createdAt DateTime @default(now())
+
+  @@unique([userId, itemId, itemType])
+  @@index([userId, itemType])
+}
+
+model StudyLog {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  activityType String
+  itemId       String?
+  xpEarned     Int      @default(0)
+  isCorrect    Boolean?
+  createdAt    DateTime @default(now())
+
+  @@index([userId, createdAt])
+}

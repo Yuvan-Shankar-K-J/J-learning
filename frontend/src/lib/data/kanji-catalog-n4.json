@@ -1,0 +1,6868 @@
+[
+  {
+    "id": "k_20998",
+    "literal": "分",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Part",
+      "Minute of time",
+      "Segment"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ぶん",
+          "romaji": "bun"
+        },
+        {
+          "kana": "ふん",
+          "romaji": "fun"
+        },
+        {
+          "kana": "ぶ",
+          "romaji": "bu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "わ.ける",
+          "romaji": "wa.keru"
+        },
+        {
+          "kana": "わ.け",
+          "romaji": "wa.ke"
+        },
+        {
+          "kana": "わ.かれる",
+          "romaji": "wa.kareru"
+        },
+        {
+          "kana": "わ.かる",
+          "romaji": "wa.karu"
+        },
+        {
+          "kana": "わ.かつ",
+          "romaji": "wa.katsu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 80,
+    "globalNumberStr": "#0080",
+    "categoryIndex": 1,
+    "categoryNumberStr": "01.01",
+    "frequencyRank": 24
+  },
+  {
+    "id": "k_36913",
+    "literal": "週",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 11,
+    "meanings": [
+      "Week"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゅう",
+          "romaji": "shuu"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 81,
+    "globalNumberStr": "#0081",
+    "categoryIndex": 2,
+    "categoryNumberStr": "01.02",
+    "frequencyRank": 540
+  },
+  {
+    "id": "k_26332",
+    "literal": "曜",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 18,
+    "meanings": [
+      "Weekday"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "よう",
+          "romaji": "you"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 82,
+    "globalNumberStr": "#0082",
+    "categoryIndex": 3,
+    "categoryNumberStr": "01.03",
+    "frequencyRank": 940
+  },
+  {
+    "id": "k_26397",
+    "literal": "朝",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 12,
+    "meanings": [
+      "Morning",
+      "Dynasty",
+      "Regime"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ちょう",
+          "romaji": "chou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あさ",
+          "romaji": "asa"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 83,
+    "globalNumberStr": "#0083",
+    "categoryIndex": 4,
+    "categoryNumberStr": "01.04",
+    "frequencyRank": 248
+  },
+  {
+    "id": "k_26172",
+    "literal": "昼",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Daytime",
+      "Noon"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ちゅう",
+          "romaji": "chuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ひる",
+          "romaji": "hiru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 84,
+    "globalNumberStr": "#0084",
+    "categoryIndex": 5,
+    "categoryNumberStr": "01.05",
+    "frequencyRank": 1115
+  },
+  {
+    "id": "k_22805",
+    "literal": "夕",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 3,
+    "meanings": [
+      "Evening"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "せき",
+          "romaji": "seki"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ゆう",
+          "romaji": "yuu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 85,
+    "globalNumberStr": "#0085",
+    "categoryIndex": 6,
+    "categoryNumberStr": "01.06",
+    "frequencyRank": 924
+  },
+  {
+    "id": "k_22812",
+    "literal": "夜",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Night",
+      "Evening"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "や",
+          "romaji": "ya"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "よ",
+          "romaji": "yo"
+        },
+        {
+          "kana": "よる",
+          "romaji": "yoru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 86,
+    "globalNumberStr": "#0086",
+    "categoryIndex": 7,
+    "categoryNumberStr": "01.07",
+    "frequencyRank": 487
+  },
+  {
+    "id": "k_26089",
+    "literal": "早",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 6,
+    "meanings": [
+      "Early",
+      "Fast"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "そう",
+          "romaji": "sou"
+        },
+        {
+          "kana": "さっ",
+          "romaji": "sa"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "はや.い",
+          "romaji": "haya.i"
+        },
+        {
+          "kana": "はや",
+          "romaji": "haya"
+        },
+        {
+          "kana": "はや-",
+          "romaji": "haya-"
+        },
+        {
+          "kana": "はや.まる",
+          "romaji": "haya.maru"
+        },
+        {
+          "kana": "はや.める",
+          "romaji": "haya.meru"
+        },
+        {
+          "kana": "さ-",
+          "romaji": "sa-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 87,
+    "globalNumberStr": "#0087",
+    "categoryIndex": 8,
+    "categoryNumberStr": "01.08",
+    "frequencyRank": 402
+  },
+  {
+    "id": "k_26149",
+    "literal": "春",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Springtime",
+      "Spring (season)"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゅん",
+          "romaji": "shun"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "はる",
+          "romaji": "haru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 88,
+    "globalNumberStr": "#0088",
+    "categoryIndex": 9,
+    "categoryNumberStr": "01.09",
+    "frequencyRank": 579
+  },
+  {
+    "id": "k_22799",
+    "literal": "夏",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 10,
+    "meanings": [
+      "Summer"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "か",
+          "romaji": "ka"
+        },
+        {
+          "kana": "が",
+          "romaji": "ga"
+        },
+        {
+          "kana": "げ",
+          "romaji": "ge"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "なつ",
+          "romaji": "natsu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 89,
+    "globalNumberStr": "#0089",
+    "categoryIndex": 10,
+    "categoryNumberStr": "01.10",
+    "frequencyRank": 659
+  },
+  {
+    "id": "k_31179",
+    "literal": "秋",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Autumn"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゅう",
+          "romaji": "shuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あき",
+          "romaji": "aki"
+        },
+        {
+          "kana": "とき",
+          "romaji": "toki"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 90,
+    "globalNumberStr": "#0090",
+    "categoryIndex": 11,
+    "categoryNumberStr": "01.11",
+    "frequencyRank": 635
+  },
+  {
+    "id": "k_20908",
+    "literal": "冬",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 5,
+    "meanings": [
+      "Winter"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "とう",
+          "romaji": "tou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ふゆ",
+          "romaji": "fuyu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 91,
+    "globalNumberStr": "#0091",
+    "categoryIndex": 12,
+    "categoryNumberStr": "01.12",
+    "frequencyRank": 1090
+  },
+  {
+    "id": "k_21435",
+    "literal": "去",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 5,
+    "meanings": [
+      "Gone",
+      "Past",
+      "Quit"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "きょ",
+          "romaji": "kyo"
+        },
+        {
+          "kana": "こ",
+          "romaji": "ko"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "さ.る",
+          "romaji": "sa.ru"
+        },
+        {
+          "kana": "-さ.る",
+          "romaji": "-sa.ru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 92,
+    "globalNumberStr": "#0092",
+    "categoryIndex": 13,
+    "categoryNumberStr": "01.13",
+    "frequencyRank": 440
+  },
+  {
+    "id": "k_19990",
+    "literal": "世",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 5,
+    "meanings": [
+      "Generation",
+      "World",
+      "Society"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "せい",
+          "romaji": "sei"
+        },
+        {
+          "kana": "せ",
+          "romaji": "se"
+        },
+        {
+          "kana": "そう",
+          "romaji": "sou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "よ",
+          "romaji": "yo"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 93,
+    "globalNumberStr": "#0093",
+    "categoryIndex": 14,
+    "categoryNumberStr": "01.14",
+    "frequencyRank": 135
+  },
+  {
+    "id": "k_20195",
+    "literal": "代",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 5,
+    "meanings": [
+      "Substitute",
+      "Change",
+      "Convert"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "だい",
+          "romaji": "dai"
+        },
+        {
+          "kana": "たい",
+          "romaji": "tai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "か.わる",
+          "romaji": "ka.waru"
+        },
+        {
+          "kana": "かわ.る",
+          "romaji": "kawa.ru"
+        },
+        {
+          "kana": "かわ.り",
+          "romaji": "kawa.ri"
+        },
+        {
+          "kana": "か.わり",
+          "romaji": "ka.wari"
+        },
+        {
+          "kana": "-がわ.り",
+          "romaji": "-gawa.ri"
+        },
+        {
+          "kana": "-が.わり",
+          "romaji": "-ga.wari"
+        },
+        {
+          "kana": "か.える",
+          "romaji": "ka.eru"
+        },
+        {
+          "kana": "よ",
+          "romaji": "yo"
+        },
+        {
+          "kana": "しろ",
+          "romaji": "shiro"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 94,
+    "globalNumberStr": "#0094",
+    "categoryIndex": 15,
+    "categoryNumberStr": "01.15",
+    "frequencyRank": 66
+  },
+  {
+    "id": "k_24230",
+    "literal": "度",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Degrees",
+      "Occurrence",
+      "Time"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ど",
+          "romaji": "do"
+        },
+        {
+          "kana": "と",
+          "romaji": "to"
+        },
+        {
+          "kana": "たく",
+          "romaji": "taku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "たび",
+          "romaji": "tabi"
+        },
+        {
+          "kana": "-た.い",
+          "romaji": "-ta.i"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 95,
+    "globalNumberStr": "#0095",
+    "categoryIndex": 16,
+    "categoryNumberStr": "01.16",
+    "frequencyRank": 110
+  },
+  {
+    "id": "k_30000",
+    "literal": "田",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 5,
+    "meanings": [
+      "Rice field",
+      "Rice paddy"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "でん",
+          "romaji": "den"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "た",
+          "romaji": "ta"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 96,
+    "globalNumberStr": "#0096",
+    "categoryIndex": 1,
+    "categoryNumberStr": "02.01",
+    "frequencyRank": 90
+  },
+  {
+    "id": "k_31354",
+    "literal": "空",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 8,
+    "meanings": [
+      "Empty",
+      "Sky",
+      "Void"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "くう",
+          "romaji": "kuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "そら",
+          "romaji": "sora"
+        },
+        {
+          "kana": "あ.く",
+          "romaji": "a.ku"
+        },
+        {
+          "kana": "あ.き",
+          "romaji": "a.ki"
+        },
+        {
+          "kana": "あ.ける",
+          "romaji": "a.keru"
+        },
+        {
+          "kana": "から",
+          "romaji": "kara"
+        },
+        {
+          "kana": "す.く",
+          "romaji": "su.ku"
+        },
+        {
+          "kana": "す.かす",
+          "romaji": "su.kasu"
+        },
+        {
+          "kana": "むな.しい",
+          "romaji": "muna.shii"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 97,
+    "globalNumberStr": "#0097",
+    "categoryIndex": 2,
+    "categoryNumberStr": "02.02",
+    "frequencyRank": 304
+  },
+  {
+    "id": "k_39080",
+    "literal": "風",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Wind",
+      "Air",
+      "Style"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ふう",
+          "romaji": "fuu"
+        },
+        {
+          "kana": "ふ",
+          "romaji": "fu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "かぜ",
+          "romaji": "kaze"
+        },
+        {
+          "kana": "かざ-",
+          "romaji": "kaza-"
+        },
+        {
+          "kana": "-かぜ",
+          "romaji": "-kaze"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 98,
+    "globalNumberStr": "#0098",
+    "categoryIndex": 3,
+    "categoryNumberStr": "02.03",
+    "frequencyRank": 558
+  },
+  {
+    "id": "k_28023",
+    "literal": "海",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Sea",
+      "Ocean"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "かい",
+          "romaji": "kai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "うみ",
+          "romaji": "umi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 99,
+    "globalNumberStr": "#0099",
+    "categoryIndex": 4,
+    "categoryNumberStr": "02.04",
+    "frequencyRank": 200
+  },
+  {
+    "id": "k_37326",
+    "literal": "野",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 11,
+    "meanings": [
+      "Plains",
+      "Field",
+      "Rustic"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "や",
+          "romaji": "ya"
+        },
+        {
+          "kana": "しょ",
+          "romaji": "sho"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "の",
+          "romaji": "no"
+        },
+        {
+          "kana": "の-",
+          "romaji": "no-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 100,
+    "globalNumberStr": "#0100",
+    "categoryIndex": 5,
+    "categoryNumberStr": "02.05",
+    "frequencyRank": 120
+  },
+  {
+    "id": "k_22320",
+    "literal": "地",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 6,
+    "meanings": [
+      "Ground",
+      "Earth"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ち",
+          "romaji": "chi"
+        },
+        {
+          "kana": "じ",
+          "romaji": "ji"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 101,
+    "globalNumberStr": "#0101",
+    "categoryIndex": 6,
+    "categoryNumberStr": "02.06",
+    "frequencyRank": 40
+  },
+  {
+    "id": "k_33457",
+    "literal": "花",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 7,
+    "meanings": [
+      "Flower"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "か",
+          "romaji": "ka"
+        },
+        {
+          "kana": "け",
+          "romaji": "ke"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "はな",
+          "romaji": "hana"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 102,
+    "globalNumberStr": "#0102",
+    "categoryIndex": 7,
+    "categoryNumberStr": "02.07",
+    "frequencyRank": 578
+  },
+  {
+    "id": "k_39770",
+    "literal": "魚",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 11,
+    "meanings": [
+      "Fish"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ぎょ",
+          "romaji": "gyo"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "うお",
+          "romaji": "uo"
+        },
+        {
+          "kana": "さかな",
+          "romaji": "sakana"
+        },
+        {
+          "kana": "-ざかな",
+          "romaji": "-zakana"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 103,
+    "globalNumberStr": "#0103",
+    "categoryIndex": 8,
+    "categoryNumberStr": "02.08",
+    "frequencyRank": 1208
+  },
+  {
+    "id": "k_40165",
+    "literal": "鳥",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 11,
+    "meanings": [
+      "Bird",
+      "Chicken"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ちょう",
+          "romaji": "chou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "とり",
+          "romaji": "tori"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 104,
+    "globalNumberStr": "#0104",
+    "categoryIndex": 9,
+    "categoryNumberStr": "02.09",
+    "frequencyRank": 1043
+  },
+  {
+    "id": "k_29356",
+    "literal": "犬",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 4,
+    "meanings": [
+      "Dog"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "けん",
+          "romaji": "ken"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "いぬ",
+          "romaji": "inu"
+        },
+        {
+          "kana": "いぬ-",
+          "romaji": "inu-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 105,
+    "globalNumberStr": "#0105",
+    "categoryIndex": 10,
+    "categoryNumberStr": "02.10",
+    "frequencyRank": 1326
+  },
+  {
+    "id": "k_29275",
+    "literal": "牛",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Cow"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ぎゅう",
+          "romaji": "gyuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "うし",
+          "romaji": "ushi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_02_nature_elements",
+    "categoryNumber": "02",
+    "categoryTitle": "Nature, Elements & Direction",
+    "globalIndex": 106,
+    "globalNumberStr": "#0106",
+    "categoryIndex": 11,
+    "categoryNumberStr": "02.11",
+    "frequencyRank": 1202
+  },
+  {
+    "id": "k_25163",
+    "literal": "手",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 4,
+    "meanings": [
+      "Hand"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゅ",
+          "romaji": "shu"
+        },
+        {
+          "kana": "ず",
+          "romaji": "zu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "て",
+          "romaji": "te"
+        },
+        {
+          "kana": "て-",
+          "romaji": "te-"
+        },
+        {
+          "kana": "-て",
+          "romaji": "-te"
+        },
+        {
+          "kana": "た-",
+          "romaji": "ta-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 107,
+    "globalNumberStr": "#0107",
+    "categoryIndex": 1,
+    "categoryNumberStr": "03.01",
+    "frequencyRank": 60
+  },
+  {
+    "id": "k_36275",
+    "literal": "足",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 7,
+    "meanings": [
+      "Leg",
+      "Foot",
+      "Be sufficient"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "そく",
+          "romaji": "soku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あし",
+          "romaji": "ashi"
+        },
+        {
+          "kana": "た.りる",
+          "romaji": "ta.riru"
+        },
+        {
+          "kana": "た.る",
+          "romaji": "ta.ru"
+        },
+        {
+          "kana": "た.す",
+          "romaji": "ta.su"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 108,
+    "globalNumberStr": "#0108",
+    "categoryIndex": 2,
+    "categoryNumberStr": "03.02",
+    "frequencyRank": 343
+  },
+  {
+    "id": "k_30446",
+    "literal": "目",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 5,
+    "meanings": [
+      "Eye",
+      "Class",
+      "Look"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "もく",
+          "romaji": "moku"
+        },
+        {
+          "kana": "ぼく",
+          "romaji": "boku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "め",
+          "romaji": "me"
+        },
+        {
+          "kana": "-め",
+          "romaji": "-me"
+        },
+        {
+          "kana": "ま-",
+          "romaji": "ma-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 109,
+    "globalNumberStr": "#0109",
+    "categoryIndex": 3,
+    "categoryNumberStr": "03.03",
+    "frequencyRank": 76
+  },
+  {
+    "id": "k_21475",
+    "literal": "口",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 3,
+    "meanings": [
+      "Mouth"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "こう",
+          "romaji": "kou"
+        },
+        {
+          "kana": "く",
+          "romaji": "ku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "くち",
+          "romaji": "kuchi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 110,
+    "globalNumberStr": "#0110",
+    "categoryIndex": 4,
+    "categoryNumberStr": "03.04",
+    "frequencyRank": 284
+  },
+  {
+    "id": "k_24515",
+    "literal": "心",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Heart",
+      "Mind",
+      "Spirit"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しん",
+          "romaji": "shin"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "こころ",
+          "romaji": "kokoro"
+        },
+        {
+          "kana": "-ごころ",
+          "romaji": "-gokoro"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 111,
+    "globalNumberStr": "#0111",
+    "categoryIndex": 5,
+    "categoryNumberStr": "03.05",
+    "frequencyRank": 157
+  },
+  {
+    "id": "k_20307",
+    "literal": "体",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Body",
+      "Substance",
+      "Object"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "たい",
+          "romaji": "tai"
+        },
+        {
+          "kana": "てい",
+          "romaji": "tei"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "からだ",
+          "romaji": "karada"
+        },
+        {
+          "kana": "かたち",
+          "romaji": "katachi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 112,
+    "globalNumberStr": "#0112",
+    "categoryIndex": 6,
+    "categoryNumberStr": "03.06",
+    "frequencyRank": 88
+  },
+  {
+    "id": "k_31169",
+    "literal": "私",
+    "jlpt": "N4",
+    "grade": 6,
+    "strokeCount": 7,
+    "meanings": [
+      "Private",
+      "I",
+      "Me"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "わたくし",
+          "romaji": "watakushi"
+        },
+        {
+          "kana": "わたし",
+          "romaji": "watashi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 113,
+    "globalNumberStr": "#0113",
+    "categoryIndex": 7,
+    "categoryNumberStr": "03.07",
+    "frequencyRank": 242
+  },
+  {
+    "id": "k_35242",
+    "literal": "親",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 16,
+    "meanings": [
+      "Parent",
+      "Intimacy",
+      "Relative"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しん",
+          "romaji": "shin"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おや",
+          "romaji": "oya"
+        },
+        {
+          "kana": "おや-",
+          "romaji": "oya-"
+        },
+        {
+          "kana": "した.しい",
+          "romaji": "shita.shii"
+        },
+        {
+          "kana": "した.しむ",
+          "romaji": "shita.shimu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 114,
+    "globalNumberStr": "#0114",
+    "categoryIndex": 8,
+    "categoryNumberStr": "03.08",
+    "frequencyRank": 406
+  },
+  {
+    "id": "k_20804",
+    "literal": "兄",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 5,
+    "meanings": [
+      "Elder brother",
+      "Big brother"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "けい",
+          "romaji": "kei"
+        },
+        {
+          "kana": "きょう",
+          "romaji": "kyou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あに",
+          "romaji": "ani"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 115,
+    "globalNumberStr": "#0115",
+    "categoryIndex": 9,
+    "categoryNumberStr": "03.09",
+    "frequencyRank": 1219
+  },
+  {
+    "id": "k_24351",
+    "literal": "弟",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Younger brother",
+      "Faithful service to elders"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "てい",
+          "romaji": "tei"
+        },
+        {
+          "kana": "だい",
+          "romaji": "dai"
+        },
+        {
+          "kana": "で",
+          "romaji": "de"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おとうと",
+          "romaji": "otouto"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 116,
+    "globalNumberStr": "#0116",
+    "categoryIndex": 10,
+    "categoryNumberStr": "03.10",
+    "frequencyRank": 1161
+  },
+  {
+    "id": "k_22985",
+    "literal": "姉",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Elder sister"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あね",
+          "romaji": "ane"
+        },
+        {
+          "kana": "はは",
+          "romaji": "haha"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 117,
+    "globalNumberStr": "#0117",
+    "categoryIndex": 11,
+    "categoryNumberStr": "03.11",
+    "frequencyRank": 1473
+  },
+  {
+    "id": "k_22969",
+    "literal": "妹",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Younger sister"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "まい",
+          "romaji": "mai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "いもうと",
+          "romaji": "imouto"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 118,
+    "globalNumberStr": "#0118",
+    "categoryIndex": 12,
+    "categoryNumberStr": "03.12",
+    "frequencyRank": 1446
+  },
+  {
+    "id": "k_26063",
+    "literal": "族",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 11,
+    "meanings": [
+      "Tribe",
+      "Family"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ぞく",
+          "romaji": "zoku"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 119,
+    "globalNumberStr": "#0119",
+    "categoryIndex": 13,
+    "categoryNumberStr": "03.13",
+    "frequencyRank": 393
+  },
+  {
+    "id": "k_20027",
+    "literal": "主",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 5,
+    "meanings": [
+      "Lord",
+      "Chief",
+      "Master"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゅ",
+          "romaji": "shu"
+        },
+        {
+          "kana": "す",
+          "romaji": "su"
+        },
+        {
+          "kana": "しゅう",
+          "romaji": "shuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ぬし",
+          "romaji": "nushi"
+        },
+        {
+          "kana": "おも",
+          "romaji": "omo"
+        },
+        {
+          "kana": "あるじ",
+          "romaji": "aruji"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 120,
+    "globalNumberStr": "#0120",
+    "categoryIndex": 14,
+    "categoryNumberStr": "03.14",
+    "frequencyRank": 95
+  },
+  {
+    "id": "k_32773",
+    "literal": "者",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 8,
+    "meanings": [
+      "Someone",
+      "Person"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゃ",
+          "romaji": "sha"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "もの",
+          "romaji": "mono"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_03_people_body",
+    "categoryNumber": "03",
+    "categoryTitle": "People, Family & Anatomy",
+    "globalIndex": 121,
+    "globalNumberStr": "#0121",
+    "categoryIndex": 15,
+    "categoryNumberStr": "03.15",
+    "frequencyRank": 38
+  },
+  {
+    "id": "k_31435",
+    "literal": "立",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 5,
+    "meanings": [
+      "Stand up",
+      "Rise",
+      "Set up"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "りつ",
+          "romaji": "ritsu"
+        },
+        {
+          "kana": "りゅう",
+          "romaji": "ryuu"
+        },
+        {
+          "kana": "りっとる",
+          "romaji": "ritoru"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "た.つ",
+          "romaji": "ta.tsu"
+        },
+        {
+          "kana": "-た.つ",
+          "romaji": "-ta.tsu"
+        },
+        {
+          "kana": "た.ち-",
+          "romaji": "ta.chi-"
+        },
+        {
+          "kana": "た.てる",
+          "romaji": "ta.teru"
+        },
+        {
+          "kana": "-た.てる",
+          "romaji": "-ta.teru"
+        },
+        {
+          "kana": "た.て-",
+          "romaji": "ta.te-"
+        },
+        {
+          "kana": "たて-",
+          "romaji": "tate-"
+        },
+        {
+          "kana": "-た.て",
+          "romaji": "-ta.te"
+        },
+        {
+          "kana": "-だ.て",
+          "romaji": "-da.te"
+        },
+        {
+          "kana": "-だ.てる",
+          "romaji": "-da.teru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 122,
+    "globalNumberStr": "#0122",
+    "categoryIndex": 1,
+    "categoryNumberStr": "04.01",
+    "frequencyRank": 58
+  },
+  {
+    "id": "k_27490",
+    "literal": "止",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Stop",
+      "Halt"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "と.まる",
+          "romaji": "to.maru"
+        },
+        {
+          "kana": "-ど.まり",
+          "romaji": "-do.mari"
+        },
+        {
+          "kana": "と.める",
+          "romaji": "to.meru"
+        },
+        {
+          "kana": "-と.める",
+          "romaji": "-to.meru"
+        },
+        {
+          "kana": "-ど.め",
+          "romaji": "-do.me"
+        },
+        {
+          "kana": "とど.める",
+          "romaji": "todo.meru"
+        },
+        {
+          "kana": "とど.め",
+          "romaji": "todo.me"
+        },
+        {
+          "kana": "とど.まる",
+          "romaji": "todo.maru"
+        },
+        {
+          "kana": "や.める",
+          "romaji": "ya.meru"
+        },
+        {
+          "kana": "や.む",
+          "romaji": "ya.mu"
+        },
+        {
+          "kana": "-や.む",
+          "romaji": "-ya.mu"
+        },
+        {
+          "kana": "よ.す",
+          "romaji": "yo.su"
+        },
+        {
+          "kana": "-さ.す",
+          "romaji": "-sa.su"
+        },
+        {
+          "kana": "-さ.し",
+          "romaji": "-sa.shi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 123,
+    "globalNumberStr": "#0123",
+    "categoryIndex": 2,
+    "categoryNumberStr": "04.02",
+    "frequencyRank": 310
+  },
+  {
+    "id": "k_27497",
+    "literal": "歩",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Walk",
+      "Counter for steps"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ほ",
+          "romaji": "ho"
+        },
+        {
+          "kana": "ぶ",
+          "romaji": "bu"
+        },
+        {
+          "kana": "ふ",
+          "romaji": "fu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ある.く",
+          "romaji": "aru.ku"
+        },
+        {
+          "kana": "あゆ.む",
+          "romaji": "ayu.mu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 124,
+    "globalNumberStr": "#0124",
+    "categoryIndex": 3,
+    "categoryNumberStr": "04.03",
+    "frequencyRank": 554
+  },
+  {
+    "id": "k_36208",
+    "literal": "走",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Run"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "そう",
+          "romaji": "sou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "はし.る",
+          "romaji": "hashi.ru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 125,
+    "globalNumberStr": "#0125",
+    "categoryIndex": 4,
+    "categoryNumberStr": "04.04",
+    "frequencyRank": 626
+  },
+  {
+    "id": "k_36215",
+    "literal": "起",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 10,
+    "meanings": [
+      "Rouse",
+      "Wake up",
+      "Get up"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "き",
+          "romaji": "ki"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "お.きる",
+          "romaji": "o.kiru"
+        },
+        {
+          "kana": "お.こる",
+          "romaji": "o.koru"
+        },
+        {
+          "kana": "お.こす",
+          "romaji": "o.kosu"
+        },
+        {
+          "kana": "おこ.す",
+          "romaji": "oko.su"
+        },
+        {
+          "kana": "た.つ",
+          "romaji": "ta.tsu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 126,
+    "globalNumberStr": "#0126",
+    "categoryIndex": 5,
+    "categoryNumberStr": "04.05",
+    "frequencyRank": 374
+  },
+  {
+    "id": "k_24112",
+    "literal": "帰",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 10,
+    "meanings": [
+      "Homecoming",
+      "Arrive at",
+      "Lead to"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "き",
+          "romaji": "ki"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "かえ.る",
+          "romaji": "kae.ru"
+        },
+        {
+          "kana": "かえ.す",
+          "romaji": "kae.su"
+        },
+        {
+          "kana": "おく.る",
+          "romaji": "oku.ru"
+        },
+        {
+          "kana": "とつ.ぐ",
+          "romaji": "totsu.gu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 127,
+    "globalNumberStr": "#0127",
+    "categoryIndex": 6,
+    "categoryNumberStr": "04.06",
+    "frequencyRank": 504
+  },
+  {
+    "id": "k_36890",
+    "literal": "通",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 10,
+    "meanings": [
+      "Traffic",
+      "Pass through",
+      "Avenue"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "つう",
+          "romaji": "tsuu"
+        },
+        {
+          "kana": "つ",
+          "romaji": "tsu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "とお.る",
+          "romaji": "too.ru"
+        },
+        {
+          "kana": "とお.り",
+          "romaji": "too.ri"
+        },
+        {
+          "kana": "-とお.り",
+          "romaji": "-too.ri"
+        },
+        {
+          "kana": "-どお.り",
+          "romaji": "-doo.ri"
+        },
+        {
+          "kana": "とお.す",
+          "romaji": "too.su"
+        },
+        {
+          "kana": "とお.し",
+          "romaji": "too.shi"
+        },
+        {
+          "kana": "-どお.し",
+          "romaji": "-doo.shi"
+        },
+        {
+          "kana": "かよ.う",
+          "romaji": "kayo.u"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 128,
+    "globalNumberStr": "#0128",
+    "categoryIndex": 7,
+    "categoryNumberStr": "04.07",
+    "frequencyRank": 80
+  },
+  {
+    "id": "k_36939",
+    "literal": "運",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 12,
+    "meanings": [
+      "Carry",
+      "Luck",
+      "Destiny"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "うん",
+          "romaji": "un"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "はこ.ぶ",
+          "romaji": "hako.bu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 129,
+    "globalNumberStr": "#0129",
+    "categoryIndex": 8,
+    "categoryNumberStr": "04.08",
+    "frequencyRank": 255
+  },
+  {
+    "id": "k_36578",
+    "literal": "転",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 11,
+    "meanings": [
+      "Revolve",
+      "Turn around",
+      "Change"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "てん",
+          "romaji": "ten"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ころ.がる",
+          "romaji": "koro.garu"
+        },
+        {
+          "kana": "ころ.げる",
+          "romaji": "koro.geru"
+        },
+        {
+          "kana": "ころ.がす",
+          "romaji": "koro.gasu"
+        },
+        {
+          "kana": "ころ.ぶ",
+          "romaji": "koro.bu"
+        },
+        {
+          "kana": "まろ.ぶ",
+          "romaji": "maro.bu"
+        },
+        {
+          "kana": "うたた",
+          "romaji": "utata"
+        },
+        {
+          "kana": "うつ.る",
+          "romaji": "utsu.ru"
+        },
+        {
+          "kana": "くる.めく",
+          "romaji": "kuru.meku"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 130,
+    "globalNumberStr": "#0130",
+    "categoryIndex": 9,
+    "categoryNumberStr": "04.09",
+    "frequencyRank": 327
+  },
+  {
+    "id": "k_24453",
+    "literal": "待",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Wait",
+      "Depend on"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "たい",
+          "romaji": "tai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ま.つ",
+          "romaji": "ma.tsu"
+        },
+        {
+          "kana": "-ま.ち",
+          "romaji": "-ma.chi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 131,
+    "globalNumberStr": "#0131",
+    "categoryIndex": 10,
+    "categoryNumberStr": "04.10",
+    "frequencyRank": 391
+  },
+  {
+    "id": "k_25345",
+    "literal": "持",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Hold",
+      "Have"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "じ",
+          "romaji": "ji"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "も.つ",
+          "romaji": "mo.tsu"
+        },
+        {
+          "kana": "-も.ち",
+          "romaji": "-mo.chi"
+        },
+        {
+          "kana": "も.てる",
+          "romaji": "mo.teru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 132,
+    "globalNumberStr": "#0132",
+    "categoryIndex": 11,
+    "categoryNumberStr": "04.11",
+    "frequencyRank": 119
+  },
+  {
+    "id": "k_38283",
+    "literal": "開",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 12,
+    "meanings": [
+      "Open",
+      "Unfold",
+      "Unseal"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "かい",
+          "romaji": "kai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ひら.く",
+          "romaji": "hira.ku"
+        },
+        {
+          "kana": "ひら.き",
+          "romaji": "hira.ki"
+        },
+        {
+          "kana": "-びら.き",
+          "romaji": "-bira.ki"
+        },
+        {
+          "kana": "ひら.ける",
+          "romaji": "hira.keru"
+        },
+        {
+          "kana": "あ.く",
+          "romaji": "a.ku"
+        },
+        {
+          "kana": "あ.ける",
+          "romaji": "a.keru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 133,
+    "globalNumberStr": "#0133",
+    "categoryIndex": 12,
+    "categoryNumberStr": "04.12",
+    "frequencyRank": 59
+  },
+  {
+    "id": "k_36865",
+    "literal": "送",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Escort",
+      "Send"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "そう",
+          "romaji": "sou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おく.る",
+          "romaji": "oku.ru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 134,
+    "globalNumberStr": "#0134",
+    "categoryIndex": 13,
+    "categoryNumberStr": "04.13",
+    "frequencyRank": 311
+  },
+  {
+    "id": "k_24613",
+    "literal": "急",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Hurry",
+      "Emergency",
+      "Sudden"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "きゅう",
+          "romaji": "kyuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "いそ.ぐ",
+          "romaji": "iso.gu"
+        },
+        {
+          "kana": "いそ.ぎ",
+          "romaji": "iso.gi"
+        },
+        {
+          "kana": "せ.く",
+          "romaji": "se.ku"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 135,
+    "globalNumberStr": "#0135",
+    "categoryIndex": 14,
+    "categoryNumberStr": "04.14",
+    "frequencyRank": 309
+  },
+  {
+    "id": "k_21205",
+    "literal": "動",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 11,
+    "meanings": [
+      "Move",
+      "Motion",
+      "Change"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "どう",
+          "romaji": "dou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "うご.く",
+          "romaji": "ugo.ku"
+        },
+        {
+          "kana": "うご.かす",
+          "romaji": "ugo.kasu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 136,
+    "globalNumberStr": "#0136",
+    "categoryIndex": 15,
+    "categoryNumberStr": "04.15",
+    "frequencyRank": 73
+  },
+  {
+    "id": "k_26053",
+    "literal": "旅",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 10,
+    "meanings": [
+      "Trip",
+      "Travel"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "りょ",
+          "romaji": "ryo"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "たび",
+          "romaji": "tabi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 137,
+    "globalNumberStr": "#0137",
+    "categoryIndex": 16,
+    "categoryNumberStr": "04.16",
+    "frequencyRank": 783
+  },
+  {
+    "id": "k_36947",
+    "literal": "道",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 12,
+    "meanings": [
+      "Road-way",
+      "Street",
+      "District"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "どう",
+          "romaji": "dou"
+        },
+        {
+          "kana": "とう",
+          "romaji": "tou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "みち",
+          "romaji": "michi"
+        },
+        {
+          "kana": "いう",
+          "romaji": "iu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 138,
+    "globalNumberStr": "#0138",
+    "categoryIndex": 17,
+    "categoryNumberStr": "04.17",
+    "frequencyRank": 207
+  },
+  {
+    "id": "k_30528",
+    "literal": "着",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 12,
+    "meanings": [
+      "Don",
+      "Arrive",
+      "Wear"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ちゃく",
+          "romaji": "chaku"
+        },
+        {
+          "kana": "じゃく",
+          "romaji": "jaku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "き.る",
+          "romaji": "ki.ru"
+        },
+        {
+          "kana": "-ぎ",
+          "romaji": "-gi"
+        },
+        {
+          "kana": "き.せる",
+          "romaji": "ki.seru"
+        },
+        {
+          "kana": "-き.せ",
+          "romaji": "-ki.se"
+        },
+        {
+          "kana": "つ.く",
+          "romaji": "tsu.ku"
+        },
+        {
+          "kana": "つ.ける",
+          "romaji": "tsu.keru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 139,
+    "globalNumberStr": "#0139",
+    "categoryIndex": 18,
+    "categoryNumberStr": "04.18",
+    "frequencyRank": 376
+  },
+  {
+    "id": "k_38598",
+    "literal": "集",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 12,
+    "meanings": [
+      "Gather",
+      "Meet",
+      "Congregate"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゅう",
+          "romaji": "shuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あつ.まる",
+          "romaji": "atsu.maru"
+        },
+        {
+          "kana": "あつ.める",
+          "romaji": "atsu.meru"
+        },
+        {
+          "kana": "つど.う",
+          "romaji": "tsudo.u"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_04_action_movement",
+    "categoryNumber": "04",
+    "categoryTitle": "Action, Movement & Travel",
+    "globalIndex": 140,
+    "globalNumberStr": "#0140",
+    "categoryIndex": 19,
+    "categoryNumberStr": "04.19",
+    "frequencyRank": 210
+  },
+  {
+    "id": "k_23478",
+    "literal": "家",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 10,
+    "meanings": [
+      "House",
+      "Home",
+      "Family"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "か",
+          "romaji": "ka"
+        },
+        {
+          "kana": "け",
+          "romaji": "ke"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "いえ",
+          "romaji": "ie"
+        },
+        {
+          "kana": "や",
+          "romaji": "ya"
+        },
+        {
+          "kana": "うち",
+          "romaji": "uchi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 141,
+    "globalNumberStr": "#0141",
+    "categoryIndex": 1,
+    "categoryNumberStr": "05.01",
+    "frequencyRank": 133
+  },
+  {
+    "id": "k_23460",
+    "literal": "室",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Room",
+      "Apartment",
+      "Chamber"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しつ",
+          "romaji": "shitsu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "むろ",
+          "romaji": "muro"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 142,
+    "globalNumberStr": "#0142",
+    "categoryIndex": 2,
+    "categoryNumberStr": "05.02",
+    "frequencyRank": 550
+  },
+  {
+    "id": "k_23627",
+    "literal": "屋",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Roof",
+      "House",
+      "Shop"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "おく",
+          "romaji": "oku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "や",
+          "romaji": "ya"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 143,
+    "globalNumberStr": "#0143",
+    "categoryIndex": 3,
+    "categoryNumberStr": "05.03",
+    "frequencyRank": 616
+  },
+  {
+    "id": "k_22530",
+    "literal": "堂",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 11,
+    "meanings": [
+      "Public chamber",
+      "Hall"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "どう",
+          "romaji": "dou"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 144,
+    "globalNumberStr": "#0144",
+    "categoryIndex": 4,
+    "categoryNumberStr": "05.04",
+    "frequencyRank": 1010
+  },
+  {
+    "id": "k_24215",
+    "literal": "店",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Store",
+      "Shop"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "てん",
+          "romaji": "ten"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "みせ",
+          "romaji": "mise"
+        },
+        {
+          "kana": "たな",
+          "romaji": "tana"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 145,
+    "globalNumberStr": "#0145",
+    "categoryIndex": 5,
+    "categoryNumberStr": "05.05",
+    "frequencyRank": 378
+  },
+  {
+    "id": "k_30010",
+    "literal": "町",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 7,
+    "meanings": [
+      "Town",
+      "Village",
+      "Block"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ちょう",
+          "romaji": "chou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "まち",
+          "romaji": "machi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 146,
+    "globalNumberStr": "#0146",
+    "categoryIndex": 6,
+    "categoryNumberStr": "05.06",
+    "frequencyRank": 292
+  },
+  {
+    "id": "k_32905",
+    "literal": "肉",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 6,
+    "meanings": [
+      "Meat"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "にく",
+          "romaji": "niku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "しし",
+          "romaji": "shishi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 147,
+    "globalNumberStr": "#0147",
+    "categoryIndex": 7,
+    "categoryNumberStr": "05.07",
+    "frequencyRank": 986
+  },
+  {
+    "id": "k_33590",
+    "literal": "茶",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Tea"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ちゃ",
+          "romaji": "cha"
+        },
+        {
+          "kana": "さ",
+          "romaji": "sa"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 148,
+    "globalNumberStr": "#0148",
+    "categoryIndex": 8,
+    "categoryNumberStr": "05.08",
+    "frequencyRank": 1116
+  },
+  {
+    "id": "k_39151",
+    "literal": "飯",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 12,
+    "meanings": [
+      "Meal",
+      "Boiled rice"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "はん",
+          "romaji": "han"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "めし",
+          "romaji": "meshi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 149,
+    "globalNumberStr": "#0149",
+    "categoryIndex": 9,
+    "categoryNumberStr": "05.09",
+    "frequencyRank": 1046
+  },
+  {
+    "id": "k_39154",
+    "literal": "飲",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 12,
+    "meanings": [
+      "Drink",
+      "Smoke",
+      "Take"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "いん",
+          "romaji": "in"
+        },
+        {
+          "kana": "おん",
+          "romaji": "on"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "の.む",
+          "romaji": "no.mu"
+        },
+        {
+          "kana": "-の.み",
+          "romaji": "-no.mi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 150,
+    "globalNumberStr": "#0150",
+    "categoryIndex": 10,
+    "categoryNumberStr": "05.10",
+    "frequencyRank": 969
+  },
+  {
+    "id": "k_26381",
+    "literal": "服",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 8,
+    "meanings": [
+      "Clothing",
+      "Admit",
+      "Obey"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ふく",
+          "romaji": "fuku"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 151,
+    "globalNumberStr": "#0151",
+    "categoryIndex": 11,
+    "categoryNumberStr": "05.11",
+    "frequencyRank": 873
+  },
+  {
+    "id": "k_27915",
+    "literal": "洋",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Ocean",
+      "Sea",
+      "Foreign"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "よう",
+          "romaji": "you"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_05_life_home_food",
+    "categoryNumber": "05",
+    "categoryTitle": "Living, Food, Clothing & Home",
+    "globalIndex": 152,
+    "globalNumberStr": "#0152",
+    "categoryIndex": 12,
+    "categoryNumberStr": "05.12",
+    "frequencyRank": 763
+  },
+  {
+    "id": "k_35328",
+    "literal": "言",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Say",
+      "Word"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "げん",
+          "romaji": "gen"
+        },
+        {
+          "kana": "ごん",
+          "romaji": "gon"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "い.う",
+          "romaji": "i.u"
+        },
+        {
+          "kana": "こと",
+          "romaji": "koto"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_06_communication_mind",
+    "categoryNumber": "06",
+    "categoryTitle": "Communication, Heart & Mind",
+    "globalIndex": 153,
+    "globalNumberStr": "#0153",
+    "categoryIndex": 1,
+    "categoryNumberStr": "06.01",
+    "frequencyRank": 83
+  },
+  {
+    "id": "k_24605",
+    "literal": "思",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Think"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おも.う",
+          "romaji": "omo.u"
+        },
+        {
+          "kana": "おもえら.く",
+          "romaji": "omoera.ku"
+        },
+        {
+          "kana": "おぼ.す",
+          "romaji": "obo.su"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_06_communication_mind",
+    "categoryNumber": "06",
+    "categoryTitle": "Communication, Heart & Mind",
+    "globalIndex": 154,
+    "globalNumberStr": "#0154",
+    "categoryIndex": 2,
+    "categoryNumberStr": "06.02",
+    "frequencyRank": 132
+  },
+  {
+    "id": "k_30693",
+    "literal": "知",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Know",
+      "Wisdom"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ち",
+          "romaji": "chi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "し.る",
+          "romaji": "shi.ru"
+        },
+        {
+          "kana": "し.らせる",
+          "romaji": "shi.raseru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_06_communication_mind",
+    "categoryNumber": "06",
+    "categoryTitle": "Communication, Heart & Mind",
+    "globalIndex": 155,
+    "globalNumberStr": "#0155",
+    "categoryIndex": 3,
+    "categoryNumberStr": "06.03",
+    "frequencyRank": 205
+  },
+  {
+    "id": "k_32771",
+    "literal": "考",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 6,
+    "meanings": [
+      "Consider",
+      "Think over"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "こう",
+          "romaji": "kou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "かんが.える",
+          "romaji": "kanga.eru"
+        },
+        {
+          "kana": "かんが.え",
+          "romaji": "kanga.e"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_06_communication_mind",
+    "categoryNumber": "06",
+    "categoryTitle": "Communication, Heart & Mind",
+    "globalIndex": 156,
+    "globalNumberStr": "#0156",
+    "categoryIndex": 4,
+    "categoryNumberStr": "06.04",
+    "frequencyRank": 196
+  },
+  {
+    "id": "k_24847",
+    "literal": "意",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 13,
+    "meanings": [
+      "Idea",
+      "Mind",
+      "Heart"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "い",
+          "romaji": "i"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_06_communication_mind",
+    "categoryNumber": "06",
+    "categoryTitle": "Communication, Heart & Mind",
+    "globalIndex": 157,
+    "globalNumberStr": "#0157",
+    "categoryIndex": 5,
+    "categoryNumberStr": "06.05",
+    "frequencyRank": 99
+  },
+  {
+    "id": "k_21619",
+    "literal": "味",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 8,
+    "meanings": [
+      "Flavor",
+      "Taste"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "み",
+          "romaji": "mi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あじ",
+          "romaji": "aji"
+        },
+        {
+          "kana": "あじ.わう",
+          "romaji": "aji.wau"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_06_communication_mind",
+    "categoryNumber": "06",
+    "categoryTitle": "Communication, Heart & Mind",
+    "globalIndex": 158,
+    "globalNumberStr": "#0158",
+    "categoryIndex": 6,
+    "categoryNumberStr": "06.06",
+    "frequencyRank": 442
+  },
+  {
+    "id": "k_21839",
+    "literal": "問",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 11,
+    "meanings": [
+      "Question",
+      "Ask",
+      "Problem"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "もん",
+          "romaji": "mon"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "と.う",
+          "romaji": "to.u"
+        },
+        {
+          "kana": "と.い",
+          "romaji": "to.i"
+        },
+        {
+          "kana": "とん",
+          "romaji": "ton"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_06_communication_mind",
+    "categoryNumber": "06",
+    "categoryTitle": "Communication, Heart & Mind",
+    "globalIndex": 159,
+    "globalNumberStr": "#0159",
+    "categoryIndex": 7,
+    "categoryNumberStr": "06.07",
+    "frequencyRank": 64
+  },
+  {
+    "id": "k_31572",
+    "literal": "答",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 12,
+    "meanings": [
+      "Solution",
+      "Answer"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "とう",
+          "romaji": "tou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "こた.える",
+          "romaji": "kota.eru"
+        },
+        {
+          "kana": "こた.え",
+          "romaji": "kota.e"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_06_communication_mind",
+    "categoryNumber": "06",
+    "categoryTitle": "Communication, Heart & Mind",
+    "globalIndex": 160,
+    "globalNumberStr": "#0160",
+    "categoryIndex": 8,
+    "categoryNumberStr": "06.08",
+    "frequencyRank": 486
+  },
+  {
+    "id": "k_25991",
+    "literal": "文",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 4,
+    "meanings": [
+      "Sentence",
+      "Literature",
+      "Style"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ぶん",
+          "romaji": "bun"
+        },
+        {
+          "kana": "もん",
+          "romaji": "mon"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ふみ",
+          "romaji": "fumi"
+        },
+        {
+          "kana": "あや",
+          "romaji": "aya"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 161,
+    "globalNumberStr": "#0161",
+    "categoryIndex": 1,
+    "categoryNumberStr": "07.01",
+    "frequencyRank": 190
+  },
+  {
+    "id": "k_23383",
+    "literal": "字",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 6,
+    "meanings": [
+      "Character",
+      "Letter",
+      "Word"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "じ",
+          "romaji": "ji"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あざ",
+          "romaji": "aza"
+        },
+        {
+          "kana": "あざな",
+          "romaji": "azana"
+        },
+        {
+          "kana": "-な",
+          "romaji": "-na"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 162,
+    "globalNumberStr": "#0162",
+    "categoryIndex": 2,
+    "categoryNumberStr": "07.02",
+    "frequencyRank": 485
+  },
+  {
+    "id": "k_38899",
+    "literal": "音",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 9,
+    "meanings": [
+      "Sound",
+      "Noise"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "おん",
+          "romaji": "on"
+        },
+        {
+          "kana": "いん",
+          "romaji": "in"
+        },
+        {
+          "kana": "-のん",
+          "romaji": "-non"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おと",
+          "romaji": "oto"
+        },
+        {
+          "kana": "ね",
+          "romaji": "ne"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 163,
+    "globalNumberStr": "#0163",
+    "categoryIndex": 3,
+    "categoryNumberStr": "07.03",
+    "frequencyRank": 491
+  },
+  {
+    "id": "k_27005",
+    "literal": "楽",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 13,
+    "meanings": [
+      "Music",
+      "Comfort",
+      "Ease"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "がく",
+          "romaji": "gaku"
+        },
+        {
+          "kana": "らく",
+          "romaji": "raku"
+        },
+        {
+          "kana": "ごう",
+          "romaji": "gou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "たの.しい",
+          "romaji": "tano.shii"
+        },
+        {
+          "kana": "たの.しむ",
+          "romaji": "tano.shimu"
+        },
+        {
+          "kana": "この.む",
+          "romaji": "kono.mu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 164,
+    "globalNumberStr": "#0164",
+    "categoryIndex": 4,
+    "categoryNumberStr": "07.04",
+    "frequencyRank": 373
+  },
+  {
+    "id": "k_27468",
+    "literal": "歌",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 14,
+    "meanings": [
+      "Song",
+      "Sing"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "か",
+          "romaji": "ka"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "うた",
+          "romaji": "uta"
+        },
+        {
+          "kana": "うた.う",
+          "romaji": "uta.u"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 165,
+    "globalNumberStr": "#0165",
+    "categoryIndex": 5,
+    "categoryNumberStr": "07.05",
+    "frequencyRank": 519
+  },
+  {
+    "id": "k_30011",
+    "literal": "画",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Brush-stroke",
+      "Picture"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "が",
+          "romaji": "ga"
+        },
+        {
+          "kana": "かく",
+          "romaji": "kaku"
+        },
+        {
+          "kana": "え",
+          "romaji": "e"
+        },
+        {
+          "kana": "かい",
+          "romaji": "kai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "えが.く",
+          "romaji": "ega.ku"
+        },
+        {
+          "kana": "かく.する",
+          "romaji": "kaku.suru"
+        },
+        {
+          "kana": "かぎ.る",
+          "romaji": "kagi.ru"
+        },
+        {
+          "kana": "はかりごと",
+          "romaji": "hakarigoto"
+        },
+        {
+          "kana": "はか.る",
+          "romaji": "haka.ru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 166,
+    "globalNumberStr": "#0166",
+    "categoryIndex": 6,
+    "categoryNumberStr": "07.06",
+    "frequencyRank": 199
+  },
+  {
+    "id": "k_26144",
+    "literal": "映",
+    "jlpt": "N4",
+    "grade": 6,
+    "strokeCount": 9,
+    "meanings": [
+      "Reflect",
+      "Reflection",
+      "Projection"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "えい",
+          "romaji": "ei"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "うつ.る",
+          "romaji": "utsu.ru"
+        },
+        {
+          "kana": "うつ.す",
+          "romaji": "utsu.su"
+        },
+        {
+          "kana": "は.える",
+          "romaji": "ha.eru"
+        },
+        {
+          "kana": "-ば.え",
+          "romaji": "-ba.e"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 167,
+    "globalNumberStr": "#0167",
+    "categoryIndex": 7,
+    "categoryNumberStr": "07.07",
+    "frequencyRank": 404
+  },
+  {
+    "id": "k_20889",
+    "literal": "写",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 5,
+    "meanings": [
+      "Copy",
+      "Be photographed",
+      "Describe"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゃ",
+          "romaji": "sha"
+        },
+        {
+          "kana": "じゃ",
+          "romaji": "ja"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "うつ.す",
+          "romaji": "utsu.su"
+        },
+        {
+          "kana": "うつ.る",
+          "romaji": "utsu.ru"
+        },
+        {
+          "kana": "うつ-",
+          "romaji": "utsu-"
+        },
+        {
+          "kana": "うつ.し",
+          "romaji": "utsu.shi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 168,
+    "globalNumberStr": "#0168",
+    "categoryIndex": 8,
+    "categoryNumberStr": "07.08",
+    "frequencyRank": 453
+  },
+  {
+    "id": "k_30740",
+    "literal": "研",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Polish",
+      "Study of",
+      "Sharpen"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "けん",
+          "romaji": "ken"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "と.ぐ",
+          "romaji": "to.gu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 169,
+    "globalNumberStr": "#0169",
+    "categoryIndex": 9,
+    "categoryNumberStr": "07.09",
+    "frequencyRank": 336
+  },
+  {
+    "id": "k_31350",
+    "literal": "究",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 7,
+    "meanings": [
+      "Research",
+      "Study"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "きゅう",
+          "romaji": "kyuu"
+        },
+        {
+          "kana": "く",
+          "romaji": "ku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "きわ.める",
+          "romaji": "kiwa.meru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 170,
+    "globalNumberStr": "#0170",
+    "categoryIndex": 10,
+    "categoryNumberStr": "07.10",
+    "frequencyRank": 368
+  },
+  {
+    "id": "k_32722",
+    "literal": "習",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 11,
+    "meanings": [
+      "Learn"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゅう",
+          "romaji": "shuu"
+        },
+        {
+          "kana": "じゅ",
+          "romaji": "ju"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "なら.う",
+          "romaji": "nara.u"
+        },
+        {
+          "kana": "なら.い",
+          "romaji": "nara.i"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 171,
+    "globalNumberStr": "#0171",
+    "categoryIndex": 11,
+    "categoryNumberStr": "07.11",
+    "frequencyRank": 706
+  },
+  {
+    "id": "k_21193",
+    "literal": "勉",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 10,
+    "meanings": [
+      "Exertion",
+      "Endeavour",
+      "Encourage"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "べん",
+          "romaji": "ben"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "つと.める",
+          "romaji": "tsuto.meru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 172,
+    "globalNumberStr": "#0172",
+    "categoryIndex": 12,
+    "categoryNumberStr": "07.12",
+    "frequencyRank": 1066
+  },
+  {
+    "id": "k_24375",
+    "literal": "強",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 11,
+    "meanings": [
+      "Strong"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "きょう",
+          "romaji": "kyou"
+        },
+        {
+          "kana": "ごう",
+          "romaji": "gou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "つよ.い",
+          "romaji": "tsuyo.i"
+        },
+        {
+          "kana": "つよ.まる",
+          "romaji": "tsuyo.maru"
+        },
+        {
+          "kana": "つよ.める",
+          "romaji": "tsuyo.meru"
+        },
+        {
+          "kana": "し.いる",
+          "romaji": "shi.iru"
+        },
+        {
+          "kana": "こわ.い",
+          "romaji": "kowa.i"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 173,
+    "globalNumberStr": "#0173",
+    "categoryIndex": 13,
+    "categoryNumberStr": "07.13",
+    "frequencyRank": 112
+  },
+  {
+    "id": "k_25945",
+    "literal": "教",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 11,
+    "meanings": [
+      "Teach",
+      "Faith",
+      "Doctrine"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "きょう",
+          "romaji": "kyou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おし.える",
+          "romaji": "oshi.eru"
+        },
+        {
+          "kana": "おそ.わる",
+          "romaji": "oso.waru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 174,
+    "globalNumberStr": "#0174",
+    "categoryIndex": 14,
+    "categoryNumberStr": "07.14",
+    "frequencyRank": 166
+  },
+  {
+    "id": "k_28450",
+    "literal": "漢",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 13,
+    "meanings": [
+      "Sino-",
+      "China"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "かん",
+          "romaji": "kan"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 175,
+    "globalNumberStr": "#0175",
+    "categoryIndex": 15,
+    "categoryNumberStr": "07.15",
+    "frequencyRank": 1487
+  },
+  {
+    "id": "k_38988",
+    "literal": "題",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 18,
+    "meanings": [
+      "Topic",
+      "Subject"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "だい",
+          "romaji": "dai"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 176,
+    "globalNumberStr": "#0176",
+    "categoryIndex": 16,
+    "categoryNumberStr": "07.16",
+    "frequencyRank": 96
+  },
+  {
+    "id": "k_35430",
+    "literal": "試",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 13,
+    "meanings": [
+      "Test",
+      "Try",
+      "Attempt"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "こころ.みる",
+          "romaji": "kokoro.miru"
+        },
+        {
+          "kana": "ため.す",
+          "romaji": "tame.su"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 177,
+    "globalNumberStr": "#0177",
+    "categoryIndex": 17,
+    "categoryNumberStr": "07.17",
+    "frequencyRank": 392
+  },
+  {
+    "id": "k_39443",
+    "literal": "験",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 18,
+    "meanings": [
+      "Verification",
+      "Effect",
+      "Testing"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "けん",
+          "romaji": "ken"
+        },
+        {
+          "kana": "げん",
+          "romaji": "gen"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あかし",
+          "romaji": "akashi"
+        },
+        {
+          "kana": "しるし",
+          "romaji": "shirushi"
+        },
+        {
+          "kana": "ため.す",
+          "romaji": "tame.su"
+        },
+        {
+          "kana": "ためし",
+          "romaji": "tameshi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 178,
+    "globalNumberStr": "#0178",
+    "categoryIndex": 18,
+    "categoryNumberStr": "07.18",
+    "frequencyRank": 410
+  },
+  {
+    "id": "k_36074",
+    "literal": "質",
+    "jlpt": "N4",
+    "grade": 5,
+    "strokeCount": 15,
+    "meanings": [
+      "Substance",
+      "Quality",
+      "Matter"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しつ",
+          "romaji": "shitsu"
+        },
+        {
+          "kana": "しち",
+          "romaji": "shichi"
+        },
+        {
+          "kana": "ち",
+          "romaji": "chi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "たち",
+          "romaji": "tachi"
+        },
+        {
+          "kana": "ただ.す",
+          "romaji": "tada.su"
+        },
+        {
+          "kana": "もと",
+          "romaji": "moto"
+        },
+        {
+          "kana": "わりふ",
+          "romaji": "warifu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 179,
+    "globalNumberStr": "#0179",
+    "categoryIndex": 19,
+    "categoryNumberStr": "07.19",
+    "frequencyRank": 389
+  },
+  {
+    "id": "k_33521",
+    "literal": "英",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 8,
+    "meanings": [
+      "England",
+      "English",
+      "Hero"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "えい",
+          "romaji": "ei"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "はなぶさ",
+          "romaji": "hanabusa"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 180,
+    "globalNumberStr": "#0180",
+    "categoryIndex": 20,
+    "categoryNumberStr": "07.20",
+    "frequencyRank": 430
+  },
+  {
+    "id": "k_22259",
+    "literal": "図",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Map",
+      "Drawing",
+      "Plan"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ず",
+          "romaji": "zu"
+        },
+        {
+          "kana": "と",
+          "romaji": "to"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "え",
+          "romaji": "e"
+        },
+        {
+          "kana": "はか.る",
+          "romaji": "haka.ru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 181,
+    "globalNumberStr": "#0181",
+    "categoryIndex": 21,
+    "categoryNumberStr": "07.21",
+    "frequencyRank": 539
+  },
+  {
+    "id": "k_20250",
+    "literal": "会",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 6,
+    "meanings": [
+      "Meeting",
+      "Meet",
+      "Party"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "かい",
+          "romaji": "kai"
+        },
+        {
+          "kana": "え",
+          "romaji": "e"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あ.う",
+          "romaji": "a.u"
+        },
+        {
+          "kana": "あ.わせる",
+          "romaji": "a.waseru"
+        },
+        {
+          "kana": "あつ.まる",
+          "romaji": "atsu.maru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 182,
+    "globalNumberStr": "#0182",
+    "categoryIndex": 1,
+    "categoryNumberStr": "08.01",
+    "frequencyRank": 4
+  },
+  {
+    "id": "k_31038",
+    "literal": "社",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Company",
+      "Firm",
+      "Office"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゃ",
+          "romaji": "sha"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "やしろ",
+          "romaji": "yashiro"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 183,
+    "globalNumberStr": "#0183",
+    "categoryIndex": 2,
+    "categoryNumberStr": "08.02",
+    "frequencyRank": 21
+  },
+  {
+    "id": "k_21729",
+    "literal": "員",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 10,
+    "meanings": [
+      "Employee",
+      "Member",
+      "Number"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "いん",
+          "romaji": "in"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 184,
+    "globalNumberStr": "#0184",
+    "categoryIndex": 3,
+    "categoryNumberStr": "08.03",
+    "frequencyRank": 54
+  },
+  {
+    "id": "k_20181",
+    "literal": "仕",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 5,
+    "meanings": [
+      "Attend",
+      "Doing",
+      "Official"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        },
+        {
+          "kana": "じ",
+          "romaji": "ji"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "つか.える",
+          "romaji": "tsuka.eru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 185,
+    "globalNumberStr": "#0185",
+    "categoryIndex": 4,
+    "categoryNumberStr": "08.04",
+    "frequencyRank": 439
+  },
+  {
+    "id": "k_20107",
+    "literal": "事",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 8,
+    "meanings": [
+      "Matter",
+      "Thing",
+      "Fact"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "じ",
+          "romaji": "ji"
+        },
+        {
+          "kana": "ず",
+          "romaji": "zu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "こと",
+          "romaji": "koto"
+        },
+        {
+          "kana": "つか.う",
+          "romaji": "tsuka.u"
+        },
+        {
+          "kana": "つか.える",
+          "romaji": "tsuka.eru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 186,
+    "globalNumberStr": "#0186",
+    "categoryIndex": 5,
+    "categoryNumberStr": "08.05",
+    "frequencyRank": 18
+  },
+  {
+    "id": "k_26989",
+    "literal": "業",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 13,
+    "meanings": [
+      "Business",
+      "Vocation",
+      "Arts"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ぎょう",
+          "romaji": "gyou"
+        },
+        {
+          "kana": "ごう",
+          "romaji": "gou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "わざ",
+          "romaji": "waza"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 187,
+    "globalNumberStr": "#0187",
+    "categoryIndex": 6,
+    "categoryNumberStr": "08.06",
+    "frequencyRank": 43
+  },
+  {
+    "id": "k_24037",
+    "literal": "工",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 3,
+    "meanings": [
+      "Craft",
+      "Construction",
+      "Katakana e radical (no. 48)"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "こう",
+          "romaji": "kou"
+        },
+        {
+          "kana": "く",
+          "romaji": "ku"
+        },
+        {
+          "kana": "ぐ",
+          "romaji": "gu"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 188,
+    "globalNumberStr": "#0188",
+    "categoryIndex": 7,
+    "categoryNumberStr": "08.07",
+    "frequencyRank": 299
+  },
+  {
+    "id": "k_20140",
+    "literal": "京",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Capital",
+      "10**16"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "きょう",
+          "romaji": "kyou"
+        },
+        {
+          "kana": "けい",
+          "romaji": "kei"
+        },
+        {
+          "kana": "きん",
+          "romaji": "kin"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "みやこ",
+          "romaji": "miyako"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 189,
+    "globalNumberStr": "#0189",
+    "categoryIndex": 8,
+    "categoryNumberStr": "08.08",
+    "frequencyRank": 74
+  },
+  {
+    "id": "k_39208",
+    "literal": "館",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 16,
+    "meanings": [
+      "Building",
+      "Mansion",
+      "Large building"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "かん",
+          "romaji": "kan"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "やかた",
+          "romaji": "yakata"
+        },
+        {
+          "kana": "たて",
+          "romaji": "tate"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 190,
+    "globalNumberStr": "#0190",
+    "categoryIndex": 9,
+    "categoryNumberStr": "08.09",
+    "frequencyRank": 613
+  },
+  {
+    "id": "k_39365",
+    "literal": "駅",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 14,
+    "meanings": [
+      "Station"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "えき",
+          "romaji": "eki"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 191,
+    "globalNumberStr": "#0191",
+    "categoryIndex": 10,
+    "categoryNumberStr": "08.10",
+    "frequencyRank": 724
+  },
+  {
+    "id": "k_37504",
+    "literal": "銀",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 14,
+    "meanings": [
+      "Silver"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ぎん",
+          "romaji": "gin"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "しろがね",
+          "romaji": "shirogane"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 192,
+    "globalNumberStr": "#0192",
+    "categoryIndex": 11,
+    "categoryNumberStr": "08.11",
+    "frequencyRank": 395
+  },
+  {
+    "id": "k_38498",
+    "literal": "院",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 10,
+    "meanings": [
+      "Inst.",
+      "Institution",
+      "Temple"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "いん",
+          "romaji": "in"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 193,
+    "globalNumberStr": "#0193",
+    "categoryIndex": 12,
+    "categoryNumberStr": "08.12",
+    "frequencyRank": 150
+  },
+  {
+    "id": "k_21307",
+    "literal": "医",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 7,
+    "meanings": [
+      "Doctor",
+      "Medicine"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "い",
+          "romaji": "i"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "い.やす",
+          "romaji": "i.yasu"
+        },
+        {
+          "kana": "い.する",
+          "romaji": "i.suru"
+        },
+        {
+          "kana": "くすし",
+          "romaji": "kusushi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 194,
+    "globalNumberStr": "#0194",
+    "categoryIndex": 13,
+    "categoryNumberStr": "08.13",
+    "frequencyRank": 437
+  },
+  {
+    "id": "k_30149",
+    "literal": "病",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 10,
+    "meanings": [
+      "Ill",
+      "Sick"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "びょう",
+          "romaji": "byou"
+        },
+        {
+          "kana": "へい",
+          "romaji": "hei"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "や.む",
+          "romaji": "ya.mu"
+        },
+        {
+          "kana": "-や.み",
+          "romaji": "-ya.mi"
+        },
+        {
+          "kana": "やまい",
+          "romaji": "yamai"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 195,
+    "globalNumberStr": "#0195",
+    "categoryIndex": 14,
+    "categoryNumberStr": "08.14",
+    "frequencyRank": 384
+  },
+  {
+    "id": "k_20844",
+    "literal": "公",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Public",
+      "Prince",
+      "Official"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "こう",
+          "romaji": "kou"
+        },
+        {
+          "kana": "く",
+          "romaji": "ku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おおやけ",
+          "romaji": "ooyake"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 196,
+    "globalNumberStr": "#0196",
+    "categoryIndex": 15,
+    "categoryNumberStr": "08.15",
+    "frequencyRank": 118
+  },
+  {
+    "id": "k_20803",
+    "literal": "元",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Beginning",
+      "Former time",
+      "Origin"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "げん",
+          "romaji": "gen"
+        },
+        {
+          "kana": "がん",
+          "romaji": "gan"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "もと",
+          "romaji": "moto"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 197,
+    "globalNumberStr": "#0197",
+    "categoryIndex": 16,
+    "categoryNumberStr": "08.16",
+    "frequencyRank": 192
+  },
+  {
+    "id": "k_24314",
+    "literal": "建",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 9,
+    "meanings": [
+      "Build"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "けん",
+          "romaji": "ken"
+        },
+        {
+          "kana": "こん",
+          "romaji": "kon"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "た.てる",
+          "romaji": "ta.teru"
+        },
+        {
+          "kana": "た.て",
+          "romaji": "ta.te"
+        },
+        {
+          "kana": "-だ.て",
+          "romaji": "-da.te"
+        },
+        {
+          "kana": "た.つ",
+          "romaji": "ta.tsu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_08_society_work",
+    "categoryNumber": "08",
+    "categoryTitle": "Society, Work & Governance",
+    "globalIndex": 198,
+    "globalNumberStr": "#0198",
+    "categoryIndex": 17,
+    "categoryNumberStr": "08.17",
+    "frequencyRank": 300
+  },
+  {
+    "id": "k_22810",
+    "literal": "多",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 6,
+    "meanings": [
+      "Many",
+      "Frequent",
+      "Much"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "た",
+          "romaji": "ta"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おお.い",
+          "romaji": "oo.i"
+        },
+        {
+          "kana": "まさ.に",
+          "romaji": "masa.ni"
+        },
+        {
+          "kana": "まさ.る",
+          "romaji": "masa.ru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 199,
+    "globalNumberStr": "#0199",
+    "categoryIndex": 1,
+    "categoryNumberStr": "09.01",
+    "frequencyRank": 139
+  },
+  {
+    "id": "k_23569",
+    "literal": "少",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Few",
+      "Little"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しょう",
+          "romaji": "shou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "すく.ない",
+          "romaji": "suku.nai"
+        },
+        {
+          "kana": "すこ.し",
+          "romaji": "suko.shi"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 200,
+    "globalNumberStr": "#0200",
+    "categoryIndex": 2,
+    "categoryNumberStr": "09.02",
+    "frequencyRank": 287
+  },
+  {
+    "id": "k_24195",
+    "literal": "広",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 5,
+    "meanings": [
+      "Wide",
+      "Broad",
+      "Spacious"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "こう",
+          "romaji": "kou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ひろ.い",
+          "romaji": "hiro.i"
+        },
+        {
+          "kana": "ひろ.まる",
+          "romaji": "hiro.maru"
+        },
+        {
+          "kana": "ひろ.める",
+          "romaji": "hiro.meru"
+        },
+        {
+          "kana": "ひろ.がる",
+          "romaji": "hiro.garu"
+        },
+        {
+          "kana": "ひろ.げる",
+          "romaji": "hiro.geru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 201,
+    "globalNumberStr": "#0201",
+    "categoryIndex": 3,
+    "categoryNumberStr": "09.03",
+    "frequencyRank": 263
+  },
+  {
+    "id": "k_37325",
+    "literal": "重",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Heavy",
+      "Important",
+      "Esteem"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "じゅう",
+          "romaji": "juu"
+        },
+        {
+          "kana": "ちょう",
+          "romaji": "chou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "え",
+          "romaji": "e"
+        },
+        {
+          "kana": "おも.い",
+          "romaji": "omo.i"
+        },
+        {
+          "kana": "おも.り",
+          "romaji": "omo.ri"
+        },
+        {
+          "kana": "おも.なう",
+          "romaji": "omo.nau"
+        },
+        {
+          "kana": "かさ.ねる",
+          "romaji": "kasa.neru"
+        },
+        {
+          "kana": "かさ.なる",
+          "romaji": "kasa.naru"
+        },
+        {
+          "kana": "おも",
+          "romaji": "omo"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 202,
+    "globalNumberStr": "#0202",
+    "categoryIndex": 4,
+    "categoryNumberStr": "09.04",
+    "frequencyRank": 193
+  },
+  {
+    "id": "k_20999",
+    "literal": "切",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Cut",
+      "Cutoff",
+      "Be sharp"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "せつ",
+          "romaji": "setsu"
+        },
+        {
+          "kana": "さい",
+          "romaji": "sai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "き.る",
+          "romaji": "ki.ru"
+        },
+        {
+          "kana": "-き.る",
+          "romaji": "-ki.ru"
+        },
+        {
+          "kana": "き.り",
+          "romaji": "ki.ri"
+        },
+        {
+          "kana": "-き.り",
+          "romaji": "-ki.ri"
+        },
+        {
+          "kana": "-ぎ.り",
+          "romaji": "-gi.ri"
+        },
+        {
+          "kana": "き.れる",
+          "romaji": "ki.reru"
+        },
+        {
+          "kana": "-き.れる",
+          "romaji": "-ki.reru"
+        },
+        {
+          "kana": "き.れ",
+          "romaji": "ki.re"
+        },
+        {
+          "kana": "-き.れ",
+          "romaji": "-ki.re"
+        },
+        {
+          "kana": "-ぎ.れ",
+          "romaji": "-gi.re"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 203,
+    "globalNumberStr": "#0203",
+    "categoryIndex": 5,
+    "categoryNumberStr": "09.05",
+    "frequencyRank": 324
+  },
+  {
+    "id": "k_35336",
+    "literal": "計",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 9,
+    "meanings": [
+      "Plot",
+      "Plan",
+      "Scheme"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "けい",
+          "romaji": "kei"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "はか.る",
+          "romaji": "haka.ru"
+        },
+        {
+          "kana": "はか.らう",
+          "romaji": "haka.rau"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 204,
+    "globalNumberStr": "#0204",
+    "categoryIndex": 6,
+    "categoryNumberStr": "09.06",
+    "frequencyRank": 228
+  },
+  {
+    "id": "k_22770",
+    "literal": "売",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Sell"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ばい",
+          "romaji": "bai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "う.る",
+          "romaji": "u.ru"
+        },
+        {
+          "kana": "う.れる",
+          "romaji": "u.reru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 205,
+    "globalNumberStr": "#0205",
+    "categoryIndex": 7,
+    "categoryNumberStr": "09.07",
+    "frequencyRank": 202
+  },
+  {
+    "id": "k_36023",
+    "literal": "買",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 12,
+    "meanings": [
+      "Buy"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ばい",
+          "romaji": "bai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "か.う",
+          "romaji": "ka.u"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 206,
+    "globalNumberStr": "#0206",
+    "categoryIndex": 8,
+    "categoryNumberStr": "09.08",
+    "frequencyRank": 520
+  },
+  {
+    "id": "k_36024",
+    "literal": "貸",
+    "jlpt": "N4",
+    "grade": 5,
+    "strokeCount": 12,
+    "meanings": [
+      "Lend"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "たい",
+          "romaji": "tai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "か.す",
+          "romaji": "ka.su"
+        },
+        {
+          "kana": "か.し-",
+          "romaji": "ka.shi-"
+        },
+        {
+          "kana": "かし-",
+          "romaji": "kashi-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 207,
+    "globalNumberStr": "#0207",
+    "categoryIndex": 9,
+    "categoryNumberStr": "09.09",
+    "frequencyRank": 995
+  },
+  {
+    "id": "k_20511",
+    "literal": "借",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 10,
+    "meanings": [
+      "Borrow",
+      "Rent"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゃく",
+          "romaji": "shaku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "か.りる",
+          "romaji": "ka.riru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 208,
+    "globalNumberStr": "#0208",
+    "categoryIndex": 10,
+    "categoryNumberStr": "09.10",
+    "frequencyRank": 932
+  },
+  {
+    "id": "k_26009",
+    "literal": "料",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 10,
+    "meanings": [
+      "Fee",
+      "Materials"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "りょう",
+          "romaji": "ryou"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 209,
+    "globalNumberStr": "#0209",
+    "categoryIndex": 11,
+    "categoryNumberStr": "09.11",
+    "frequencyRank": 295
+  },
+  {
+    "id": "k_21697",
+    "literal": "品",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Goods",
+      "Refinement",
+      "Dignity"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ひん",
+          "romaji": "hin"
+        },
+        {
+          "kana": "ほん",
+          "romaji": "hon"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "しな",
+          "romaji": "shina"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 210,
+    "globalNumberStr": "#0210",
+    "categoryIndex": 12,
+    "categoryNumberStr": "09.12",
+    "frequencyRank": 225
+  },
+  {
+    "id": "k_21488",
+    "literal": "台",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 5,
+    "meanings": [
+      "Pedestal",
+      "A stand",
+      "Counter for machines and vehicles"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "だい",
+          "romaji": "dai"
+        },
+        {
+          "kana": "たい",
+          "romaji": "tai"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "うてな",
+          "romaji": "utena"
+        },
+        {
+          "kana": "われ",
+          "romaji": "ware"
+        },
+        {
+          "kana": "つかさ",
+          "romaji": "tsukasa"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 211,
+    "globalNumberStr": "#0211",
+    "categoryIndex": 13,
+    "categoryNumberStr": "09.13",
+    "frequencyRank": 262
+  },
+  {
+    "id": "k_29289",
+    "literal": "物",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 8,
+    "meanings": [
+      "Thing",
+      "Object",
+      "Matter"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ぶつ",
+          "romaji": "butsu"
+        },
+        {
+          "kana": "もつ",
+          "romaji": "motsu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "もの",
+          "romaji": "mono"
+        },
+        {
+          "kana": "もの-",
+          "romaji": "mono-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_09_commerce_measurement",
+    "categoryNumber": "09",
+    "categoryTitle": "Trade, Money & Quantity",
+    "globalIndex": 212,
+    "globalNumberStr": "#0212",
+    "categoryIndex": 14,
+    "categoryNumberStr": "09.14",
+    "frequencyRank": 215
+  },
+  {
+    "id": "k_26377",
+    "literal": "有",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 6,
+    "meanings": [
+      "Possess",
+      "Have",
+      "Exist"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ゆう",
+          "romaji": "yuu"
+        },
+        {
+          "kana": "う",
+          "romaji": "u"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あ.る",
+          "romaji": "a.ru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 213,
+    "globalNumberStr": "#0213",
+    "categoryIndex": 1,
+    "categoryNumberStr": "10.01",
+    "frequencyRank": 282
+  },
+  {
+    "id": "k_27515",
+    "literal": "死",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 6,
+    "meanings": [
+      "Death",
+      "Die"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "し.ぬ",
+          "romaji": "shi.nu"
+        },
+        {
+          "kana": "し.に-",
+          "romaji": "shi.ni-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 214,
+    "globalNumberStr": "#0214",
+    "categoryIndex": 2,
+    "categoryNumberStr": "10.02",
+    "frequencyRank": 229
+  },
+  {
+    "id": "k_22987",
+    "literal": "始",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 8,
+    "meanings": [
+      "Commence",
+      "Begin"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "はじ.める",
+          "romaji": "haji.meru"
+        },
+        {
+          "kana": "-はじ.める",
+          "romaji": "-haji.meru"
+        },
+        {
+          "kana": "はじ.まる",
+          "romaji": "haji.maru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 215,
+    "globalNumberStr": "#0215",
+    "categoryIndex": 3,
+    "categoryNumberStr": "10.03",
+    "frequencyRank": 244
+  },
+  {
+    "id": "k_32066",
+    "literal": "終",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 11,
+    "meanings": [
+      "End",
+      "Finish"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しゅう",
+          "romaji": "shuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "お.わる",
+          "romaji": "o.waru"
+        },
+        {
+          "kana": "-お.わる",
+          "romaji": "-o.waru"
+        },
+        {
+          "kana": "おわ.る",
+          "romaji": "owa.ru"
+        },
+        {
+          "kana": "お.える",
+          "romaji": "o.eru"
+        },
+        {
+          "kana": "つい",
+          "romaji": "tsui"
+        },
+        {
+          "kana": "つい.に",
+          "romaji": "tsui.ni"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 216,
+    "globalNumberStr": "#0216",
+    "categoryIndex": 4,
+    "categoryNumberStr": "10.04",
+    "frequencyRank": 256
+  },
+  {
+    "id": "k_30330",
+    "literal": "発",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "Departure",
+      "Discharge",
+      "Publish"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "はつ",
+          "romaji": "hatsu"
+        },
+        {
+          "kana": "ほつ",
+          "romaji": "hotsu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "た.つ",
+          "romaji": "ta.tsu"
+        },
+        {
+          "kana": "あば.く",
+          "romaji": "aba.ku"
+        },
+        {
+          "kana": "おこ.る",
+          "romaji": "oko.ru"
+        },
+        {
+          "kana": "つか.わす",
+          "romaji": "tsuka.wasu"
+        },
+        {
+          "kana": "はな.つ",
+          "romaji": "hana.tsu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 217,
+    "globalNumberStr": "#0217",
+    "categoryIndex": 5,
+    "categoryNumberStr": "10.05",
+    "frequencyRank": 32
+  },
+  {
+    "id": "k_21029",
+    "literal": "別",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 7,
+    "meanings": [
+      "Separate",
+      "Branch off",
+      "Diverge"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "べつ",
+          "romaji": "betsu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "わか.れる",
+          "romaji": "waka.reru"
+        },
+        {
+          "kana": "わ.ける",
+          "romaji": "wa.keru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 218,
+    "globalNumberStr": "#0218",
+    "categoryIndex": 6,
+    "categoryNumberStr": "10.06",
+    "frequencyRank": 214
+  },
+  {
+    "id": "k_29305",
+    "literal": "特",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 10,
+    "meanings": [
+      "Special"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "とく",
+          "romaji": "toku"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 219,
+    "globalNumberStr": "#0219",
+    "categoryIndex": 7,
+    "categoryNumberStr": "10.07",
+    "frequencyRank": 234
+  },
+  {
+    "id": "k_19981",
+    "literal": "不",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 4,
+    "meanings": [
+      "Negative",
+      "Non-",
+      "Bad"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ふ",
+          "romaji": "fu"
+        },
+        {
+          "kana": "ぶ",
+          "romaji": "bu"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 220,
+    "globalNumberStr": "#0220",
+    "categoryIndex": 8,
+    "categoryNumberStr": "10.08",
+    "frequencyRank": 101
+  },
+  {
+    "id": "k_20197",
+    "literal": "以",
+    "jlpt": "N4",
+    "grade": 4,
+    "strokeCount": 5,
+    "meanings": [
+      "By means of",
+      "Because",
+      "In view of"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "い",
+          "romaji": "i"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "もっ.て",
+          "romaji": "mo.te"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 221,
+    "globalNumberStr": "#0221",
+    "categoryIndex": 9,
+    "categoryNumberStr": "10.09",
+    "frequencyRank": 126
+  },
+  {
+    "id": "k_20303",
+    "literal": "住",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 7,
+    "meanings": [
+      "Dwell",
+      "Reside",
+      "Live"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "じゅう",
+          "romaji": "juu"
+        },
+        {
+          "kana": "ぢゅう",
+          "romaji": "jiゅu"
+        },
+        {
+          "kana": "ちゅう",
+          "romaji": "chuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "す.む",
+          "romaji": "su.mu"
+        },
+        {
+          "kana": "す.まう",
+          "romaji": "su.mau"
+        },
+        {
+          "kana": "-ず.まい",
+          "romaji": "-zu.mai"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_10_state_change",
+    "categoryNumber": "10",
+    "categoryTitle": "State, Change & Existence",
+    "globalIndex": 222,
+    "globalNumberStr": "#0222",
+    "categoryIndex": 10,
+    "categoryNumberStr": "10.10",
+    "frequencyRank": 270
+  },
+  {
+    "id": "k_36196",
+    "literal": "赤",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 7,
+    "meanings": [
+      "Red"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "せき",
+          "romaji": "seki"
+        },
+        {
+          "kana": "しゃく",
+          "romaji": "shaku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あか",
+          "romaji": "aka"
+        },
+        {
+          "kana": "あか-",
+          "romaji": "aka-"
+        },
+        {
+          "kana": "あか.い",
+          "romaji": "aka.i"
+        },
+        {
+          "kana": "あか.らむ",
+          "romaji": "aka.ramu"
+        },
+        {
+          "kana": "あか.らめる",
+          "romaji": "aka.rameru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 223,
+    "globalNumberStr": "#0223",
+    "categoryIndex": 1,
+    "categoryNumberStr": "11.01",
+    "frequencyRank": 584
+  },
+  {
+    "id": "k_38738",
+    "literal": "青",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 8,
+    "meanings": [
+      "Blue",
+      "Green"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "せい",
+          "romaji": "sei"
+        },
+        {
+          "kana": "しょう",
+          "romaji": "shou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あお",
+          "romaji": "ao"
+        },
+        {
+          "kana": "あお-",
+          "romaji": "ao-"
+        },
+        {
+          "kana": "あお.い",
+          "romaji": "ao.i"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 224,
+    "globalNumberStr": "#0224",
+    "categoryIndex": 2,
+    "categoryNumberStr": "11.02",
+    "frequencyRank": 589
+  },
+  {
+    "id": "k_40658",
+    "literal": "黒",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 11,
+    "meanings": [
+      "Black"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "こく",
+          "romaji": "koku"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "くろ",
+          "romaji": "kuro"
+        },
+        {
+          "kana": "くろ.ずむ",
+          "romaji": "kuro.zumu"
+        },
+        {
+          "kana": "くろ.い",
+          "romaji": "kuro.i"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 225,
+    "globalNumberStr": "#0225",
+    "categoryIndex": 3,
+    "categoryNumberStr": "11.03",
+    "frequencyRank": 573
+  },
+  {
+    "id": "k_33394",
+    "literal": "色",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 6,
+    "meanings": [
+      "Color"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しょく",
+          "romaji": "shoku"
+        },
+        {
+          "kana": "しき",
+          "romaji": "shiki"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "いろ",
+          "romaji": "iro"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 226,
+    "globalNumberStr": "#0226",
+    "categoryIndex": 4,
+    "categoryNumberStr": "11.04",
+    "frequencyRank": 621
+  },
+  {
+    "id": "k_26126",
+    "literal": "明",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 8,
+    "meanings": [
+      "Bright",
+      "Light"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "めい",
+          "romaji": "mei"
+        },
+        {
+          "kana": "みょう",
+          "romaji": "myou"
+        },
+        {
+          "kana": "みん",
+          "romaji": "min"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あ.かり",
+          "romaji": "a.kari"
+        },
+        {
+          "kana": "あか.るい",
+          "romaji": "aka.rui"
+        },
+        {
+          "kana": "あか.るむ",
+          "romaji": "aka.rumu"
+        },
+        {
+          "kana": "あか.らむ",
+          "romaji": "aka.ramu"
+        },
+        {
+          "kana": "あき.らか",
+          "romaji": "aki.raka"
+        },
+        {
+          "kana": "あ.ける",
+          "romaji": "a.keru"
+        },
+        {
+          "kana": "-あ.け",
+          "romaji": "-a.ke"
+        },
+        {
+          "kana": "あ.く",
+          "romaji": "a.ku"
+        },
+        {
+          "kana": "あ.くる",
+          "romaji": "a.kuru"
+        },
+        {
+          "kana": "あ.かす",
+          "romaji": "a.kasu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 227,
+    "globalNumberStr": "#0227",
+    "categoryIndex": 5,
+    "categoryNumberStr": "11.05",
+    "frequencyRank": 67
+  },
+  {
+    "id": "k_26032",
+    "literal": "新",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 13,
+    "meanings": [
+      "New"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しん",
+          "romaji": "shin"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "あたら.しい",
+          "romaji": "atara.shii"
+        },
+        {
+          "kana": "あら.た",
+          "romaji": "ara.ta"
+        },
+        {
+          "kana": "あら-",
+          "romaji": "ara-"
+        },
+        {
+          "kana": "にい-",
+          "romaji": "nii-"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 228,
+    "globalNumberStr": "#0228",
+    "categoryIndex": 6,
+    "categoryNumberStr": "11.06",
+    "frequencyRank": 51
+  },
+  {
+    "id": "k_21476",
+    "literal": "古",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 5,
+    "meanings": [
+      "Old"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "こ",
+          "romaji": "ko"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ふる.い",
+          "romaji": "furu.i"
+        },
+        {
+          "kana": "ふる-",
+          "romaji": "furu-"
+        },
+        {
+          "kana": "-ふる.す",
+          "romaji": "-furu.su"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 229,
+    "globalNumberStr": "#0229",
+    "categoryIndex": 7,
+    "categoryNumberStr": "11.07",
+    "frequencyRank": 509
+  },
+  {
+    "id": "k_27491",
+    "literal": "正",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 5,
+    "meanings": [
+      "Correct",
+      "Justice",
+      "Righteous"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "せい",
+          "romaji": "sei"
+        },
+        {
+          "kana": "しょう",
+          "romaji": "shou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ただ.しい",
+          "romaji": "tada.shii"
+        },
+        {
+          "kana": "ただ.す",
+          "romaji": "tada.su"
+        },
+        {
+          "kana": "まさ",
+          "romaji": "masa"
+        },
+        {
+          "kana": "まさ.に",
+          "romaji": "masa.ni"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 230,
+    "globalNumberStr": "#0230",
+    "categoryIndex": 8,
+    "categoryNumberStr": "11.08",
+    "frequencyRank": 143
+  },
+  {
+    "id": "k_23433",
+    "literal": "安",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 6,
+    "meanings": [
+      "Relax",
+      "Cheap",
+      "Low"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "あん",
+          "romaji": "an"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "やす.い",
+          "romaji": "yasu.i"
+        },
+        {
+          "kana": "やす.まる",
+          "romaji": "yasu.maru"
+        },
+        {
+          "kana": "やす",
+          "romaji": "yasu"
+        },
+        {
+          "kana": "やす.らか",
+          "romaji": "yasu.raka"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 231,
+    "globalNumberStr": "#0231",
+    "categoryIndex": 9,
+    "categoryNumberStr": "11.09",
+    "frequencyRank": 144
+  },
+  {
+    "id": "k_24746",
+    "literal": "悪",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 11,
+    "meanings": [
+      "Bad",
+      "Vice",
+      "Rascal"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "あく",
+          "romaji": "aku"
+        },
+        {
+          "kana": "お",
+          "romaji": "o"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "わる.い",
+          "romaji": "waru.i"
+        },
+        {
+          "kana": "わる-",
+          "romaji": "waru-"
+        },
+        {
+          "kana": "あ.し",
+          "romaji": "a.shi"
+        },
+        {
+          "kana": "にく.い",
+          "romaji": "niku.i"
+        },
+        {
+          "kana": "-にく.い",
+          "romaji": "-niku.i"
+        },
+        {
+          "kana": "ああ",
+          "romaji": "aa"
+        },
+        {
+          "kana": "いずくに",
+          "romaji": "izukuni"
+        },
+        {
+          "kana": "いずくんぞ",
+          "romaji": "izukunzo"
+        },
+        {
+          "kana": "にく.む",
+          "romaji": "niku.mu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 232,
+    "globalNumberStr": "#0232",
+    "categoryIndex": 10,
+    "categoryNumberStr": "11.10",
+    "frequencyRank": 530
+  },
+  {
+    "id": "k_30495",
+    "literal": "真",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 10,
+    "meanings": [
+      "True",
+      "Reality",
+      "Buddhist sect"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "しん",
+          "romaji": "shin"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ま",
+          "romaji": "ma"
+        },
+        {
+          "kana": "ま-",
+          "romaji": "ma-"
+        },
+        {
+          "kana": "まこと",
+          "romaji": "makoto"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 233,
+    "globalNumberStr": "#0233",
+    "categoryIndex": 11,
+    "categoryNumberStr": "11.11",
+    "frequencyRank": 279
+  },
+  {
+    "id": "k_36817",
+    "literal": "近",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Near",
+      "Early",
+      "Akin"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "きん",
+          "romaji": "kin"
+        },
+        {
+          "kana": "こん",
+          "romaji": "kon"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ちか.い",
+          "romaji": "chika.i"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_11_qualities_senses",
+    "categoryNumber": "11",
+    "categoryTitle": "Qualities, Senses & Colours",
+    "globalIndex": 234,
+    "globalNumberStr": "#0234",
+    "categoryIndex": 12,
+    "categoryNumberStr": "11.12",
+    "frequencyRank": 194
+  },
+  {
+    "id": "k_21147",
+    "literal": "力",
+    "jlpt": "N4",
+    "grade": 1,
+    "strokeCount": 2,
+    "meanings": [
+      "Power",
+      "Strength",
+      "Strong"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "りょく",
+          "romaji": "ryoku"
+        },
+        {
+          "kana": "りき",
+          "romaji": "riki"
+        },
+        {
+          "kana": "りい",
+          "romaji": "rii"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ちから",
+          "romaji": "chikara"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 235,
+    "globalNumberStr": "#0235",
+    "categoryIndex": 1,
+    "categoryNumberStr": "12.01",
+    "frequencyRank": 62
+  },
+  {
+    "id": "k_21516",
+    "literal": "同",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 6,
+    "meanings": [
+      "Same",
+      "Agree",
+      "Equal"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "どう",
+          "romaji": "dou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "おな.じ",
+          "romaji": "ona.ji"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 236,
+    "globalNumberStr": "#0236",
+    "categoryIndex": 2,
+    "categoryNumberStr": "12.02",
+    "frequencyRank": 15
+  },
+  {
+    "id": "k_29702",
+    "literal": "理",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 11,
+    "meanings": [
+      "Logic",
+      "Arrangement",
+      "Reason"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "り",
+          "romaji": "ri"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ことわり",
+          "romaji": "kotowari"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 237,
+    "globalNumberStr": "#0237",
+    "categoryIndex": 3,
+    "categoryNumberStr": "12.03",
+    "frequencyRank": 86
+  },
+  {
+    "id": "k_29992",
+    "literal": "用",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 5,
+    "meanings": [
+      "Utilize",
+      "Business",
+      "Service"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "よう",
+          "romaji": "you"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "もち.いる",
+          "romaji": "mochi.iru"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 238,
+    "globalNumberStr": "#0238",
+    "categoryIndex": 4,
+    "categoryNumberStr": "12.04",
+    "frequencyRank": 107
+  },
+  {
+    "id": "k_26041",
+    "literal": "方",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 4,
+    "meanings": [
+      "Direction",
+      "Person",
+      "Alternative"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ほう",
+          "romaji": "hou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "かた",
+          "romaji": "kata"
+        },
+        {
+          "kana": "-かた",
+          "romaji": "-kata"
+        },
+        {
+          "kana": "-がた",
+          "romaji": "-gata"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 239,
+    "globalNumberStr": "#0239",
+    "categoryIndex": 5,
+    "categoryNumberStr": "12.05",
+    "frequencyRank": 46
+  },
+  {
+    "id": "k_33258",
+    "literal": "自",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 6,
+    "meanings": [
+      "Oneself"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "じ",
+          "romaji": "ji"
+        },
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "みずか.ら",
+          "romaji": "mizuka.ra"
+        },
+        {
+          "kana": "おの.ずから",
+          "romaji": "ono.zukara"
+        },
+        {
+          "kana": "おの.ずと",
+          "romaji": "ono.zuto"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 240,
+    "globalNumberStr": "#0240",
+    "categoryIndex": 6,
+    "categoryNumberStr": "12.06",
+    "frequencyRank": 19
+  },
+  {
+    "id": "k_20316",
+    "literal": "作",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 7,
+    "meanings": [
+      "Make",
+      "Production",
+      "Prepare"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "さく",
+          "romaji": "saku"
+        },
+        {
+          "kana": "さ",
+          "romaji": "sa"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "つく.る",
+          "romaji": "tsuku.ru"
+        },
+        {
+          "kana": "つく.り",
+          "romaji": "tsuku.ri"
+        },
+        {
+          "kana": "-づく.り",
+          "romaji": "-zuku.ri"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 241,
+    "globalNumberStr": "#0241",
+    "categoryIndex": 7,
+    "categoryNumberStr": "12.07",
+    "frequencyRank": 103
+  },
+  {
+    "id": "k_27880",
+    "literal": "注",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 8,
+    "meanings": [
+      "Pour",
+      "Irrigate",
+      "Shed (tears)"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "ちゅう",
+          "romaji": "chuu"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "そそ.ぐ",
+          "romaji": "soso.gu"
+        },
+        {
+          "kana": "さ.す",
+          "romaji": "sa.su"
+        },
+        {
+          "kana": "つ.ぐ",
+          "romaji": "tsu.gu"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 242,
+    "globalNumberStr": "#0242",
+    "categoryIndex": 8,
+    "categoryNumberStr": "12.08",
+    "frequencyRank": 497
+  },
+  {
+    "id": "k_30028",
+    "literal": "界",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 9,
+    "meanings": [
+      "World",
+      "Boundary"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "かい",
+          "romaji": "kai"
+        }
+      ],
+      "kunyomi": []
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 243,
+    "globalNumberStr": "#0243",
+    "categoryIndex": 9,
+    "categoryNumberStr": "12.09",
+    "frequencyRank": 158
+  },
+  {
+    "id": "k_32025",
+    "literal": "紙",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 10,
+    "meanings": [
+      "Paper"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "かみ",
+          "romaji": "kami"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_07_education_arts",
+    "categoryNumber": "07",
+    "categoryTitle": "Education, Study & Arts",
+    "globalIndex": 244,
+    "globalNumberStr": "#0244",
+    "categoryIndex": 22,
+    "categoryNumberStr": "07.22",
+    "frequencyRank": 559
+  },
+  {
+    "id": "k_22580",
+    "literal": "場",
+    "jlpt": "N4",
+    "grade": 2,
+    "strokeCount": 12,
+    "meanings": [
+      "Location",
+      "Place"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "じょう",
+          "romaji": "jou"
+        },
+        {
+          "kana": "ちょう",
+          "romaji": "chou"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "ば",
+          "romaji": "ba"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_01_numbers_time",
+    "categoryNumber": "01",
+    "categoryTitle": "Numbers, Time & Calendar",
+    "globalIndex": 245,
+    "globalNumberStr": "#0245",
+    "categoryIndex": 17,
+    "categoryNumberStr": "01.17",
+    "frequencyRank": 52
+  },
+  {
+    "id": "k_20351",
+    "literal": "使",
+    "jlpt": "N4",
+    "grade": 3,
+    "strokeCount": 8,
+    "meanings": [
+      "Use",
+      "Send on a mission",
+      "Order"
+    ],
+    "readings": {
+      "onyomi": [
+        {
+          "kana": "し",
+          "romaji": "shi"
+        }
+      ],
+      "kunyomi": [
+        {
+          "kana": "つか.う",
+          "romaji": "tsuka.u"
+        },
+        {
+          "kana": "つか.い",
+          "romaji": "tsuka.i"
+        },
+        {
+          "kana": "-つか.い",
+          "romaji": "-tsuka.i"
+        },
+        {
+          "kana": "-づか.い",
+          "romaji": "-zuka.i"
+        }
+      ]
+    },
+    "categoryId": "kanji_cat_12_abstract_mastery",
+    "categoryNumber": "12",
+    "categoryTitle": "Abstract Concepts & Kanji Mastery",
+    "globalIndex": 246,
+    "globalNumberStr": "#0246",
+    "categoryIndex": 10,
+    "categoryNumberStr": "12.10",
+    "frequencyRank": 219
+  }
+]

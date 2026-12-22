@@ -1,0 +1,398 @@
+[
+  {
+    "id": "genki-1",
+    "title": "Genki I: Elementary Japanese",
+    "japaneseTitle": "初級日本語 げんき I (第3版)",
+    "authors": [
+      "Eri Banno",
+      "Yoko Ikeda",
+      "Yutaka Ohno",
+      "Chikako Shinagawa",
+      "Kyoko Tokashiki"
+    ],
+    "publisher": "The Japan Times",
+    "level": "N5",
+    "category": "textbook",
+    "pageCount": 382,
+    "fileSize": "37.9 MB",
+    "pdfFile": "Genki - Elementary Japanese I_text.pdf",
+    "coverGradient": "from-red-600 via-rose-500 to-amber-500",
+    "accentColor": "rose",
+    "badge": "Collegiate Standard",
+    "description": "The world's most acclaimed, university-standard Japanese textbook. Covers all 12 foundation lessons: introductions, shopping, verb conjugations, daily schedules, existence verbs, adjective forms, te-forms, informal speech, and comparisons.",
+    "keyFeatures": [
+      "382 Pages of University-Grade Pedagogy",
+      "12 Core Foundation Lessons & Dialogues",
+      "Complete Kanji & Vocabulary Appendix",
+      "Grammar Explanations & Culture Notes"
+    ]
+  },
+  {
+    "id": "jfz-1",
+    "title": "Japanese From Zero! 1",
+    "japaneseTitle": "日本語フロム・ゼロ！ 1 (完全入門)",
+    "authors": [
+      "George Trombley",
+      "Yukari Takenaka"
+    ],
+    "publisher": "From Zero LLC",
+    "level": "Zero to N1",
+    "category": "textbook",
+    "pageCount": 333,
+    "fileSize": "70.8 MB",
+    "pdfFile": "Japanese_from_zero_1.pdf",
+    "coverGradient": "from-emerald-600 via-teal-500 to-cyan-500",
+    "accentColor": "emerald",
+    "badge": "Progressive Hiragana",
+    "description": "The best-selling beginner course using the Progressive Kana system. Starts with zero assumed knowledge and gradually replaces English with Hiragana as you master sounds, counters, adjectives, and daily greetings.",
+    "keyFeatures": [
+      "333 Pages of Progressive Immersion",
+      "5-Character Incremental Hiragana System",
+      "No Complex Jargon, Intuitive Explanations",
+      "Integrated Practice Drills & Answer Keys"
+    ]
+  },
+  {
+    "id": "jfz-2",
+    "title": "Japanese From Zero! 2",
+    "japaneseTitle": "日本語フロム・ゼロ！ 2 (カタカナと日常会話)",
+    "authors": [
+      "George Trombley",
+      "Yukari Takenaka"
+    ],
+    "publisher": "From Zero LLC",
+    "level": "N5",
+    "category": "textbook",
+    "pageCount": 391,
+    "fileSize": "40.5 MB",
+    "pdfFile": "Japanese_From_Zero_2.pdf",
+    "coverGradient": "from-blue-600 via-sky-500 to-cyan-400",
+    "accentColor": "sky",
+    "badge": "Progressive Katakana",
+    "description": "Continues the Progressive method into Katakana loanwords, practical time/calendar expressions, adjective conjugations, and regular polite present/past verb tenses.",
+    "keyFeatures": [
+      "391 Pages of Systematic Instruction",
+      "Progressive Katakana Integration",
+      "Verb Classification (Ru vs U verbs)",
+      "Desire Expressions (~tai) & Counters"
+    ]
+  },
+  {
+    "id": "jfz-3",
+    "title": "Japanese From Zero! 3",
+    "japaneseTitle": "日本語フロム・ゼロ！ 3 (漢字と普通体)",
+    "authors": [
+      "George Trombley",
+      "Yukari Takenaka"
+    ],
+    "publisher": "From Zero LLC",
+    "level": "N4-N3",
+    "category": "textbook",
+    "pageCount": 366,
+    "fileSize": "4.4 MB",
+    "pdfFile": "Japanese_From_Zero_3.pdf",
+    "coverGradient": "from-amber-600 via-orange-500 to-yellow-500",
+    "accentColor": "amber",
+    "badge": "Kanji & Casual Form",
+    "description": "Bridges the gap from beginner to intermediate. Introduces foundational Kanji characters, casual/informal Japanese between friends, potential form, and conditional sentences.",
+    "keyFeatures": [
+      "366 Pages of Intermediate Mastery",
+      "Progressive Kanji Adoption Track",
+      "Casual / Plain Form Speech Rules",
+      "Conditional Sentences with ~tara"
+    ]
+  },
+  {
+    "id": "jfz-4",
+    "title": "Japanese From Zero! 4",
+    "japaneseTitle": "日本語フロム・ゼロ！ 4 (上級文型と受身)",
+    "authors": [
+      "George Trombley",
+      "Yukari Takenaka"
+    ],
+    "publisher": "From Zero LLC",
+    "level": "N3-N2",
+    "category": "textbook",
+    "pageCount": 438,
+    "fileSize": "5.0 MB",
+    "pdfFile": "Japanese_From_Zero_4.pdf",
+    "coverGradient": "from-purple-600 via-violet-600 to-indigo-600",
+    "accentColor": "purple",
+    "badge": "Advanced Grammar",
+    "description": "Advanced sentence structures, simultaneous actions with ~nagara, passive voice (受身), causative verbs (使役), and transitive vs intransitive verb distinctions.",
+    "keyFeatures": [
+      "438 Pages of In-Depth Grammar Analysis",
+      "Passive & Causative Verb Conjugations",
+      "Transitive vs Intransitive Mastery",
+      "Complex Compound Verb Combinations"
+    ]
+  },
+  {
+    "id": "jfz-5",
+    "title": "Japanese From Zero! 5",
+    "japaneseTitle": "日本語フロム・ゼロ！ 5 (敬語と完全マスター)",
+    "authors": [
+      "George Trombley",
+      "Yukari Takenaka"
+    ],
+    "publisher": "From Zero LLC",
+    "level": "N2-N1",
+    "category": "textbook",
+    "pageCount": 442,
+    "fileSize": "8.2 MB",
+    "pdfFile": "Japanese_From_Zero_5.pdf",
+    "coverGradient": "from-rose-700 via-pink-600 to-purple-600",
+    "accentColor": "pink",
+    "badge": "Keigo & Fluency",
+    "description": "Mastery of Japanese honorifics: Respectful Sonkeigo, Humble Kenjougo, Polite Teineigo, business telephone etiquette, formal emails, and natural native nuances.",
+    "keyFeatures": [
+      "442 Pages of Professional & Native Japanese",
+      "Exhaustive Keigo Matrix & Irregular Verbs",
+      "Workplace & Business Communication",
+      "Nuance Contrasts & Idiomatic Expressions"
+    ]
+  },
+  {
+    "id": "basic-kanji-1",
+    "title": "Basic Kanji Book Vol. 1",
+    "japaneseTitle": "基本漢字 500 (Vol. 1)",
+    "authors": [
+      "Chieko Kano",
+      "Yuri Shimizu",
+      "Hiroko Takenaka",
+      "Eriko Ishii"
+    ],
+    "publisher": "Bonjinsha",
+    "level": "N5-N4",
+    "category": "kanji",
+    "pageCount": 230,
+    "fileSize": "13.8 MB",
+    "pdfFile": "Basic Kanji Book 1.pdf",
+    "coverGradient": "from-indigo-600 via-blue-600 to-sky-500",
+    "accentColor": "indigo",
+    "badge": "500 Kanji Classic",
+    "description": "The world's classic 500 kanji textbook covering the first 250 characters across 22 thematic lessons: stroke orders, radical breakdowns, on/kun readings, and high-frequency compounds.",
+    "keyFeatures": [
+      "230 Pages of Proven Kanji Pedagogy",
+      "22 Thematic Semantic Chapters",
+      "Step-by-Step Stroke Order Grids",
+      "Radicals, Compounds & Etymologies"
+    ]
+  },
+  {
+    "id": "core-2000",
+    "title": "Japanese CORE 2000 Vocabulary Guide",
+    "japaneseTitle": "日本語コア 2000 必須単語集",
+    "authors": [
+      "iKnow! Language Research Team"
+    ],
+    "publisher": "Smart.fm / Cerego Japan",
+    "level": "N5-N3",
+    "category": "vocabulary",
+    "pageCount": 299,
+    "fileSize": "2.4 MB",
+    "pdfFile": "Japanese_CORE2000.pdf",
+    "coverGradient": "from-teal-600 via-emerald-600 to-green-500",
+    "accentColor": "emerald",
+    "badge": "Top Frequency Corpus",
+    "description": "The 2,000 most frequently used words in modern Japanese language, organized in 10 sequential 200-word tiers with authentic example sentences and English translations.",
+    "keyFeatures": [
+      "299 Pages of Frequency-Ranked Words",
+      "10 Structured 200-Word Tiers",
+      "Authentic Natural Example Sentences",
+      "JLPT N5 to N3 High-Yield Coverage"
+    ]
+  },
+  {
+    "id": "jlpt-n5-vocab",
+    "title": "Vocabulary of JLPT N5 Master List",
+    "japaneseTitle": "JLPT N5 単語完全マスターリスト",
+    "authors": [
+      "Japan Language Research Center"
+    ],
+    "publisher": "JLPT Official Prep",
+    "level": "N5",
+    "category": "vocabulary",
+    "pageCount": 75,
+    "fileSize": "288 KB",
+    "pdfFile": "Vocabulary_of_JLPT_N5.pdf",
+    "coverGradient": "from-cyan-600 via-sky-500 to-blue-500",
+    "accentColor": "cyan",
+    "badge": "N5 Exam Vocab",
+    "description": "Complete alphabetical and part-of-speech catalog of all 800+ required vocabulary words for the JLPT N5 exam with kanji, kana, and definitions.",
+    "keyFeatures": [
+      "75 Pages of Exhaustive N5 Vocabulary",
+      "Kanji, Furigana & English Meanings",
+      "Classified by Part of Speech",
+      "Fast Searchable Reference Index"
+    ]
+  },
+  {
+    "id": "irodori-grammar",
+    "title": "Irodori: Practical Life Grammar (All Levels)",
+    "japaneseTitle": "いろどり 生活の日本語 文法ノート（全体版）",
+    "authors": [
+      "The Japan Foundation Japanese-Language Institute"
+    ],
+    "publisher": "The Japan Foundation (JF)",
+    "level": "N5-N4",
+    "category": "practical",
+    "pageCount": 245,
+    "fileSize": "5.8 MB",
+    "pdfFile": "irodori.jpf.go.jp:en:resources/Grammar_all.pdf",
+    "coverGradient": "from-amber-600 via-orange-500 to-rose-500",
+    "accentColor": "amber",
+    "badge": "Official Japan Foundation",
+    "description": "Official practical grammar guide for living and working in Japan based on the JF Standard. Focuses on real-world situational communication and daily Can-Do goals.",
+    "keyFeatures": [
+      "245 Pages of Practical Life Grammar",
+      "Can-Do Action-Oriented Syllabus",
+      "Real-Life Situations (Work, Living, Health)",
+      "Clear Grammar Point Explanations in English"
+    ]
+  },
+  {
+    "id": "irodori-kanji",
+    "title": "Irodori: Kanji for Daily Living in Japan",
+    "japaneseTitle": "いろどり 生活の日本語 漢字マスター",
+    "authors": [
+      "The Japan Foundation"
+    ],
+    "publisher": "The Japan Foundation (JF)",
+    "level": "N5-N4",
+    "category": "kanji",
+    "pageCount": 70,
+    "fileSize": "4.8 MB",
+    "pdfFile": "irodori.jpf.go.jp:en:resources/Kanji_all.pdf",
+    "coverGradient": "from-rose-600 via-pink-500 to-amber-500",
+    "accentColor": "rose",
+    "badge": "Living in Japan Kanji",
+    "description": "Kanji encountered on Japanese street signs, supermarket packaging, menus, train notices, and apartment sorting rules.",
+    "keyFeatures": [
+      "70 Pages of Real-World Signs & Menus",
+      "Everyday Kanji for Public Transportation",
+      "Supermarket & Packaging Vocabulary",
+      "Visual Writing & Recognition Practice"
+    ]
+  },
+  {
+    "id": "irodori-tips",
+    "title": "Irodori: Cultural Life & Etiquette Tips",
+    "japaneseTitle": "いろどり 日本生活の知恵とマナー TIPS",
+    "authors": [
+      "The Japan Foundation"
+    ],
+    "publisher": "The Japan Foundation (JF)",
+    "level": "N5-N3",
+    "category": "practical",
+    "pageCount": 254,
+    "fileSize": "101.6 MB",
+    "pdfFile": "irodori.jpf.go.jp:en:resources/TIPS_all.pdf",
+    "coverGradient": "from-red-600 via-rose-500 to-pink-500",
+    "accentColor": "red",
+    "badge": "Culture & Etiquette",
+    "description": "Essential cultural guide for foreigners in Japan: neighborhood customs, waste disposal rules, disaster preparedness, clinic visits, and social etiquette.",
+    "keyFeatures": [
+      "254 Pages of Cultural Etiquette & Advice",
+      "Garbage Sorting & Residential Rules",
+      "Healthcare, Pharmacy & Doctor Visits",
+      "Emergency & Disaster Preparedness Guide"
+    ]
+  },
+  {
+    "id": "n5-grammar-drills",
+    "title": "JLPT N5 Complete Grammar Exercises",
+    "japaneseTitle": "新日本語能力試験 N5 語法練習編",
+    "authors": [
+      "Tokyo Examination Research Council"
+    ],
+    "publisher": "Bonjinsha Prep",
+    "level": "N5",
+    "category": "worksheet",
+    "pageCount": 240,
+    "fileSize": "41.5 MB",
+    "pdfFile": "ebook-luyen-thi-ngu-phap-n5.pdf",
+    "coverGradient": "from-pink-600 via-rose-500 to-purple-500",
+    "accentColor": "pink",
+    "badge": "Exam Drill Book",
+    "description": "Intensive JLPT N5 grammar drill book with hundreds of practice questions, sentence ordering drills, and mock test exercises.",
+    "keyFeatures": [
+      "240 Pages of Intensive N5 Exercises",
+      "Grammar in Context Practice Sets",
+      "Detailed Answer Explanations",
+      "Full N5 Mock Test Questions"
+    ]
+  },
+  {
+    "id": "how-to-start-cheat-sheet",
+    "title": "How to Start Japanese: Beginner Roadmap",
+    "japaneseTitle": "日本語学習ロードマップ・チートシート",
+    "authors": [
+      "Yuvan Shankar Learning Collection"
+    ],
+    "publisher": "Quick Reference Guide",
+    "level": "Zero to N1",
+    "category": "worksheet",
+    "pageCount": 7,
+    "fileSize": "365 KB",
+    "pdfFile": "cheat sheet how to start.pdf",
+    "coverGradient": "from-violet-600 via-purple-500 to-indigo-500",
+    "accentColor": "violet",
+    "badge": "Cheat Sheet",
+    "description": "Quick-start guide for beginner Japanese learners: step-by-step roadmap from Kana mastery to grammar foundations and daily immersion.",
+    "keyFeatures": [
+      "7 Pages of Actionable Beginner Strategy",
+      "The 4 Core Steps to Speaking Japanese",
+      "Resource Recommendations & Tools",
+      "Daily Study Routine Checklist"
+    ]
+  },
+  {
+    "id": "verb-worksheet",
+    "title": "Verb Conjugation Practice Worksheets",
+    "japaneseTitle": "日本語動詞活用演習ワークシート",
+    "authors": [
+      "Japanese Grammar Workshop"
+    ],
+    "publisher": "Drill Sheets",
+    "level": "N5-N4",
+    "category": "worksheet",
+    "pageCount": 6,
+    "fileSize": "165 KB",
+    "pdfFile": "verb work sheet.pdf",
+    "coverGradient": "from-emerald-600 via-green-500 to-teal-500",
+    "accentColor": "emerald",
+    "badge": "Conjugation Sheet",
+    "description": "Printable worksheets for practicing Godan, Ichidan, and Irregular verb conjugations across Masu, Te, Nai, and Past Ta forms.",
+    "keyFeatures": [
+      "6 Pages of Focused Verb Drill Grids",
+      "Godan Euphonic Sound Shifts Decoded",
+      "Self-Testing Blanks & Practice Columns",
+      "Immediate Answer Verification"
+    ]
+  },
+  {
+    "id": "summer-workbook",
+    "title": "Japanese Summer Practice Workbook",
+    "japaneseTitle": "日本語夏期集中演習ワークブック",
+    "authors": [
+      "Language Practice Team"
+    ],
+    "publisher": "Summer Workshop Series",
+    "level": "N5",
+    "category": "worksheet",
+    "pageCount": 11,
+    "fileSize": "248 KB",
+    "pdfFile": "summer wrok book.pdf",
+    "coverGradient": "from-sky-600 via-cyan-500 to-teal-500",
+    "accentColor": "sky",
+    "badge": "Review Workbook",
+    "description": "Compact summer intensive practice workbook covering essential particle drills, time expressions, and simple conversational reading passages.",
+    "keyFeatures": [
+      "11 Pages of Summer Review Exercises",
+      "Particle Fill-in-the-Blank Drills",
+      "Sentence Reordering & Reading",
+      "Vocabulary Matching Challenges"
+    ]
+  }
+]

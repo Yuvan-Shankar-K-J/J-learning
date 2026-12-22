@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-dm-sans), var(--font-noto-jp), system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-outfit), var(--font-noto-jp), system-ui, -apple-system, sans-serif;
+  --font-jp: var(--font-noto-jp), "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-[#F3EAE0] text-[#181814] dark:bg-[#12110F] dark:text-[#F3EAE0] font-sans text-base leading-relaxed antialiased overflow-x-hidden transition-colors duration-200;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    @apply tracking-tight;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  a:focus-visible {
+    @apply outline-2 outline-offset-2 outline-amber-500;
+  }
+
+  ruby {
+    @apply inline-flex flex-col-reverse align-bottom text-center leading-none;
+  }
+
+  ruby rt {
+    @apply block text-[0.62em] font-semibold tracking-wide text-stone-500 dark:text-stone-400 select-none leading-none;
+  }
+}
+
+@utility font-jp {
+  font-family: var(--font-jp);
+  font-feature-settings: "palt";
+  @apply leading-[1.85];
+}
+
+@utility scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility skip-link {
+  @apply fixed left-4 top-4 z-50 -translate-y-48 focus:translate-y-0 rounded-full bg-[#181814] text-white px-4 py-3 text-sm font-bold transition-transform;
+}

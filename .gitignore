@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Next.js
+.next/
+frontend/.next/
+out/
+frontend/out/
+
+# NestJS / Backend build output
+dist/
+backend/dist/
+build/
+
+# Environment and sensitive files (Strict rule)
+.env
+.env.*
+*.env
+.local-users.json
+*/.local-users.json
+**/.local-users.json
+private/
+*/private/
+
+# Python cache & large raw datasets (>20MB)
+__pycache__/
+*/__pycache__/
+*.pyc
+*kanji-5000.json
+*kanji.json
+*kanji-part1.json
+*kanji-part2.json
+*kanji-details-*.json
+*vocabulary-all.json
+*vocab-n1.json
+*vocab-n2.json
+*words-categorized.json
+*words-sentences.json
+database/verbs.json
+frontend/src/lib/data/reading.json
+database/reading.json
+frontend/public/books/*.pdf
+frontend/public/books/**/*.pdf
+# Scratch and temporary scripts
+scratch/
+/scratch/
+
+# Logs & debug
+*.log
+*.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+*.pem
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# TypeScript build info
+*.tsbuildinfo
+next-env.d.ts
+database/

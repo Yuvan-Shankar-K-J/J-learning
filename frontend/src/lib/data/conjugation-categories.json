@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ccat_01_foundational",
+    "number": "01",
+    "title": "Foundational Base Forms (基本形・活用)",
+    "description": "The bedrock verb conjugations: Dictionary citation form, polite ます forms, connective て forms, and plain past/negative states."
+  },
+  {
+    "id": "ccat_02_voice",
+    "number": "02",
+    "title": "Auxiliary Voice Transformations (受身・使役・可能)",
+    "description": "Morphological voice modulations: Potential ability (可能), Passive affectation (受身), Causative direction (使役), and Forced Causative-Passive (使役受身)."
+  },
+  {
+    "id": "ccat_03_mood_volition",
+    "number": "03",
+    "title": "Mood, Volition & Commands (意向・命令・禁止)",
+    "description": "Illocutionary and directive forms: Casual invitations/resolutions (意向形), urgent authoritative commands (命令形), and strict prohibitions (禁止形)."
+  },
+  {
+    "id": "ccat_04_conditionals_desires",
+    "number": "04",
+    "title": "Conditionals, Desires & Conjectures (仮定・願望・推量)",
+    "description": "Hypothetical conditionality (〜ば, 〜たら), personal wishes and aspirations (〜たい), and visual sensory conjectures (〜そうだ)."
+  },
+  {
+    "id": "ccat_05_adjectives",
+    "number": "05",
+    "title": "Adjective Conjugation Matrix (形容詞活用体系)",
+    "description": "Comprehensive inflection suites for both I-adjectives (い形容詞) and Na-adjectives (な形容動詞) across tenses, negatives, adverbs, and connections."
+  }
+]

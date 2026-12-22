@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pcat_01_case",
+    "number": "01",
+    "title": "Core Case Particles (格助詞)",
+    "description": "Essential grammatical relation markers connecting nominal arguments directly to verbs and predicates."
+  },
+  {
+    "id": "pcat_02_topic_focus",
+    "number": "02",
+    "title": "Topic, Focus & Delimiting Particles (取り立て助詞・副助詞)",
+    "description": "Pragmatic markers specifying scope, emphasis, exclusivity, inclusion, and degree."
+  },
+  {
+    "id": "pcat_03_sentence_ending",
+    "number": "03",
+    "title": "Sentence-Ending & Emotional Particles (終助詞)",
+    "description": "Discourse markers expressing illocutionary force, confirmation, assertion, emotional nuance, and gendered speech."
+  },
+  {
+    "id": "pcat_04_conjunctive",
+    "number": "04",
+    "title": "Conjunctive & Clause-Linking Particles (接続助詞)",
+    "description": "Clause-level conjunctions establishing logical conditionality, causality, temporal sequence, and contradiction."
+  },
+  {
+    "id": "pcat_05_compound",
+    "number": "05",
+    "title": "Compound Relational Particles (複合助詞)",
+    "description": "Multi-word lexicalized postpositional phrases serving specialized case and relational roles in intermediate/advanced Japanese."
+  }
+]

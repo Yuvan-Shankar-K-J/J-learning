@@ -1,0 +1,74 @@
+[
+  {
+    "id": "convcat_01_greetings",
+    "number": "01",
+    "title": "Daily Life, Greetings & Routine (日常・挨拶・家庭)",
+    "description": "Essential morning greetings, neighborly catch-ups, household chores, weather talk, and family discussions."
+  },
+  {
+    "id": "convcat_02_transit",
+    "number": "02",
+    "title": "Travel, Transport & Finding Ways (旅行・交通・道案内)",
+    "description": "Buying train tickets, shinkansen journeys, asking directions in Tokyo/Kyoto, taxi rides, and airport customs."
+  },
+  {
+    "id": "convcat_03_dining",
+    "number": "03",
+    "title": "Dining Out, Izakaya & Cafes (外食・居酒屋・カフェ)",
+    "description": "Ordering ramen and sushi, making reservations, dietary requests, calling staff (すいません), and splitting the bill."
+  },
+  {
+    "id": "convcat_04_shopping",
+    "number": "04",
+    "title": "Shopping & Convenience Stores (買い物・コンビニ・サービス)",
+    "description": "Konbini point cards, clothing fitting rooms, electronic tax-free purchases, asking prices, and returns."
+  },
+  {
+    "id": "convcat_05_academics",
+    "number": "05",
+    "title": "School, University & Studying (学校・大学・勉強・図書館)",
+    "description": "Classroom discussions, asking sensei questions, borrowing library books, study clubs, and exam preparations."
+  },
+  {
+    "id": "convcat_06_workplace",
+    "number": "06",
+    "title": "Office, Keigo & Business (職場・ビジネス・敬語・面談)",
+    "description": "Business phone calls, client greetings, meetings, status reports (ほうれんそう), overtime, and job interviews."
+  },
+  {
+    "id": "convcat_07_social",
+    "number": "07",
+    "title": "Friendship, Romance & Weekends (友人・恋愛・週末の余暇)",
+    "description": "Inviting friends out, karaoke outings, dating conversations, discussing personal feelings, and deep heart-to-hearts."
+  },
+  {
+    "id": "convcat_08_health",
+    "number": "08",
+    "title": "Clinic, Hospital & Pharmacy (病院・クリニック・薬局・健康)",
+    "description": "Explaining symptoms, taking medicine dosages, dentist checkups, insurance cards, and wellness advice."
+  },
+  {
+    "id": "convcat_09_emergency",
+    "number": "09",
+    "title": "Housing, City Hall & Services (住まい・区役所・公共手続き)",
+    "description": "Apartment hunting with realtors, garbage sorting rules, registering residency at city hall, and utility setups."
+  },
+  {
+    "id": "convcat_10_culture",
+    "number": "10",
+    "title": "Culture, Festivals & Seasons (伝統文化・お祭り・四季・年中行事)",
+    "description": "Hanami cherry blossom picnics, summer matsuri yukata, New Year shrine visits (初詣), and onsen etiquette."
+  },
+  {
+    "id": "convcat_11_hobbies",
+    "number": "11",
+    "title": "Hobbies, Entertainment & Tech (趣味・エンタメ・最新技術・ゲーム)",
+    "description": "Anime conventions, manga recommendations, gaming online with friends, photography, and fitness gyms."
+  },
+  {
+    "id": "convcat_12_deep_topics",
+    "number": "12",
+    "title": "Society, Opinions & Ambitions (社会問題・意見交換・将来の夢)",
+    "description": "Discussing current news, environmental sustainability, career aspirations, cross-cultural reflections, and philosophy."
+  }
+]

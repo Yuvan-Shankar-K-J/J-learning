@@ -1,0 +1,74 @@
+[
+  {
+    "id": "readcat_01_folktales",
+    "number": "01",
+    "title": "N5 Pure Kana Library & Folktales (ひらがな・昔話)",
+    "description": "100% Hiragana and Katakana beginner passages (zero kanji, natural word spacing) alongside classic Japanese folktales."
+  },
+  {
+    "id": "readcat_02_culture",
+    "number": "02",
+    "title": "Customs, Traditions & Lifestyle (伝統文化・年中行事・日本人の心)",
+    "description": "In-depth explorations of the tea ceremony (茶道), Zen aesthetics (侘び寂び), New Year traditions, and daily manners."
+  },
+  {
+    "id": "readcat_03_nature",
+    "number": "03",
+    "title": "Nature, Four Seasons & Wildlife (四季の移ろい・自然環境・動植物)",
+    "description": "The deep cultural reverence for seasonal transitions, cherry blossoms, autumn foliage, Mount Fuji, and regional ecosystems."
+  },
+  {
+    "id": "readcat_04_travel",
+    "number": "04",
+    "title": "Travelogues & Regional Geography (日本探訪・紀行文・地方の魅力)",
+    "description": "Vivid narrative journeys across Hokkaido, the old streets of Kyoto, Okinawa’s coral shores, and hidden onsen towns."
+  },
+  {
+    "id": "readcat_05_food",
+    "number": "05",
+    "title": "Gastronomy & Culinary Culture (和食の真髄・発酵・食文化)",
+    "description": "The UNESCO-registered world of Washoku, seasonal delicacies, ramen craftsmanship, fermented foods (miso, sake), and tea."
+  },
+  {
+    "id": "readcat_06_society",
+    "number": "06",
+    "title": "Modern Society, Trends & Cities (現代社会・都市論・若者文化)",
+    "description": "Analytical essays examining Tokyo’s hyper-modern infrastructure, work-life balance shifts, demographic changes, and pop culture."
+  },
+  {
+    "id": "readcat_07_science",
+    "number": "07",
+    "title": "Science, Technology & AI (科学技術・先端研究・環境問題)",
+    "description": "Japanese advancements in bullet train bullet engineering, robotics, space research, renewable energy, and digital society."
+  },
+  {
+    "id": "readcat_08_history",
+    "number": "08",
+    "title": "Historical Epochs & Biographies (歴史の転換点・偉人伝・時代考察)",
+    "description": "The Sengoku warlords, the peace of the Edo period, the Meiji Restoration, and notable historical thinkers and artists."
+  },
+  {
+    "id": "readcat_09_essays",
+    "number": "09",
+    "title": "Personal Essays & Reflections (心のエッセイ・随筆・回想録)",
+    "description": "Introspective literary essays on human connections, loneliness, memories of childhood, language learning, and gratitude."
+  },
+  {
+    "id": "readcat_10_literature",
+    "number": "10",
+    "title": "Literary Shorts & Masterpieces (名作文学・短編小説・近代文学)",
+    "description": "Adapted excerpts and evocative short fiction inspired by Natsume Soseki, Akutagawa Ryunosuke, Kenji Miyazawa, and Dazai Osamu."
+  },
+  {
+    "id": "readcat_11_art",
+    "number": "11",
+    "title": "Art, Architecture & Craft (工芸美・建築・現代アート)",
+    "description": "Woodblock printing (浮世絵), temple carpentry, ceramic traditions (有田焼), contemporary design, and garden architecture."
+  },
+  {
+    "id": "readcat_12_philosophy",
+    "number": "12",
+    "title": "Philosophy, Wisdom & Mindset (東洋思想・人生観・言葉の力)",
+    "description": "Contemplations on Ikigai (生きがい), perseverance, mindfulness, harmonious coexistence, and finding purpose in everyday life."
+  }
+]
