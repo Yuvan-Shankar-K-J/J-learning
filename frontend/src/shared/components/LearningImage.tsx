@@ -8,41 +8,30 @@ interface LearningImageProps {
   className?: string;
 }
 
-function toLocalAssetUrl(src: string): string | null {
+function toLocalAssetUrl(src?: string | null): string | null {
+  if (!src) return null;
   const marker = '/learning-media/';
   const idx = src.indexOf(marker);
-  if (idx === -1) return null;
-  return `/api/assets/${src.slice(idx + marker.length)}?v=4`;
-}
-
-function resolveInitialSrc(src?: string | null): string | null {
-  if (!src) return null;
-  if (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
-    return toLocalAssetUrl(src) ?? src;
-  }
-  return src;
+  if (idx === -1) return src;
+  return `/api/assets/${src.slice(idx + marker.length)}?v=5`;
 }
 
 export default function LearningImage({ src, alt, className = '' }: LearningImageProps) {
-  const [activeSrc, setActiveSrc] = useState<string | null>(() => resolveInitialSrc(src));
+  const [activeSrc, setActiveSrc] = useState<string | null>(() => toLocalAssetUrl(src));
   const [triedFallback, setTriedFallback] = useState(false);
 
   useEffect(() => {
-    setActiveSrc(resolveInitialSrc(src));
+    setActiveSrc(toLocalAssetUrl(src));
     setTriedFallback(false);
   }, [src]);
 
   if (!activeSrc) return null;
 
   const handleError = () => {
-    if (!triedFallback && src) {
-      const localUrl = toLocalAssetUrl(src);
-      const fallback = activeSrc === localUrl ? src : localUrl;
-      if (fallback && fallback !== activeSrc) {
-        setTriedFallback(true);
-        setActiveSrc(fallback);
-        return;
-      }
+    if (!triedFallback && src && src !== activeSrc) {
+      setTriedFallback(true);
+      setActiveSrc(src);
+      return;
     }
     setActiveSrc(null);
   };
