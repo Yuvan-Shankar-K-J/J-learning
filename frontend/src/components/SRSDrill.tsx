@@ -32,6 +32,7 @@ import {
   RefreshCw,
   Trophy,
   Check,
+  Palette,
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 
@@ -49,6 +50,15 @@ const TOPIC_OPTIONS: TopicOption[] = [
   { id: 'grammar', title: 'Grammar Points', description: 'Sentence patterns & structure rules', icon: BookOpenCheck },
   { id: 'particles', title: 'Japanese Particles', description: 'は, が, を, に, で & nuance', icon: Compass },
   { id: 'conjugations', title: 'Verb Conjugations', description: 'Te-form, Past, Potential & Passive', icon: Shuffle },
+];
+
+const MULTI_COLOR_PALETTE = [
+  { card: 'bg-[#FFF5F0] border-[#E8633A]/45 dark:bg-[#2A1C18] dark:border-[#E8633A]/40', badge: 'bg-[#E8633A]/15 text-[#E8633A]' },
+  { card: 'bg-[#F0F7FF] border-[#3B88C3]/45 dark:bg-[#16222E] dark:border-[#3B88C3]/40', badge: 'bg-[#3B88C3]/15 text-[#3B88C3]' },
+  { card: 'bg-[#ECFDF5] border-[#10B981]/45 dark:bg-[#132822] dark:border-[#10B981]/40', badge: 'bg-[#10B981]/15 text-[#059669] dark:text-[#34D399]' },
+  { card: 'bg-[#FFFBEB] border-[#F59E0B]/45 dark:bg-[#2B2313] dark:border-[#F59E0B]/40', badge: 'bg-[#F59E0B]/15 text-[#D97706] dark:text-[#FBBF24]' },
+  { card: 'bg-[#F5F3FF] border-[#8B5CF6]/45 dark:bg-[#221B33] dark:border-[#8B5CF6]/40', badge: 'bg-[#8B5CF6]/15 text-[#7C3AED] dark:text-[#A78BFA]' },
+  { card: 'bg-[#FFF1F2] border-[#F43F5E]/45 dark:bg-[#2B171D] dark:border-[#F43F5E]/40', badge: 'bg-[#F43F5E]/15 text-[#E11D48] dark:text-[#FB7185]' },
 ];
 
 const CHAPTER_MAP: Partial<Record<FlashcardTopic, CurriculumCategory[]>> = {
@@ -78,6 +88,7 @@ export default function SRSDrill() {
   const [direction, setDirection] = useState<FlashcardDirection>('recognition');
   const [isShuffle, setIsShuffle] = useState<boolean>(true);
   const [autoPlayAudio, setAutoPlayAudio] = useState<boolean>(false);
+  const [isMultiColor, setIsMultiColor] = useState<boolean>(false);
   const [localShowRomaji, setLocalShowRomaji] = useState<boolean>(showRomaji);
 
   const [cards, setCards] = useState<FlashcardItem[]>([]);
@@ -540,6 +551,28 @@ export default function SRSDrill() {
                   />
                 </span>
               </button>
+
+              <button
+                type="button"
+                onClick={() => setIsMultiColor(!isMultiColor)}
+                className="flex items-center justify-between rounded-2xl border border-stone-200/80 dark:border-white/10 bg-[#FBF7F2] lg:bg-[#F5F5F6] dark:bg-white/5 px-4 py-3 cursor-pointer md:col-span-2"
+              >
+                <span className="inline-flex items-center gap-2 text-xs font-bold text-[#181814] dark:text-white">
+                  <Palette className="h-3.5 w-3.5 text-[#E8633A]" />
+                  <span>Multi-color</span>
+                </span>
+                <span
+                  className={`relative inline-flex h-6 w-11 shrink-0 rounded-full p-0.5 transition-colors ${
+                    isMultiColor ? 'bg-[#E8633A]' : 'bg-stone-300 dark:bg-stone-700'
+                  }`}
+                >
+                  <span
+                    className={`inline-block h-5 w-5 rounded-full bg-white shadow-xs transition-transform ${
+                      isMultiColor ? 'translate-x-5' : 'translate-x-0'
+                    }`}
+                  />
+                </span>
+              </button>
             </div>
 
             <div className="pt-4 border-t border-stone-200/70 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
@@ -588,6 +621,19 @@ export default function SRSDrill() {
             </button>
 
             <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setIsMultiColor(!isMultiColor)}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold transition cursor-pointer ${
+                  isMultiColor
+                    ? 'border-[#E8633A] bg-[#E8633A]/10 text-[#E8633A]'
+                    : 'border-stone-200/80 dark:border-white/10 bg-[#FBF7F2] dark:bg-white/5 text-[#181814] dark:text-white'
+                }`}
+              >
+                <Palette className="h-3.5 w-3.5" />
+                <span>Multi-color</span>
+              </button>
+
               <button
                 type="button"
                 onClick={() => setLocalShowRomaji(!localShowRomaji)}
@@ -651,12 +697,17 @@ export default function SRSDrill() {
               <ChevronLeft className="h-5 w-5" />
             </button>
 
+            {(() => {
+              const cardTheme = isMultiColor
+                ? MULTI_COLOR_PALETTE[currentIndex % MULTI_COLOR_PALETTE.length]
+                : { card: 'border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] hover:border-[#E8633A]/50', badge: 'bg-[#E8633A]/10 text-[#E8633A]' };
+              return (
             <div
               onClick={handleFlip}
-              className="flex-1 relative cursor-pointer min-h-[380px] rounded-[28px] border border-stone-200/80 dark:border-white/10 bg-white dark:bg-[#1E1E20] p-6 sm:p-10 flex flex-col items-center justify-center text-center shadow-sm hover:border-[#E8633A]/50 transition select-none"
+              className={`flex-1 relative cursor-pointer min-h-[380px] rounded-[28px] border p-6 sm:p-10 flex flex-col items-center justify-center text-center shadow-sm transition-colors select-none ${cardTheme.card}`}
             >
               <div className="w-full flex items-center justify-between mb-6">
-                <span className="text-[11px] font-bold uppercase tracking-wider rounded-full px-3 py-1 bg-[#E8633A]/10 text-[#E8633A]">
+                <span className={`text-[11px] font-bold uppercase tracking-wider rounded-full px-3 py-1 ${cardTheme.badge}`}>
                   {activeCard.front.subtext || activeCard.topic}
                 </span>
                 <span className="text-xs text-stone-400 flex items-center gap-1">
@@ -793,6 +844,8 @@ export default function SRSDrill() {
                 </div>
               )}
             </div>
+              );
+            })()}
 
             <button
               type="button"
