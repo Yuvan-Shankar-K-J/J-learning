@@ -2,7 +2,7 @@ import type { NextAuthOptions } from 'next-auth';
 import CredentialsProvider from 'next-auth/providers/credentials';
 import { AUTH_SECRET } from '@/shared/lib/auth-secret';
 
-const isProd = process.env.NODE_ENV === 'production';
+const useSecureCookie = Boolean(process.env.NEXTAUTH_URL?.startsWith('https://'));
 const BACKEND_URL =
   process.env.BACKEND_URL ||
   process.env.NEXT_PUBLIC_BACKEND_URL ||
@@ -12,25 +12,13 @@ export type AppRole = 'ORGANIZER' | 'LEARNER';
 
 export const authOptions: NextAuthOptions = {
   secret: AUTH_SECRET,
+  useSecureCookies: useSecureCookie,
   session: {
     strategy: 'jwt',
     maxAge: 30 * 24 * 60 * 60,
   },
   jwt: {
     maxAge: 30 * 24 * 60 * 60,
-  },
-  cookies: {
-    sessionToken: {
-      name: isProd
-        ? '__Secure-next-auth.session-token'
-        : 'next-auth.session-token',
-      options: {
-        httpOnly: true,
-        sameSite: 'lax',
-        path: '/',
-        secure: isProd,
-      },
-    },
   },
   pages: {
     signIn: '/login',
