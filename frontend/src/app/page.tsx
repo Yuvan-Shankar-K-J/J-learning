@@ -5,6 +5,7 @@ import dynamic from 'next/dynamic';
 import { useSession, signOut } from 'next-auth/react';
 import DashboardOverview from '@/components/DashboardOverview';
 import KanjiDetailModal from '@/components/KanjiDetailModal';
+import MobileDrawer from '@/components/MobileDrawer';
 import AppSelect from '@/shared/components/AppSelect';
 import { useAppStore } from '@/shared/lib/store';
 import type { AppTabId } from '@/shared/lib/navigation';
@@ -26,6 +27,7 @@ import {
   GraduationCap,
   Library,
   MessageCircle,
+  Menu,
 } from 'lucide-react';
 
 function StudioLoader({ title }: { title: string }) {
@@ -87,6 +89,7 @@ const LEVELS: ('ALL' | JLPTLevel)[] = ['N5', 'N4', 'N3', 'N2', 'N1', 'ALL'];
 
 export default function Home() {
   const { data: session } = useSession();
+  const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
   const {
     activeTab,
     setActiveTab,
@@ -386,16 +389,26 @@ export default function Home() {
       <div className="lg:hidden min-h-screen bg-[#F3EAE0] dark:bg-[#12110F] text-[#181814] dark:text-[#F3EAE0] pb-24">
         {/* Compact Mobile Top Bar */}
         <header className="sticky top-0 z-40 bg-[#FBF7F2]/95 dark:bg-[#181714]/95 backdrop-blur-md border-b border-stone-300/60 dark:border-white/10 px-4 py-3 flex items-center justify-between gap-2">
-          <button
-            type="button"
-            onClick={() => goTab('dashboard')}
-            className="flex items-center gap-2"
-          >
-            <span className="w-7 h-7 rounded-xl bg-[#8C8625] text-[#FBF7F2] flex items-center justify-center font-black text-xs">
-              J
-            </span>
-            <span className="text-sm font-extrabold">J learning</span>
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setMobileDrawerOpen(true)}
+              aria-label="Open navigation menu"
+              className="p-2 -ml-1 rounded-xl bg-[#F3EAE0] dark:bg-white/10 text-[#181814] dark:text-[#F3EAE0]"
+            >
+              <Menu className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => goTab('dashboard')}
+              className="flex items-center gap-2"
+            >
+              <span className="w-7 h-7 rounded-xl bg-[#8C8625] text-[#FBF7F2] flex items-center justify-center font-black text-xs">
+                J
+              </span>
+              <span className="text-sm font-extrabold">J learning</span>
+            </button>
+          </div>
 
           <div className="flex items-center gap-1.5">
             <span className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-[#F3EAE0] dark:bg-white/10 text-[11px] font-bold">
@@ -421,6 +434,11 @@ export default function Home() {
         </header>
 
         <main className="px-3.5 py-4">{renderActiveStudio()}</main>
+
+        <MobileDrawer
+          isOpen={mobileDrawerOpen}
+          onClose={() => setMobileDrawerOpen(false)}
+        />
 
         {/* Mobile Bottom Tab Bar */}
         <nav className="fixed bottom-0 inset-x-0 z-40 bg-[#FBF7F2]/95 dark:bg-[#181714]/95 backdrop-blur-md border-t border-stone-300/60 dark:border-white/10 px-2 py-1.5 flex items-center justify-around">
