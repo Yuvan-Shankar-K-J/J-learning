@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build --webpack",
-    "start": "NODE_OPTIONS='--max-old-space-size=400' next start -H 0.0.0.0 -p ${PORT:-10000}",
+    "start": "NODE_OPTIONS='--max-old-space-size=256' next start -H 0.0.0.0 -p ${PORT:-10000}",
     "lint": "eslint"
   },
   "browserslist": [
