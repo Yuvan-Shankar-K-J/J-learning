@@ -7,6 +7,12 @@ export default withAuth(
     const role = req.nextauth.token?.role as string | undefined;
     const { pathname } = req.nextUrl;
 
+    if (pathname === '/login' && req.nextauth.token) {
+      return NextResponse.redirect(
+        new URL(role === 'ORGANIZER' ? '/organizer' : '/', req.url),
+      );
+    }
+
     if (pathname.startsWith('/organizer') && role !== 'ORGANIZER') {
       return NextResponse.redirect(new URL('/', req.url));
     }
@@ -22,9 +28,13 @@ export default withAuth(
     pages: {
       signIn: '/login',
     },
+    callbacks: {
+      authorized: ({ req, token }) =>
+        req.nextUrl.pathname === '/login' || Boolean(token),
+    },
   },
 );
 
 export const config = {
-  matcher: ['/', '/organizer/:path*'],
+  matcher: ['/', '/login', '/organizer/:path*'],
 };

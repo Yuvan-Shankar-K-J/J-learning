@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { signIn } from 'next-auth/react';
+import { signIn, useSession } from 'next-auth/react';
 import { z } from 'zod';
 import { LogIn, User } from 'lucide-react';
 import PasswordInput from '@/shared/components/PasswordInput';
@@ -14,11 +14,19 @@ const LoginSchema = z.object({
 });
 
 export default function LoginPage() {
+  const { data: session, status } = useSession();
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [rememberMe, setRememberMe] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    if (status === 'authenticated') {
+      const role = (session?.user as { role?: string } | undefined)?.role;
+      window.location.replace(role === 'ORGANIZER' ? '/organizer' : '/');
+    }
+  }, [status, session]);
 
   useEffect(() => {
     try {
@@ -86,7 +94,7 @@ export default function LoginPage() {
       const target =
         sessionData?.user?.role === 'ORGANIZER' ? '/organizer' : '/';
 
-      window.location.assign(target);
+      window.location.replace(target);
     } catch {
       setError('Unable to sign in right now. Please try again.');
       setLoading(false);
