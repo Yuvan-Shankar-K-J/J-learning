@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { tryFetchBackend } from '@/shared/lib/backend-client';
 import { readDatabaseJson } from '@/shared/lib/database-path';
 
 let cachedDossiersList: any[] | null = null;
@@ -90,6 +91,13 @@ export async function GET(
   { params }: { params: Promise<{ id: string }> }
 ) {
   const { id } = await params;
+
+  const backendDossier = await tryFetchBackend<Record<string, unknown>>(
+    `/api/radicals/${encodeURIComponent(id)}/dossier`,
+  );
+  if (backendDossier) {
+    return NextResponse.json(backendDossier);
+  }
 
   // 1. Direct read from database/radical_dossiers.json + enrich with all matching kanji from kanji.json
   const dossiersList = getDossiersData();

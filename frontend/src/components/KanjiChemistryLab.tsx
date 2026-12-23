@@ -992,12 +992,12 @@ export default function KanjiChemistryLab({
                 </div>
               ) : (
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5 max-h-[500px] overflow-y-auto pr-1">
-                {filteredRadicals.map(rad => {
+                {filteredRadicals.map((rad, idx) => {
                   const isSelected = slots.some(s => s?.radical === rad.radical);
 
                   return (
                     <div
-                      key={rad.number}
+                      key={`${rad.number}-${rad.radical}-${idx}`}
                       className={`rounded-2xl border p-2.5 transition-all text-left relative group ${isSelected
                           ? 'border-[#E8633A] bg-[#f7f4f7]/50 dark:bg-[#f4f1f6] dark:bg-white/10 ring-2 ring-black/10 dark:ring-white/20'
                           : 'border-black/10 dark:border-white/15 bg-white dark:bg-[#1a1a1d] hover:border-[#111111]/40 dark:hover:border-white/40 dark:hover:border-black/10 hover:shadow-xs'
@@ -1176,9 +1176,9 @@ export default function KanjiChemistryLab({
               <span className="text-[11px]">Click any radical for full dossier &amp; etymology</span>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5">
-              {encyclopediaRadicals.map(rad => (
+              {encyclopediaRadicals.map((rad, idx) => (
                 <div
-                  key={rad.number}
+                  key={`${rad.number}-${rad.radical}-${idx}`}
                   onClick={() => handleOpenRadical(rad)}
                   className="cursor-pointer rounded-2xl border border-black/10 dark:border-white/15 bg-white dark:bg-[#1a1a1d] p-4 hover:border-[#111111] dark:hover:border-white/50 hover:shadow-md transition-all flex flex-col justify-between space-y-3 group"
                 >

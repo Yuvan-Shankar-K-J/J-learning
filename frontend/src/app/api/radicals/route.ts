@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { tryFetchBackend } from '@/shared/lib/backend-client';
 import { readDatabaseJson } from '@/shared/lib/database-path';
 
 let cachedRadicals: any[] | null = null;
@@ -12,19 +13,39 @@ function getRadicalsData(): any[] {
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
+  const requestedLimit = Number(searchParams.get('limit') || '50');
+  const requestedOffset = Number(searchParams.get('offset') || '0');
 
-  // 1. Try querying backend service on port 4000 if available
-  try {
-    const backendUrl = `http://localhost:4000/api/radicals?${searchParams.toString()}`;
-    const res = await fetch(backendUrl, { next: { revalidate: 30 } });
-    if (res.ok) {
-      const data = await res.json();
-      if (data && Array.isArray(data.items) && data.items.length > 0) {
-        return NextResponse.json(data);
+  if (requestedLimit > 50 && requestedOffset === 0) {
+    const pageCount = Math.min(Math.ceil(requestedLimit / 50), 6);
+    const pages = await Promise.all(
+      Array.from({ length: pageCount }, (_, i) => {
+        const params = new URLSearchParams(searchParams.toString());
+        params.set('offset', String(i * 50));
+        params.set('limit', '50');
+        return tryFetchBackend<{ items?: { number?: number }[]; total?: number }>('/api/radicals', params);
+      }),
+    );
+    const seen = new Set<number>();
+    const mergedItems: { number?: number }[] = [];
+    for (const p of pages) {
+      for (const item of p?.items || []) {
+        if (typeof item?.number === 'number') {
+          if (seen.has(item.number)) continue;
+          seen.add(item.number);
+        }
+        mergedItems.push(item);
       }
     }
-  } catch {
-    // Backend offline or unreachable, read directly from database folder
+    if (mergedItems.length > 0) {
+      const total = pages.find((p) => typeof p?.total === 'number')?.total ?? mergedItems.length;
+      return NextResponse.json({ items: mergedItems.slice(0, requestedLimit), total });
+    }
+  } else {
+    const backendData = await tryFetchBackend<{ items?: unknown[] }>('/api/radicals', searchParams);
+    if (backendData && Array.isArray(backendData.items) && backendData.items.length > 0) {
+      return NextResponse.json(backendData);
+    }
   }
 
   // 2. Direct read from database/radicals.json (cached)

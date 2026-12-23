@@ -47,7 +47,6 @@ interface PreviewPassage {
   vocabularyGlossary?: GlossaryWord[];
 }
 
-const WEEKDAY_INITIALS = ['S', 'M', 'T', 'W', 'T', 'F', 'S'];
 
 export default function DashboardOverview() {
   const { data: session } = useSession();
@@ -140,35 +139,6 @@ export default function DashboardOverview() {
       c === 0 ? 18 : Math.max(25, Math.round((c / maxVal) * 100)),
     );
   }, [summaryRange, recentLogs]);
-
-  // Real monthly calendar for Mobile Easy Lang UI
-  const calendarData = useMemo(() => {
-    const now = new Date();
-    const year = now.getFullYear();
-    const month = now.getMonth();
-    const monthLabel = now.toLocaleString('en-US', {
-      month: 'long',
-      year: 'numeric',
-    });
-    const firstDayOffset = new Date(year, month, 1).getDay();
-    const daysInMonth = new Date(year, month + 1, 0).getDate();
-    const todayDate = now.getDate();
-
-    const activeDays = new Set<number>();
-    for (const log of recentLogs || []) {
-      const d = new Date(log.createdAt);
-      if (d.getFullYear() === year && d.getMonth() === month) {
-        activeDays.add(d.getDate());
-      }
-    }
-    if (streakCount > 0) {
-      for (let i = 0; i < Math.min(streakCount, todayDate); i++) {
-        activeDays.add(todayDate - i);
-      }
-    }
-
-    return { monthLabel, firstDayOffset, daysInMonth, todayDate, activeDays };
-  }, [recentLogs, streakCount]);
 
   const handleSaveToSrs = (wordObj: GlossaryWord) => {
     const target = wordObj.word || '';
@@ -557,8 +527,8 @@ export default function DashboardOverview() {
       {/* 2. MOBILE APP (lg:hidden) — Easy Lang Oatmeal & Memory Cards      */}
       {/* ================================================================= */}
       <div className="lg:hidden space-y-5">
-        {/* Streak & Monthly Star Calendar Card */}
-        <section className="rounded-[28px] bg-[#FBF7F2] dark:bg-[#1B1A17] border border-stone-300/60 dark:border-white/10 p-5 space-y-5 shadow-xs">
+        {/* Streak Summary Card */}
+        <section className="rounded-[28px] bg-[#FBF7F2] dark:bg-[#1B1A17] border border-stone-300/60 dark:border-white/10 p-5 shadow-xs">
           <div className="text-center space-y-2.5 pt-1">
             <div className="text-5xl font-black text-[#EA7E56] leading-none">
               {streakCount}
@@ -581,53 +551,6 @@ export default function DashboardOverview() {
                 </span>{' '}
                 rate
               </p>
-            </div>
-          </div>
-
-          <div className="rounded-2xl bg-[#F3EAE0]/85 dark:bg-white/5 p-3.5 border border-stone-300/50 dark:border-white/10">
-            <p className="text-center text-xs font-extrabold mb-2.5">
-              {calendarData.monthLabel}
-            </p>
-            <div className="grid grid-cols-7 gap-1 text-center text-[10px] font-bold text-[#EA7E56] mb-1.5">
-              {WEEKDAY_INITIALS.map((d, i) => (
-                <span key={i}>{d}</span>
-              ))}
-            </div>
-            <div className="grid grid-cols-7 gap-1 text-center text-[11px] font-semibold">
-              {Array.from({ length: calendarData.firstDayOffset }).map(
-                (_, i) => (
-                  <span key={`m-empty-${i}`} />
-                ),
-              )}
-              {Array.from({ length: calendarData.daysInMonth }).map(
-                (_, idx) => {
-                  const dayNum = idx + 1;
-                  const isStarred = calendarData.activeDays.has(dayNum);
-                  const isToday = dayNum === calendarData.todayDate;
-                  return (
-                    <div
-                      key={dayNum}
-                      className="flex items-center justify-center h-7"
-                    >
-                      {isStarred ? (
-                        <span className="w-6 h-6 rounded-full bg-[#EA7E56] text-[#181814] flex items-center justify-center">
-                          <Star className="w-3 h-3 fill-[#181814]" />
-                        </span>
-                      ) : (
-                        <span
-                          className={`w-6 h-6 rounded-full flex items-center justify-center ${
-                            isToday
-                              ? 'border-2 border-[#181814] dark:border-[#DFD89E] font-black'
-                              : ''
-                          }`}
-                        >
-                          {dayNum}
-                        </span>
-                      )}
-                    </div>
-                  );
-                },
-              )}
             </div>
           </div>
         </section>
@@ -679,6 +602,101 @@ export default function DashboardOverview() {
                 Guided
               </button>
             </div>
+          </div>
+        </section>
+
+        {/* Awesome work! Progress Ring & Swipeable Memory Cards (Easy Lang Mobile) */}
+        <section className="rounded-[28px] bg-[#FBF7F2] dark:bg-[#1B1A17] border border-stone-300/60 dark:border-white/10 p-5 space-y-5 shadow-xs">
+          <div>
+            <h2 className="text-3xl font-black tracking-tight text-[#181814] dark:text-[#FBF7F2] leading-[1.05]">
+              Awesome
+              <br />
+              work!
+            </h2>
+            <p className="text-xs font-bold text-[#181814] dark:text-stone-300 mt-2 flex items-center gap-1">
+              <span className="text-[#EA7E56] font-black">⚡</span>
+              <span>{srsItems.length} New words</span>
+            </p>
+          </div>
+
+          <div className="flex flex-col items-center justify-center py-2">
+            <div className="relative w-32 h-32 rounded-full border-[12px] border-[#F3EAE0] dark:border-white/10 flex items-center justify-center">
+              <span
+                className="absolute -right-2.5 top-1/2 -translate-y-1/2 w-3.5 h-3.5 rounded-full bg-[#EA7E56] shadow-xs"
+              />
+              <span className="text-xl font-black text-[#181814] dark:text-white">
+                {accuracyPct}%
+              </span>
+            </div>
+            <div className="w-full flex justify-end mt-1">
+              <span className="text-[11px] font-bold text-stone-500 dark:text-stone-400">
+                {new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
+              </span>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 gap-2.5">
+            {mobileMemoryCards.map((c) => (
+              <button
+                key={`aw-${c.id}`}
+                type="button"
+                onClick={() => setActiveTab(c.id)}
+                className={`${c.bg} ${c.text} rounded-2xl p-3 text-left flex flex-col justify-between min-h-[104px] shadow-xs`}
+              >
+                <div>
+                  <p className="font-jp text-sm font-black truncate">{c.jp}</p>
+                  <p className="text-[10px] font-semibold opacity-75 truncate">
+                    [{c.reading}]
+                  </p>
+                </div>
+                <p className="text-[11px] font-bold truncate">{c.title}</p>
+              </button>
+            ))}
+          </div>
+        </section>
+
+        {/* Mastery Breakdown Card (Easy Lang Mobile: 75% Congratulations!) */}
+        <section className="rounded-[28px] bg-[#FBF7F2] dark:bg-[#1B1A17] border border-stone-300/60 dark:border-white/10 p-5 space-y-4 shadow-xs">
+          <div>
+            <div className="text-5xl font-black text-[#746E1B] dark:text-[#DFD89E] leading-none">
+              {accuracyPct}%
+            </div>
+            <p className="text-base font-extrabold text-[#746E1B] dark:text-[#DFD89E] mt-1">
+              Congratulations!
+            </p>
+          </div>
+
+          <div className="space-y-2">
+            <p className="text-xs font-bold text-[#181814] dark:text-stone-300">
+              Got it!
+            </p>
+            <div className="grid grid-cols-2 gap-2">
+              {mobileMemoryCards.map((c) => (
+                <div
+                  key={`got-${c.id}`}
+                  className={`rounded-xl p-2.5 ${c.bg} ${c.text}`}
+                >
+                  <p className="font-jp text-xs font-black truncate">{c.jp}</p>
+                  <p className="text-[10px] font-semibold opacity-75 truncate">{c.title}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-2 pt-1">
+            <p className="text-xs font-bold text-[#181814] dark:text-stone-300">
+              Needs review
+            </p>
+            <button
+              type="button"
+              onClick={() => setActiveTab('srs')}
+              className="w-full rounded-2xl bg-[#F3EAE0] dark:bg-white/10 p-3 flex items-center justify-between text-left"
+            >
+              <span className="text-xs font-bold text-[#181814] dark:text-white">
+                {dueSRSCount > 0 ? `${dueSRSCount} cards waiting` : 'All caught up — practice more'}
+              </span>
+              <ArrowRight className="w-4 h-4 text-[#EA7E56]" />
+            </button>
           </div>
         </section>
 

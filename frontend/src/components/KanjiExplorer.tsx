@@ -646,20 +646,12 @@ export default function KanjiExplorer() {
             )}
 
             {/* Bottom Actions Bar */}
-            <div className="pt-4 border-t border-black/10 dark:border-white/15 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <button
-                onClick={handleBackToCatalog}
-                className="flex items-center space-x-2 px-5 py-2.5 rounded-xl border border-black/10 dark:border-white/15 bg-white dark:bg-[#141416] text-xs font-bold text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-slate-750 transition-colors shadow-xs w-full sm:w-auto justify-center"
-              >
-                <ArrowLeft className="h-4 w-4" />
-                <span>Back to kanji</span>
-              </button>
-
-              <div className="flex items-center space-x-2 w-full sm:w-auto justify-end">
+            {(prevKanji || nextKanji) && (
+              <div className="pt-4 border-t border-black/10 dark:border-white/15 flex items-center justify-end gap-2">
                 {prevKanji && (
                   <button
                     onClick={() => handleSelectKanji(prevKanji)}
-                    className="flex-1 sm:flex-none flex items-center justify-center space-x-1.5 px-4 py-2.5 rounded-xl border border-black/10 dark:border-white/15 bg-white dark:bg-[#141416] text-xs font-bold text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 transition-colors"
+                    className="flex-1 sm:flex-none flex items-center justify-center space-x-1.5 px-4 py-2.5 rounded-xl border border-black/10 dark:border-white/15 bg-white dark:bg-[#141416] text-xs font-bold text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 transition-colors cursor-pointer"
                   >
                     <ChevronLeft className="h-4 w-4" />
                     <span>Previous Kanji</span>
@@ -669,14 +661,14 @@ export default function KanjiExplorer() {
                 {nextKanji && (
                   <button
                     onClick={() => handleSelectKanji(nextKanji)}
-                    className="flex-1 sm:flex-none flex items-center justify-center space-x-1.5 px-4 py-2.5 rounded-xl bg-[#f7f4f7] dark:bg-white/10 text-white dark:text-[#111111] text-xs font-bold shadow-md shadow-xs hover:scale-[1.02] transition-all"
+                    className="flex-1 sm:flex-none flex items-center justify-center space-x-1.5 px-4 py-2.5 rounded-xl bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-bold shadow-xs transition-all cursor-pointer"
                   >
                     <span>Next Kanji</span>
                     <ChevronRight className="h-4 w-4" />
                   </button>
                 )}
               </div>
-            </div>
+            )}
 
           </div>
 

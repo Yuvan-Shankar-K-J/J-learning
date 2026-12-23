@@ -1433,40 +1433,25 @@ export default function VerbMatrix() {
         </div>
       </div>
 
-      {/* 6. BOTTOM SEPARATE-PAGE RETURN & PAGER BAR */}
-      <div className="rounded-2xl border border-black/10 dark:border-white/15 bg-white dark:bg-[#141416] p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-        
+      {/* 6. BOTTOM PAGER BAR */}
+      <div className="rounded-2xl border border-black/10 dark:border-white/15 bg-white dark:bg-[#141416] p-4 flex items-center justify-end gap-3">
         <button
-          onClick={() => {
-            setViewMode('catalog');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }}
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#E8633A] text-white text-sm font-bold shadow-md hover:opacity-90 dark:hover:bg-[#111111] dark:hover:bg-white transition-all"
+          onClick={handlePrev}
+          disabled={currentIndex <= 0}
+          className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-black/10 dark:border-white/15 text-xs font-bold text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-[#222226] disabled:opacity-30 disabled:pointer-events-none transition-all"
         >
-          <ArrowLeft className="w-4 h-4" />
-          <span>← Back to All Verbs Catalog</span>
+          <ChevronLeft className="w-4 h-4" />
+          <span>Prev Verb</span>
         </button>
 
-        <div className="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-end">
-          <button
-            onClick={handlePrev}
-            disabled={currentIndex <= 0}
-            className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-black/10 dark:border-white/15 text-xs font-bold text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-[#222226] disabled:opacity-30 disabled:pointer-events-none transition-all"
-          >
-            <ChevronLeft className="w-4 h-4" />
-            <span>Prev Verb</span>
-          </button>
-
-          <button
-            onClick={handleNext}
-            disabled={currentIndex >= filteredVerbs.length - 1}
-            className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-black/10 dark:border-white/15 text-xs font-bold text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-[#222226] disabled:opacity-30 disabled:pointer-events-none transition-all"
-          >
-            <span>Next Verb</span>
-            <ChevronRight className="w-4 h-4" />
-          </button>
-        </div>
-
+        <button
+          onClick={handleNext}
+          disabled={currentIndex >= filteredVerbs.length - 1}
+          className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-black/10 dark:border-white/15 text-xs font-bold text-[#111111] dark:text-slate-200 hover:bg-[#efeaf0] dark:hover:bg-white/10 dark:hover:bg-[#222226] disabled:opacity-30 disabled:pointer-events-none transition-all"
+        >
+          <span>Next Verb</span>
+          <ChevronRight className="w-4 h-4" />
+        </button>
       </div>
 
     </div>

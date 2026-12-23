@@ -502,12 +502,12 @@ export default function KanjiPositionsStudio() {
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 max-h-[540px] overflow-y-auto pr-1">
-              {filteredPartCards.map(r => {
+              {filteredPartCards.map((r, idx) => {
                 const count = radicalExampleCounts.get(r.radical) || 0;
                 const hasExamples = count > 0;
                 return (
                   <button
-                    key={r.number}
+                    key={`${r.number}-${r.radical}-${idx}`}
                     type="button"
                     disabled={!hasExamples}
                     onClick={() => handleOpenPartDetail(r, count)}
