@@ -424,20 +424,21 @@ export default function ReadingComprehension() {
                 </div>
 
                 <div className="space-y-6">
-                  {activePassage.comprehensionQuiz.map((q) => {
-                    const selected = quizAnswers[q.questionNumber];
+                  {activePassage.comprehensionQuiz.map((q, qIdx) => {
+                    const qNum = q.questionNumber ?? qIdx + 1;
+                    const selected = quizAnswers[qNum];
                     const isAnswered = !!selected;
 
                     return (
                       <div 
-                        key={q.questionNumber}
+                        key={`q-${qNum}-${qIdx}`}
                         className="p-6 rounded-3xl border border-black/10 dark:border-white/15 bg-[#f7f4f7] dark:bg-[#1a1a1d] space-y-4"
                       >
                         {/* Question Title */}
                         <div className="space-y-1">
                           <div className="flex items-center space-x-2">
                             <span className="h-6 w-6 rounded-lg bg-[#E8633A] text-white dark:bg-white dark:text-[#111111] font-black text-xs flex items-center justify-center shrink-0">
-                              Q{q.questionNumber}
+                              Q{qNum}
                             </span>
                             <h4 translate="no" className="notranslate font-jp text-base font-bold text-[#111111] dark:text-white">
                               {q.questionJapanese}
@@ -457,7 +458,7 @@ export default function ReadingComprehension() {
 
                         {/* Options A, B, C, D */}
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pl-0 sm:pl-8">
-                          {q.options.map((opt) => {
+                          {q.options.map((opt, optIdx) => {
                             const isSelected = selected === opt.label;
                             const isAnswerCorrect = opt.label === q.correctAnswer;
                             let style = "border-black/10 dark:border-white/15 bg-white dark:bg-[#141416] hover:border-[#111111]/40 dark:hover:border-white/40";
@@ -474,8 +475,8 @@ export default function ReadingComprehension() {
 
                             return (
                               <button
-                                key={opt.label}
-                                onClick={() => handleSelectQuizOption(q.questionNumber, opt.label)}
+                                key={`${opt.label}-${optIdx}`}
+                                onClick={() => handleSelectQuizOption(qNum, opt.label)}
                                 className={`p-4 rounded-2xl border text-left transition-all space-y-1 ${style}`}
                               >
                                 <div className="flex items-center justify-between">
