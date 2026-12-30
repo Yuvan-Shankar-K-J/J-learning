@@ -1,6 +1,6 @@
-const SHELL_CACHE = 'jlearning-shell-v2';
-const DATA_CACHE = 'jlearning-data-v2';
-const SESSION_CACHE = 'jlearning-session-v1';
+const SHELL_CACHE = 'jlearning-shell-v3';
+const DATA_CACHE = 'jlearning-data-v3';
+const SESSION_CACHE = 'jlearning-session-v3';
 
 const DATA_PREFIXES = [
   '/api/kanji',
@@ -72,64 +72,52 @@ async function cacheFirst(request, cacheName) {
 async function handleRootNavigation(request) {
   const shell = await caches.open(SHELL_CACHE);
   const cached = await shell.match('/');
-
-  const networkFetch = fetch(request)
-    .then((res) => {
-      const finalPath = new URL(res.url).pathname;
-      if (res.ok && !res.redirected && finalPath === '/') {
-        shell.put('/', res.clone()).catch(() => undefined);
-      }
-      return res;
-    })
-    .catch(() => null);
-
   if (cached) {
-    // Serve cached authenticated shell immediately without waiting on Render
-    void networkFetch;
     return cached;
   }
 
-  const fresh = await networkFetch;
-  if (fresh) return fresh;
-  return new Response('Offline — please connect once to load J learning.', {
-    status: 503,
-    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
-  });
+  try {
+    const res = await fetch(request);
+    const finalPath = new URL(res.url).pathname;
+    if (res.ok && !res.redirected && finalPath === '/') {
+      shell.put('/', res.clone()).catch(() => undefined);
+    }
+    return res;
+  } catch {
+    return new Response('Offline — please connect once to load J learning.', {
+      status: 503,
+      headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+    });
+  }
 }
 
 async function handleSessionRequest(request) {
   const sessionCache = await caches.open(SESSION_CACHE);
   const cached = await sessionCache.match('/api/auth/session');
-
-  const refresh = fetch(request)
-    .then(async (res) => {
-      if (res && res.ok) {
-        try {
-          const clone = res.clone();
-          const json = await clone.json();
-          if (json && json.user) {
-            await sessionCache.put('/api/auth/session', res.clone());
-          }
-        } catch {
-          // Ignore invalid JSON
-        }
-      }
-      return res;
-    })
-    .catch(() => null);
-
   if (cached) {
-    // Return local cached session immediately; refresh silently in background
-    void refresh;
     return cached;
   }
 
-  const fresh = await refresh;
-  if (fresh) return fresh;
-  return new Response('{}', {
-    status: 200,
-    headers: { 'Content-Type': 'application/json' },
-  });
+  try {
+    const res = await fetch(request);
+    if (res && res.ok) {
+      try {
+        const clone = res.clone();
+        const json = await clone.json();
+        if (json && json.user) {
+          await sessionCache.put('/api/auth/session', res.clone());
+        }
+      } catch {
+        // Ignore invalid JSON
+      }
+    }
+    return res;
+  } catch {
+    return new Response('{}', {
+      status: 200,
+      headers: { 'Content-Type': 'application/json' },
+    });
+  }
 }
 
 self.addEventListener('fetch', (event) => {
