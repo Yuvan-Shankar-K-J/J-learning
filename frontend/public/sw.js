@@ -1,5 +1,5 @@
 const SHELL_CACHE = 'jlearning-shell-v3';
-const DATA_CACHE = 'jlearning-data-v3';
+const DATA_CACHE = 'jlearning-data-v4';
 const SESSION_CACHE = 'jlearning-session-v3';
 
 const DATA_PREFIXES = [
@@ -57,13 +57,32 @@ function isCurriculumRequest(pathname) {
   return DATA_PREFIXES.some((prefix) => pathname.startsWith(prefix));
 }
 
+async function shouldCacheResponse(pathname, res) {
+  if (!res || !res.ok) return false;
+  if (pathname.startsWith('/api/') && !pathname.startsWith('/api/assets/')) {
+    try {
+      const json = await res.clone().json();
+      if (json && Array.isArray(json.items) && json.items.length === 0) {
+        return false;
+      }
+    } catch {
+      return false;
+    }
+  }
+  return true;
+}
+
 async function cacheFirst(request, cacheName) {
   const cache = await caches.open(cacheName);
   const cached = await cache.match(request);
-  if (cached) return cached;
+  if (cached) {
+    const valid = await shouldCacheResponse(new URL(request.url).pathname, cached);
+    if (valid) return cached;
+    await cache.delete(request);
+  }
 
   const res = await fetch(request);
-  if (res && res.ok) {
+  if (await shouldCacheResponse(new URL(request.url).pathname, res)) {
     cache.put(request, res.clone()).catch(() => undefined);
   }
   return res;

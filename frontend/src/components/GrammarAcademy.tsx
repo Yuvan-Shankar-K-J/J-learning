@@ -99,26 +99,61 @@ export default function GrammarAcademy() {
     );
   };
 
-  // Fetch grammar catalog dynamically from /api/grammar
-  useEffect(() => {
-    fetch('/api/grammar')
-      .then(res => res.json())
-      .then(data => {
-        if (data.items && Array.isArray(data.items)) {
-          setGrammarCatalog(data.items);
-          if (data.items.length > 0) {
-            setActiveGrammar(data.items[0]);
+  // Fetch grammar catalog with localStorage cache + network fallback
+  const loadGrammar = async (forceRefresh = false) => {
+    setIsLoading(true);
+    if (!forceRefresh && typeof window !== 'undefined') {
+      try {
+        const cachedRaw = localStorage.getItem('jlearning_grammar_cache_v1');
+        if (cachedRaw) {
+          const cached = JSON.parse(cachedRaw) as {
+            items?: GrammarPoint[];
+            taxonomy?: typeof taxonomy;
+          };
+          if (Array.isArray(cached.items) && cached.items.length > 0) {
+            setGrammarCatalog(cached.items);
+            setActiveGrammar(cached.items[0]);
+            if (Array.isArray(cached.taxonomy)) {
+              setTaxonomy(cached.taxonomy);
+            }
+            setIsLoading(false);
+            return;
           }
         }
+      } catch {
+        // Ignore invalid local cache
+      }
+    }
+
+    try {
+      const res = await fetch('/api/grammar', forceRefresh ? { cache: 'no-store' } : undefined);
+      const data = await res.json();
+      if (data.items && Array.isArray(data.items) && data.items.length > 0) {
+        setGrammarCatalog(data.items);
+        setActiveGrammar(data.items[0]);
         if (data.taxonomy && Array.isArray(data.taxonomy)) {
           setTaxonomy(data.taxonomy);
         }
-        setIsLoading(false);
-      })
-      .catch(err => {
-        console.error('Failed to load grammar data:', err);
-        setIsLoading(false);
-      });
+        try {
+          localStorage.setItem(
+            'jlearning_grammar_cache_v1',
+            JSON.stringify({ items: data.items, taxonomy: data.taxonomy || [] }),
+          );
+        } catch {
+          // Ignore storage quota errors
+        }
+      } else if (data.taxonomy && Array.isArray(data.taxonomy)) {
+        setTaxonomy(data.taxonomy);
+      }
+    } catch (err) {
+      console.error('Failed to load grammar data:', err);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    void loadGrammar(false);
   }, []);
 
   // Star Question Interactive Puzzle State
@@ -257,7 +292,7 @@ export default function GrammarAcademy() {
         </p>
         <button
           type="button"
-          onClick={() => window.location.reload()}
+          onClick={() => void loadGrammar(true)}
           className="px-4 py-2 rounded-xl bg-[#E8633A] hover:bg-[#D5552E] text-white text-xs font-bold cursor-pointer"
         >
           Retry

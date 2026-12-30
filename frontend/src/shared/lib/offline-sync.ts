@@ -1,8 +1,8 @@
 import { signOut } from 'next-auth/react';
 
-const OFFLINE_SYNC_KEY = 'jlearning_offline_synced_v3';
+const OFFLINE_SYNC_KEY = 'jlearning_offline_synced_v4';
 const SHELL_CACHE = 'jlearning-shell-v3';
-const DATA_CACHE = 'jlearning-data-v3';
+const DATA_CACHE = 'jlearning-data-v4';
 const SESSION_CACHE = 'jlearning-session-v3';
 
 const CURRICULUM_ENDPOINTS = [
@@ -14,6 +14,7 @@ const CURRICULUM_ENDPOINTS = [
   '/api/kanji?level=N5&limit=100',
   '/api/vocabulary?limit=200',
   '/api/vocabulary?level=N5&limit=100',
+  '/api/grammar',
   '/api/grammar?limit=200',
   '/api/grammar?level=N5&limit=100',
   '/api/verbs?limit=200',
@@ -51,6 +52,12 @@ async function fetchAndStore(url: string, cacheName: string): Promise<boolean> {
   try {
     const res = await fetch(url, { credentials: 'include' });
     if (!res.ok) return false;
+    if (url.startsWith('/api/') && !url.startsWith('/api/assets/') && url !== '/api/auth/session') {
+      const json = (await res.clone().json()) as { items?: unknown[] };
+      if (json && Array.isArray(json.items) && json.items.length === 0) {
+        return false;
+      }
+    }
     if ('caches' in window) {
       const cache = await caches.open(cacheName);
       await cache.put(url, res.clone());
