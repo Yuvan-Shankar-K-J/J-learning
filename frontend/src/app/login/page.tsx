@@ -107,9 +107,11 @@ export default function LoginPage() {
         {/* Brand Header Pill */}
         <div className="bg-[#8C8625] lg:bg-gradient-to-r lg:from-[#3E3E40] lg:to-[#262628] text-white rounded-[24px] px-5 py-4 shadow-lg flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-full bg-[#FBF7F2] text-[#181814] lg:bg-[#E8633A] lg:text-white flex items-center justify-center font-black text-base shadow-sm">
-              J
-            </div>
+            <img
+              src="/icons/icon-192.png"
+              alt="J learning"
+              className="w-9 h-9 rounded-xl object-cover shadow-sm bg-white"
+            />
             <div>
               <span className="text-base font-extrabold tracking-tight block leading-tight">
                 J learning<span className="text-[#DFD89E] lg:text-[#E8633A]">.</span>

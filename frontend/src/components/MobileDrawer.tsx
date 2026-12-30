@@ -75,9 +75,11 @@ export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
       <div className="relative flex w-80 max-w-[85vw] flex-col bg-[#FBF7F2] dark:bg-[#181714] text-[#181814] dark:text-[#F3EAE0] h-full shadow-2xl border-r border-stone-300/60 dark:border-white/10 overflow-y-auto">
         <div className="flex items-center justify-between p-4 border-b border-stone-300/60 dark:border-white/10 sticky top-0 bg-[#FBF7F2]/95 dark:bg-[#181714]/95 backdrop-blur-md z-10">
           <div className="flex items-center gap-2.5">
-            <span className="w-8 h-8 rounded-xl bg-[#8C8625] text-[#FBF7F2] flex items-center justify-center font-black text-xs shadow-xs">
-              J
-            </span>
+            <img
+              src="/icons/icon-192.png"
+              alt="J learning"
+              className="w-8 h-8 rounded-xl object-cover shadow-xs border border-stone-200/80"
+            />
             <span className="text-sm font-extrabold tracking-tight">J learning</span>
           </div>
           <button

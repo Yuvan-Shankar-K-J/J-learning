@@ -213,9 +213,11 @@ export default function Home() {
             <div className="space-y-2 overflow-y-auto scrollbar-none">
               {/* Brand */}
               <div className="flex items-center gap-2.5 px-2 pb-4 pt-1">
-                <div className="w-8 h-8 rounded-full bg-[#E8633A] text-white flex items-center justify-center font-black text-sm shadow-sm">
-                  J
-                </div>
+                <img
+                  src="/icons/icon-192.png"
+                  alt="J learning"
+                  className="w-8 h-8 rounded-xl object-cover shadow-sm bg-white"
+                />
                 <span className="text-base font-extrabold tracking-tight">
                   J learning
                 </span>
@@ -404,9 +406,11 @@ export default function Home() {
               onClick={() => goTab('dashboard')}
               className="flex items-center gap-2"
             >
-              <span className="w-7 h-7 rounded-xl bg-[#8C8625] text-[#FBF7F2] flex items-center justify-center font-black text-xs">
-                J
-              </span>
+              <img
+                src="/icons/icon-192.png"
+                alt="J learning"
+                className="w-7 h-7 rounded-xl object-cover shadow-xs border border-stone-200/80"
+              />
               <span className="text-sm font-extrabold">J learning</span>
             </button>
           </div>
