@@ -1258,95 +1258,111 @@ export default function GuidedModeStudio() {
             <span>Back</span>
           </button>
         </div>
-        {/* Hardcover Book */}
-        <div className="relative w-full max-w-md rounded-r-2xl rounded-l-md bg-gradient-to-br from-[#231f2e] via-[#2c263b] to-[#191622] text-[#f5ecd9] shadow-[16px_22px_50px_rgba(20,16,28,0.35)] border border-[#d4b886]/30 overflow-hidden">
-          {/* Left Spine Crease */}
-          <div className="absolute inset-y-0 left-0 w-5 bg-gradient-to-r from-black/45 via-white/10 to-transparent pointer-events-none" />
-          {/* Right Page Edges Illusion */}
-          <div className="absolute inset-y-2 right-0 w-1.5 bg-gradient-to-l from-[#e8decb] to-[#c9bea7] opacity-80 pointer-events-none" />
-
-          <div className="p-5 sm:p-11 pl-7 sm:pl-12 flex flex-col justify-between min-h-[440px] sm:min-h-[520px]">
-            {/* Gold Inner Frame */}
-            <div className="border border-[#d4b886]/40 p-5 sm:p-7 rounded-sm space-y-4 sm:space-y-5">
-              <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-[#d4b886]">
-                Complete 6-Volume Edition
-              </p>
-              <h1 className="font-serif text-3xl sm:text-4xl font-bold leading-tight text-[#fff8ea]">
-                Japanese From Scratch to N1
-              </h1>
-              <p className="font-serif italic text-base text-[#d4b886]">
-                The Complete Book
-              </p>
-              <div className="h-px w-16 bg-[#d4b886]/50" />
-              <p className="text-xs sm:text-sm text-[#ded5c3] leading-relaxed">
-                Zero prior knowledge needed. {EASY_JAPANESE_BOOK.length} chapters ({bookLeaves.length.toLocaleString()} pages) from your first Hiragana stroke through N2–N1 grammar &amp; editorial reading foundations.
-              </p>
+        {/* Modern Guided Curriculum Hero Card */}
+        <div className="w-full max-w-3xl rounded-[28px] bg-white dark:bg-[#18181A] border border-stone-200/80 dark:border-white/10 shadow-lg overflow-hidden">
+          {/* Top Charcoal Accent Header */}
+          <div className="bg-gradient-to-r from-[#262628] via-[#1C1C1E] to-[#262628] text-white px-6 py-7 sm:px-9 sm:py-8">
+            <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E8633A] text-white text-[11px] font-bold uppercase tracking-wider">
+                <BookOpen className="w-3.5 h-3.5" />
+                Guided Path · 6 Volumes
+              </span>
+              <span className="text-xs font-semibold text-stone-300">
+                {EASY_JAPANESE_BOOK.length} Chapters · {bookLeaves.length.toLocaleString()} Pages
+              </span>
             </div>
 
-            {/* Bookmark & Actions */}
-            <div className="space-y-4 pt-6">
-              {hasVisitedBook && leftLeaf ? (
-                <div className="flex items-center gap-2.5 text-xs text-[#ded5c3]">
-                  <Bookmark className="h-4 w-4 text-[#d4b886] shrink-0" />
-                  <span>
-                    Last visited:{' '}
-                    <strong>
-                      {!isMobileViewport && rightLeaf
-                        ? `Pages ${leftLeaf.globalPage}–${rightLeaf.globalPage}`
-                        : `Page ${leftLeaf.globalPage}`}
-                    </strong>{' '}
-                    · Ch. {leftLeaf.chapter.chapterNumber} · {leftLeaf.chapter.title}
-                  </span>
-                </div>
-              ) : (
-                <div className="flex items-center gap-2.5 text-xs text-[#ded5c3]">
-                  <Bookmark className="h-4 w-4 text-[#d4b886] shrink-0" />
-                  <span>
-                    Bookmark: <strong>Chapter {nextRecommendedChapter.chapterNumber}</strong> ·{' '}
-                    {nextRecommendedChapter.title}
-                  </span>
-                </div>
-              )}
+            <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+              Japanese From Scratch to N1
+            </h1>
+            <p className="mt-2.5 text-sm text-stone-300 max-w-2xl leading-relaxed">
+              Step-by-step guided lessons from your very first Hiragana stroke through N2–N1 grammar, kanji, and reading fluency.
+            </p>
+          </div>
 
-              <div className="flex flex-wrap gap-3">
-                <button
-                  onClick={() => {
-                    if (hasVisitedBook && leftLeaf) {
-                      setPreviousView(viewMode);
-                      setBookPosition('book', spreadStart);
-                      if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
-                    } else {
-                      openAtChapter(nextRecommendedChapter);
-                    }
-                  }}
-                  className="flex-1 inline-flex items-center justify-center gap-2 rounded-lg bg-[#d4b886] text-[#1a1623] px-5 py-3 text-sm font-bold hover:bg-[#e2c99b] transition-colors"
-                >
-                  <BookOpen className="h-4 w-4" />
-                  <span>
-                    {hasVisitedBook && leftLeaf
-                      ? !isMobileViewport && rightLeaf
-                        ? `Resume Pages ${leftLeaf.globalPage}–${rightLeaf.globalPage}`
-                        : `Resume Page ${leftLeaf.globalPage}`
-                      : guidedCompletedIds.length === 0
-                        ? 'Open Book'
-                        : 'Resume Reading'}
-                  </span>
-                </button>
-                <button
-                  onClick={() => navigateToView('toc')}
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#d4b886]/50 text-[#f5ecd9] px-4 py-3 text-xs font-semibold hover:bg-white/10 transition-colors"
-                >
-                  <List className="h-4 w-4" />
-                  <span>Contents</span>
-                </button>
+          {/* Body: Stats, Bookmark & Actions */}
+          <div className="p-6 sm:p-8 space-y-6">
+            {/* Quick Progress Strip */}
+            <div className="grid grid-cols-3 gap-3">
+              <div className="rounded-2xl bg-[#FAF8F3] dark:bg-white/5 border border-stone-200/70 dark:border-white/10 p-3.5">
+                <p className="text-[11px] font-semibold text-stone-500 dark:text-stone-400">Completed</p>
+                <p className="text-lg sm:text-xl font-extrabold text-[#181814] dark:text-white mt-0.5">
+                  {guidedCompletedIds.length} <span className="text-xs font-semibold text-stone-400">/ {EASY_JAPANESE_BOOK.length} ch</span>
+                </p>
               </div>
+              <div className="rounded-2xl bg-[#FAF8F3] dark:bg-white/5 border border-stone-200/70 dark:border-white/10 p-3.5">
+                <p className="text-[11px] font-semibold text-stone-500 dark:text-stone-400">Current Page</p>
+                <p className="text-lg sm:text-xl font-extrabold text-[#181814] dark:text-white mt-0.5">
+                  {hasVisitedBook && leftLeaf ? leftLeaf.globalPage : 1} <span className="text-xs font-semibold text-stone-400">/ {bookLeaves.length}</span>
+                </p>
+              </div>
+              <div className="rounded-2xl bg-[#FAF8F3] dark:bg-white/5 border border-stone-200/70 dark:border-white/10 p-3.5">
+                <p className="text-[11px] font-semibold text-stone-500 dark:text-stone-400">Flashcards Due</p>
+                <p className="text-lg sm:text-xl font-extrabold text-[#E8633A] mt-0.5">
+                  {dueCards.length}
+                </p>
+              </div>
+            </div>
 
+            {/* Active Bookmark Banner */}
+            <div className="flex items-center gap-3 rounded-2xl bg-[#F5F5F6] dark:bg-white/5 border border-stone-200/70 dark:border-white/10 px-4 py-3 text-xs text-[#181814] dark:text-stone-200">
+              <Bookmark className="h-4 w-4 text-[#E8633A] shrink-0" />
+              {hasVisitedBook && leftLeaf ? (
+                <span>
+                  Last visited:{' '}
+                  <strong>
+                    {!isMobileViewport && rightLeaf
+                      ? `Pages ${leftLeaf.globalPage}–${rightLeaf.globalPage}`
+                      : `Page ${leftLeaf.globalPage}`}
+                  </strong>{' '}
+                  · Ch. {leftLeaf.chapter.chapterNumber} · {leftLeaf.chapter.title}
+                </span>
+              ) : (
+                <span>
+                  Recommended start: <strong>Chapter {nextRecommendedChapter.chapterNumber}</strong> ·{' '}
+                  {nextRecommendedChapter.title}
+                </span>
+              )}
+            </div>
+
+            {/* Primary & Secondary Actions */}
+            <div className="flex flex-col sm:flex-row gap-3">
+              <button
+                onClick={() => {
+                  if (hasVisitedBook && leftLeaf) {
+                    setPreviousView(viewMode);
+                    setBookPosition('book', spreadStart);
+                    if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
+                  } else {
+                    openAtChapter(nextRecommendedChapter);
+                  }
+                }}
+                className="flex-1 inline-flex items-center justify-center gap-2 rounded-2xl bg-[#E8633A] hover:bg-[#D5552E] text-white px-6 py-3.5 text-sm font-bold shadow-sm transition-colors cursor-pointer"
+              >
+                <BookOpen className="h-4 w-4" />
+                <span>
+                  {hasVisitedBook && leftLeaf
+                    ? !isMobileViewport && rightLeaf
+                      ? `Resume Pages ${leftLeaf.globalPage}–${rightLeaf.globalPage}`
+                      : `Resume Page ${leftLeaf.globalPage}`
+                    : guidedCompletedIds.length === 0
+                      ? 'Start Learning'
+                      : 'Resume Reading'}
+                </span>
+              </button>
+              <button
+                onClick={() => navigateToView('toc')}
+                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#181814] dark:bg-white text-white dark:text-[#181814] px-5 py-3.5 text-sm font-bold hover:opacity-90 transition-opacity cursor-pointer"
+              >
+                <List className="h-4 w-4" />
+                <span>Contents</span>
+              </button>
               <button
                 onClick={() => setShowPlacementModal(true)}
-                className="w-full inline-flex items-center justify-center gap-1.5 rounded-lg border border-[#d4b886]/30 bg-white/5 px-3 py-2 text-xs font-medium text-[#e9dec6] hover:bg-white/10 transition-colors"
+                className="inline-flex items-center justify-center gap-1.5 rounded-2xl border border-stone-200 dark:border-white/15 bg-[#FAF8F3] dark:bg-white/5 px-4 py-3.5 text-xs font-bold text-[#181814] dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-white/10 transition-colors cursor-pointer"
               >
-                <Sparkles className="h-3.5 w-3.5 text-[#d4b886]" />
-                <span>Already know some Japanese? Quick 30s Placement Check</span>
+                <Sparkles className="h-4 w-4 text-[#E8633A]" />
+                <span>30s Placement Check</span>
               </button>
             </div>
           </div>
@@ -1631,16 +1647,16 @@ export default function GuidedModeStudio() {
           ))}
         </div>
 
-        <div className={`grid grid-cols-1 ${rightParts.length > 0 ? 'lg:grid-cols-2' : ''} rounded-2xl bg-[#fdfbf7] dark:bg-[#16161a] border border-[#dfd5c5] dark:border-white/10 shadow-[0_14px_40px_rgba(30,22,10,0.08)] overflow-hidden`}>
-          <div className={`p-4 sm:p-8 lg:p-10 space-y-6 ${rightParts.length > 0 ? 'lg:border-r lg:border-[#e6dfd3] dark:lg:border-white/10 lg:shadow-[inset_-12px_0_24px_-16px_rgba(0,0,0,0.12)]' : ''}`}>
-            <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#1f1a14] dark:text-white">
+        <div className={`grid grid-cols-1 ${rightParts.length > 0 ? 'lg:grid-cols-2' : ''} rounded-3xl bg-white dark:bg-[#18181A] border border-stone-200/80 dark:border-white/10 shadow-sm overflow-hidden`}>
+          <div className={`p-5 sm:p-8 space-y-6 ${rightParts.length > 0 ? 'lg:border-r lg:border-stone-200/70 dark:lg:border-white/10' : ''}`}>
+            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-[#181814] dark:text-white">
               Table of Contents
             </h2>
             {renderPartList(leftParts)}
           </div>
           {rightParts.length > 0 && (
-            <div className="p-4 sm:p-8 lg:p-10 space-y-6 lg:shadow-[inset_12px_0_24px_-16px_rgba(0,0,0,0.08)]">
-              <div className="hidden lg:block text-right font-serif italic text-xs text-[#8b7355] dark:text-slate-400">
+            <div className="p-5 sm:p-8 space-y-6">
+              <div className="hidden lg:block text-right text-xs font-semibold text-stone-400">
                 Japanese From Scratch to N1
               </div>
               {renderPartList(rightParts)}
@@ -1970,58 +1986,62 @@ export default function GuidedModeStudio() {
       {/* Open Book (1 page on mobile, 2-page spread on desktop) */}
       <div
         {...bookSwipeHandlers}
-        className="grid grid-cols-1 lg:grid-cols-2 rounded-2xl bg-[#fdfbf7] dark:bg-[#16161a] border border-[#dcd1be] dark:border-white/10 shadow-[0_18px_50px_rgba(30,22,10,0.12)] overflow-hidden min-h-[420px] lg:min-h-[920px]"
+        className="grid grid-cols-1 lg:grid-cols-2 rounded-3xl bg-white dark:bg-[#18181A] border border-stone-200/80 dark:border-white/10 shadow-sm overflow-hidden min-h-[420px] lg:min-h-[820px]"
       >
         {/* LEFT / ACTIVE PAGE */}
-        <div className="p-4 sm:p-8 lg:p-14 flex flex-col justify-between lg:border-r lg:border-[#e6dfd3] dark:lg:border-white/10 lg:shadow-[inset_-14px_0_26px_-18px_rgba(0,0,0,0.16)]">
+        <div className="p-5 sm:p-8 lg:p-12 flex flex-col justify-between lg:border-r lg:border-stone-200/70 dark:lg:border-white/10">
           <div className="space-y-6 sm:space-y-8">
-            <div className="flex items-center justify-between gap-2 text-[11px] font-serif italic text-[#8b7355] dark:text-slate-400 border-b border-[#efe7d8] dark:border-white/10 pb-2.5">
+            <div className="flex items-center justify-between gap-2 text-xs font-semibold text-stone-500 dark:text-stone-400 border-b border-stone-200/70 dark:border-white/10 pb-3">
               <span className="truncate">
                 {isMobileViewport && leftLeaf ? leftLeaf.chapter.title : 'Japanese From Scratch to N1'}
               </span>
-              <span className="shrink-0">Chapter {leftLeaf?.chapter.chapterNumber}</span>
+              <span className="shrink-0 px-2.5 py-0.5 rounded-full bg-[#FAF8F3] dark:bg-white/10 text-[#181814] dark:text-white">
+                Chapter {leftLeaf?.chapter.chapterNumber}
+              </span>
             </div>
             {leftLeaf && renderLeafBody(leftLeaf)}
           </div>
-          <div className="pt-8 sm:pt-12 text-center font-serif text-xs text-[#8b7355] dark:text-slate-500">
-            — {leftLeaf?.globalPage} —
+          <div className="pt-8 text-center text-xs font-semibold text-stone-400">
+            Page {leftLeaf?.globalPage}
           </div>
         </div>
 
         {/* RIGHT PAGE (Desktop 2-Page Spread Only) */}
         {!isMobileViewport && (
-          <div className="hidden lg:flex p-14 flex-col justify-between lg:shadow-[inset_14px_0_26px_-18px_rgba(0,0,0,0.12)]">
+          <div className="hidden lg:flex p-12 flex-col justify-between">
             <div className="space-y-8">
-              <div className="flex items-center justify-between gap-2 text-[11px] font-serif italic text-[#8b7355] dark:text-slate-400 border-b border-[#efe7d8] dark:border-white/10 pb-2.5">
+              <div className="flex items-center justify-between gap-2 text-xs font-semibold text-stone-500 dark:text-stone-400 border-b border-stone-200/70 dark:border-white/10 pb-3">
                 <span className="truncate">{rightLeaf ? rightLeaf.chapter.title : 'End of Book'}</span>
-                <span className="shrink-0">{rightLeaf ? `Chapter ${rightLeaf.chapter.chapterNumber}` : ''}</span>
+                <span className="shrink-0 px-2.5 py-0.5 rounded-full bg-[#FAF8F3] dark:bg-white/10 text-[#181814] dark:text-white">
+                  {rightLeaf ? `Chapter ${rightLeaf.chapter.chapterNumber}` : ''}
+                </span>
               </div>
               {rightLeaf ? (
                 renderLeafBody(rightLeaf)
               ) : (
                 <div className="py-16 text-center space-y-3">
-                  <p className="font-serif text-2xl font-bold text-[#1f1a14] dark:text-white">
+                  <p className="text-2xl font-extrabold text-[#181814] dark:text-white">
                     End of Book
                   </p>
-                  <p className="text-sm text-[#6a6258] dark:text-slate-300">
+                  <p className="text-sm text-stone-500 dark:text-stone-300">
                     You have reached the final page of Japanese From Scratch to N1.
                   </p>
                 </div>
               )}
             </div>
-            <div className="pt-12 text-center font-serif text-xs text-[#8b7355] dark:text-slate-500">
-              {rightLeaf ? `— ${rightLeaf.globalPage} —` : ''}
+            <div className="pt-10 text-center text-xs font-semibold text-stone-400">
+              {rightLeaf ? `Page ${rightLeaf.globalPage}` : ''}
             </div>
           </div>
         )}
       </div>
 
       {/* Page Turn Controls + Direct Page Jump (Sticky thumb bar on mobile) */}
-      <div className="sticky bottom-2 z-20 lg:static rounded-xl lg:rounded-none bg-[#f5efe4]/95 lg:bg-transparent dark:bg-[#1a1a1f]/95 dark:lg:bg-transparent backdrop-blur-md lg:backdrop-blur-none border lg:border-0 border-[#dcd1be] dark:border-white/10 p-2.5 lg:p-0 lg:px-2 lg:pt-1 shadow-lg lg:shadow-none flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 sm:gap-3">
+      <div className="sticky bottom-2 z-20 lg:static rounded-2xl lg:rounded-none bg-white/95 lg:bg-transparent dark:bg-[#1E1E20]/95 dark:lg:bg-transparent backdrop-blur-md lg:backdrop-blur-none border lg:border-0 border-stone-200/80 dark:border-white/10 p-3 lg:p-0 lg:px-1 lg:pt-2 shadow-lg lg:shadow-none flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 sm:gap-3">
         <div className="grid grid-cols-2 sm:flex items-center gap-2 sm:order-none order-1">
           <button
             onClick={turnPrevSpread}
-            className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#fdfbf7] dark:bg-[#1a1a1e] border border-[#dcd1be] dark:border-white/10 px-3 sm:px-4 py-2.5 sm:py-2 text-xs font-bold text-[#1f1a14] dark:text-white hover:bg-[#f4eee2] transition-colors"
+            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-white dark:bg-[#1E1E20] border border-stone-200 dark:border-white/15 px-4 py-2.5 sm:py-2 text-xs font-bold text-[#181814] dark:text-white hover:bg-stone-50 transition-colors cursor-pointer"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             <span>{spreadStart === 0 ? 'Contents' : isMobileViewport ? 'Prev Page' : 'Previous Pages'}</span>
@@ -2030,7 +2050,7 @@ export default function GuidedModeStudio() {
           <button
             onClick={turnNextSpread}
             disabled={spreadStart + pageStep >= bookLeaves.length}
-            className="sm:hidden inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#1f1a14] dark:bg-white text-white dark:text-[#111111] px-3 py-2.5 text-xs font-bold disabled:opacity-30 hover:opacity-90 transition-opacity"
+            className="sm:hidden inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#E8633A] text-white px-3 py-2.5 text-xs font-bold disabled:opacity-30 hover:bg-[#D5552E] transition-colors cursor-pointer"
           >
             <span>Next Page</span>
             <ArrowRight className="h-3.5 w-3.5" />
@@ -2038,7 +2058,7 @@ export default function GuidedModeStudio() {
         </div>
 
         <div className="flex flex-wrap items-center justify-between sm:justify-center gap-2 sm:gap-2.5 order-2 sm:order-none">
-          <span className="font-serif text-xs text-[#7a7062] dark:text-slate-400">
+          <span className="text-xs font-semibold text-stone-500 dark:text-stone-400">
             {isMobileViewport
               ? `Page ${leftLeaf?.globalPage} of ${bookLeaves.length}`
               : `Pages ${leftLeaf?.globalPage}${rightLeaf ? `–${rightLeaf.globalPage}` : ''} of ${bookLeaves.length}`}
@@ -2064,11 +2084,11 @@ export default function GuidedModeStudio() {
               onChange={(e) => setJumpPageInput(e.target.value)}
               placeholder="Page #"
               aria-label="Jump to page number"
-              className="w-16 sm:w-20 rounded-lg border border-[#dcd1be] dark:border-white/15 bg-[#fdfbf7] dark:bg-[#1a1a1e] px-2 sm:px-2.5 py-1.5 text-xs font-semibold text-[#1f1a14] dark:text-white focus:outline-none focus:border-[#8b7355]"
+              className="w-16 sm:w-20 rounded-xl border border-stone-200 dark:border-white/15 bg-white dark:bg-[#1E1E20] px-2.5 py-1.5 text-xs font-semibold text-[#181814] dark:text-white focus:outline-none focus:border-[#E8633A]"
             />
             <button
               type="submit"
-              className="rounded-lg bg-[#f3ede2] dark:bg-white/10 border border-[#dcd1be] dark:border-white/15 px-3 py-1.5 text-xs font-bold text-[#1f1a14] dark:text-white hover:bg-[#e8decb] transition-colors"
+              className="rounded-xl bg-stone-100 dark:bg-white/10 border border-stone-200 dark:border-white/15 px-3 py-1.5 text-xs font-bold text-[#181814] dark:text-white hover:bg-stone-200 transition-colors cursor-pointer"
             >
               Go
             </button>
@@ -2078,7 +2098,7 @@ export default function GuidedModeStudio() {
         <button
           onClick={turnNextSpread}
           disabled={spreadStart + pageStep >= bookLeaves.length}
-          className="hidden sm:inline-flex items-center gap-2 rounded-lg bg-[#1f1a14] dark:bg-white text-white dark:text-[#111111] px-5 py-2 text-xs font-bold disabled:opacity-30 hover:opacity-90 transition-opacity"
+          className="hidden sm:inline-flex items-center gap-2 rounded-xl bg-[#E8633A] hover:bg-[#D5552E] text-white px-5 py-2.5 text-xs font-bold disabled:opacity-30 transition-colors cursor-pointer"
         >
           <span>{isMobileViewport ? 'Next Page' : 'Next Pages'}</span>
           <ArrowRight className="h-3.5 w-3.5" />
