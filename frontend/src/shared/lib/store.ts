@@ -149,7 +149,7 @@ export const useAppStore = create<AppState>()(
         timestamp: 1729700000000,
       },
       selectedLevel: 'N5',
-      encyclopediaMode: false,
+      encyclopediaMode: true,
       setEncyclopediaMode: (enabled: boolean) => set({ encyclopediaMode: enabled }),
       toggleEncyclopediaMode: () => set((state) => ({ encyclopediaMode: !state.encyclopediaMode })),
       guidedPace: 'light',
