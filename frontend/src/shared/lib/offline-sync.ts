@@ -10,18 +10,13 @@ const CURRICULUM_ENDPOINTS = [
   '/api/radicals?limit=250',
   '/api/radicals/reactions',
   '/api/kanji/positions',
-  '/api/kanji?limit=200',
   '/api/kanji?level=N5&limit=100',
-  '/api/vocabulary?limit=200',
   '/api/vocabulary?level=N5&limit=100',
   '/api/grammar',
-  '/api/grammar?limit=200',
-  '/api/grammar?level=N5&limit=100',
   '/api/verbs?limit=200',
   '/api/particles?limit=200',
   '/api/conjugations?limit=200',
   '/api/conversations?limit=100',
-  '/api/reading?limit=100',
   '/api/reading?level=N5&limit=30&offset=0',
   '/api/books',
 ];
@@ -80,6 +75,9 @@ export async function syncOfflineCurriculumPack(force = false): Promise<boolean>
         await navigator.serviceWorker.ready.catch(() => undefined);
       }
 
+      // Wait briefly so initial UI renders first without competing for Render bandwidth
+      await new Promise((r) => setTimeout(r, 3500));
+
       // Cache authenticated shell and session directly so SW always has them
       await Promise.all([
         fetchAndStore('/', SHELL_CACHE),
@@ -87,12 +85,10 @@ export async function syncOfflineCurriculumPack(force = false): Promise<boolean>
       ]);
 
       let successCount = 0;
-      for (let i = 0; i < CURRICULUM_ENDPOINTS.length; i += 3) {
-        const batch = CURRICULUM_ENDPOINTS.slice(i, i + 3);
-        const results = await Promise.all(
-          batch.map((url) => fetchAndStore(url, DATA_CACHE)),
-        );
-        successCount += results.filter(Boolean).length;
+      for (const url of CURRICULUM_ENDPOINTS) {
+        const ok = await fetchAndStore(url, DATA_CACHE);
+        if (ok) successCount++;
+        await new Promise((r) => setTimeout(r, 200));
       }
 
       if (successCount > 0) {

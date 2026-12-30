@@ -10,7 +10,10 @@ export async function tryFetchBackend<T>(
   try {
     const qs = searchParams?.toString();
     const url = `${DEFAULT_BACKEND_URL}${apiPath}${qs ? `?${qs}` : ''}`;
-    const res = await fetch(url, { cache: 'no-store' });
+    const res = await fetch(url, {
+      cache: 'no-store',
+      signal: AbortSignal.timeout(12000),
+    });
     if (!res.ok) return null;
     const data = (await res.json()) as T;
     return data;
