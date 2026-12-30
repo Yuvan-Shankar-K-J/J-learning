@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { ReadingPassageEntry } from '@/types';
 import { getDatabaseFilePath } from '@/shared/lib/database-path';
+import { tryFetchBackend } from '@/shared/lib/backend-client';
 
 let cachedReadingLevel: string | null = null;
 let cachedReadingStories: ReadingPassageEntry[] = [];
@@ -74,6 +75,13 @@ export async function GET(request: NextRequest) {
   const offset = Math.max(0, Number(searchParams.get('offset')) || 0);
 
   if (id) {
+    const backendItem = await tryFetchBackend<ReadingPassageEntry>(
+      `/api/reading/${encodeURIComponent(id)}`,
+    );
+    if (backendItem) {
+      return NextResponse.json({ item: backendItem });
+    }
+
     const allReadings = loadReadingLevel(level);
     let found = allReadings.find(r => r.id === id);
     if (!found) {
@@ -91,6 +99,38 @@ export async function GET(request: NextRequest) {
       return NextResponse.json({ error: 'Reading passage not found' }, { status: 404 });
     }
     return NextResponse.json({ item: found });
+  }
+
+  const backendParams = new URLSearchParams();
+  if (level && level !== 'ALL') backendParams.set('level', level);
+  if (chapter && chapter !== 'ALL') backendParams.set('chapter', chapter);
+  if (search) backendParams.set('search', search);
+  backendParams.set('limit', String(limit));
+  backendParams.set('offset', String(offset));
+
+  const backendData = await tryFetchBackend<{
+    items?: ReadingPassageEntry[];
+    total?: number;
+  }>('/api/reading', backendParams);
+
+  if (backendData && Array.isArray(backendData.items)) {
+    const items = backendData.items;
+    const total = typeof backendData.total === 'number' ? backendData.total : items.length;
+    const categoryCounts: Record<string, number> = {};
+    for (const r of items) {
+      const cid = r.categoryId || 'readcat_01_folktales';
+      categoryCounts[cid] = (categoryCounts[cid] || 0) + 1;
+    }
+    return NextResponse.json({
+      items,
+      total,
+      baseTotal: total,
+      totalAll: total,
+      categoryCounts,
+      offset,
+      limit,
+      hasMore: offset + limit < total,
+    });
   }
 
   const allReadings = loadReadingLevel(level);

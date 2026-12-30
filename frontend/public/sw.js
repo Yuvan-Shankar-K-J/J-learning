@@ -1,5 +1,5 @@
 const SHELL_CACHE = 'jlearning-shell-v1';
-const DATA_CACHE = 'jlearning-data-v1';
+const DATA_CACHE = 'jlearning-data-v2';
 const SESSION_CACHE = 'jlearning-session-v1';
 
 const DATA_PREFIXES = [
