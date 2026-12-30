@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'jlearning-shell-v3';
+const SHELL_CACHE = 'jlearning-shell-v4';
 const DATA_CACHE = 'jlearning-data-v4';
 const SESSION_CACHE = 'jlearning-session-v3';
 
@@ -91,18 +91,25 @@ async function cacheFirst(request, cacheName) {
 async function handleRootNavigation(request) {
   const shell = await caches.open(SHELL_CACHE);
   const cached = await shell.match('/');
-  if (cached) {
-    return cached;
-  }
+
+  // Race network (with 2.5s timeout) so online deploys get matching chunk hashes,
+  // while offline or sleeping Render falls back immediately to the cached app shell.
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 2500);
 
   try {
-    const res = await fetch(request);
+    const res = await fetch(request, { signal: controller.signal });
+    clearTimeout(timer);
     const finalPath = new URL(res.url).pathname;
     if (res.ok && !res.redirected && finalPath === '/') {
       shell.put('/', res.clone()).catch(() => undefined);
+      return res;
     }
+    if (cached) return cached;
     return res;
   } catch {
+    clearTimeout(timer);
+    if (cached) return cached;
     return new Response('Offline — please connect once to load J learning.', {
       status: 503,
       headers: { 'Content-Type': 'text/plain; charset=utf-8' },
