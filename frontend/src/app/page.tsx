@@ -2,7 +2,8 @@
 
 import React, { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
-import { useSession, signOut } from 'next-auth/react';
+import { useSession } from 'next-auth/react';
+import { signOutCleanly } from '@/shared/lib/offline-sync';
 import DashboardOverview from '@/components/DashboardOverview';
 import KanjiDetailModal from '@/components/KanjiDetailModal';
 import MobileDrawer from '@/components/MobileDrawer';
@@ -282,7 +283,7 @@ export default function Home() {
 
               <button
                 type="button"
-                onClick={() => signOut({ callbackUrl: '/login' })}
+                onClick={() => void signOutCleanly()}
                 className="w-full flex items-center gap-2.5 px-3 py-2 rounded-2xl text-xs font-semibold text-stone-300 hover:text-white hover:bg-white/10 transition cursor-pointer"
               >
                 <LogOut className="w-4 h-4" />
@@ -366,7 +367,7 @@ export default function Home() {
                   </span>
                   <button
                     type="button"
-                    onClick={() => signOut({ callbackUrl: '/login' })}
+                    onClick={() => void signOutCleanly()}
                     aria-label="Sign out"
                     className="p-1 text-stone-400 hover:text-stone-700 dark:hover:text-white cursor-pointer"
                   >
@@ -424,7 +425,7 @@ export default function Home() {
             />
             <button
               type="button"
-              onClick={() => signOut({ callbackUrl: '/login' })}
+              onClick={() => void signOutCleanly()}
               aria-label="Sign out"
               className="p-1.5 rounded-full bg-[#F3EAE0] dark:bg-white/10 text-stone-600 dark:text-stone-300"
             >

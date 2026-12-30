@@ -29,6 +29,21 @@ export const metadata: Metadata = {
   title: "J learning | Learn Japanese step by step",
   description: "A simple, friendly place to learn Japanese words, sounds, sentences, and kanji.",
   keywords: ["learn japanese", "JLPT N1", "kanji origins", "romaji", "hiragana", "katakana", "japanese spaced repetition", "japanese grammar"],
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "J learning",
+  },
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [
+      { url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
   other: {
     google: 'notranslate',
   },
@@ -38,7 +53,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
-  themeColor: "#FAF8F3",
+  viewportFit: "cover",
+  themeColor: "#8C8625",
 };
 
 export default function RootLayout({
